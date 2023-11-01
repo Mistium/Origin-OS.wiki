@@ -1,5 +1,5 @@
 # **originOS Wiki**<br>
-<img src="https://count.getloli.com/get/@mistium-origin" alt=":views" height="100"/>
+<img src="https://count.getloli.com/get/@mistium-origin-wiki" alt=":views" height="100"/>
 
 ---
 
