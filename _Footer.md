@@ -1,0 +1,1 @@
+[Use originOS](https://raw.githack.com/Mistium/Origin-OS/main/originOS.html)
