@@ -3,4 +3,5 @@
 
 ---
 
-### OSL Documentation
+[Origin Scripting Language](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)
+
