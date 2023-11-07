@@ -25,4 +25,4 @@
    - Retrieves the value associated with the specified "key-name" from the application's config.json file and stores it in the variable "var."
    - This allows the application to access and use configuration data as needed.
 
-These commands enable applications in the OriginOS environment to manage permissions, request user consent for specific actions, and configure application settings using JSON-based configuration files. The ability to read and write configuration data allows applications to maintain user preferences and state information.
+These commands enable applications in the originOS environment to manage permissions, request user consent for specific actions, and configure application settings using JSON-based configuration files. The ability to read and write configuration data allows applications to maintain user preferences and state information.
