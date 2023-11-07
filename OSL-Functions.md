@@ -52,6 +52,7 @@ These functions and operators provide essential tools for performing various log
 
 ## Image Functions
 
+[Image Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-UI-Elements#main-ui-elements)
 - `url.imageinfo("loaded")` - checks if the input value url of an image has been loaded or not
 
 - `url.imageinfo("width")` - Returns the width of the inputed image if it is loaded
@@ -61,6 +62,7 @@ These functions and operators provide essential tools for performing various log
 ---
 
 ## Video Functions
+[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-UI-Elements#video-player)
 
 - `url` = any string of a video url
 
