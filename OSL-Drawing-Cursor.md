@@ -9,7 +9,7 @@ for example
 
 `goto 100 0`
 
-[`square 50 50 10 1`](https://github.com/Mistium/Origin-OS/blob/main/Websites/origin.web/docs/osl/ui.md#main-ui-elements)
+[`square 50 50 10 1`](https://github.com/Mistium/Origin-OS/wiki/OSL-UI-Elements#main-ui-elements)
 
 draws a square at 100 0
 
