@@ -42,9 +42,13 @@ Example hex codes:
 
 - `square px-width px-height outline-px-width filled invisible?` - draws a rectangle centered on the draw cursor
 
-- `icon "icon-name"/"raw-icon-data" size` - draws an icon centered on the draw cursor
+- `icon "icon-name"/"raw-icon-data" size` - draws an icon centered on the draw cursor<br>
+Example Of Icon Render:<br>
+    <img src=https://github.com/Mistium/Origin-OS/assets/92952823/bfd3b5ee-7a7c-4812-a0c9-3357b9ad5137>
 
-- `text "text-to-draw" size` - Renders text at the draw cursor with a size
+- `text "text-to-draw" size` - Renders text at the draw cursor with a size<br>
+Example Of Text Render:<br>
+    <img src=https://github.com/Mistium/Origin-OS/assets/92952823/6048f993-3552-48c2-aef4-d23d0d7c45ab>
 
 - `text "fileurl" "setfont"` - Sets the font of all subsequent text to a specific text file in the system
 
@@ -113,6 +117,8 @@ The video player is useful for.. well videos
 
 - `video url width title subtext icon` - Renders a video with the video player ui
 
+<img src=https://github.com/Mistium/Origin-OS/assets/92952823/365d39be-d232-41f0-a46c-10158fd510bc width=50%>
+
 ### Now Playing
 
 Title, Subtext and Icon are the variables used with the nowplaying system to allow other apps to access current media
@@ -122,3 +128,7 @@ Subtext is a string of some extra info
 Icon is a url, pointing to a png
 
 Applications can access now playing using the global variables [here]()
+
+Example of the now playing system being used in a dock module:
+<br>
+![Screenshot 2023-11-07 at 10 55 14](https://github.com/Mistium/Origin-OS/assets/92952823/f48879a7-2b09-4f02-bac8-909d252341e9)
