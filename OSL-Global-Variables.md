@@ -29,15 +29,9 @@ Global variables are osl variables, accessed like you would with any osl variabl
 
 - **pressed**: The most recently pressed (and still pressed) key.
 
-### TIme
+## Time
 
 - **timer**: The number of seconds since the system's origin was booted.
-
-- **system_accent**: The default application accent color.
-
-- **focused_application**: The window ID of the application currently in focus.
-
-## Time
 
 - **timestamp**: The current Unicode timestamp.
 
@@ -72,6 +66,10 @@ Global variables are osl variables, accessed like you would with any osl variabl
 - **clipboard**: The content of the clipboard.
 
 - **cursor**: The current state of the cursor.
+
+- **system_accent**: The default application accent color.
+
+- **focused_application**: The window ID of the application currently in focus.
 
 ## Battery
 
