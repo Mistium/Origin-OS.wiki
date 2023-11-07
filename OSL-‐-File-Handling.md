@@ -1,6 +1,6 @@
 [Info About files structure here](https://github.com/Mistium/Origin-OS/wiki/SYSTEM-%E2%80%90-originOS-Files)
 
-## Supported File Commands:
+# Supported File Commands:
 
 1. **file "open" file-path**:
    - Opens the selected file to be modified.
