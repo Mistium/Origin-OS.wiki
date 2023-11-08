@@ -1,6 +1,15 @@
-Welcome to the Origin-OS wiki!
+## Welcome to the Origin-OS wiki!
 
 This will contain descriptions of every aspect of the os for developers to be able to work on applications inside the os or even add features to the os itself
 
 OSL documentation will be one of the main focuses of this wiki but I will also add pages for applications
+
+
+## Docs:
+
+[OSL]()<br>
+OSL is the main scripting language for originOS, used for applications
+
+[ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
+Icn is the language in originOS used to render icons
 
