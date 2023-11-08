@@ -1,4 +1,5 @@
 # **originOS Wiki**<br>
+Wiki Views:
 <img src="https://count.getloli.com/get/@mistium-origin-wiki" alt=":views" height="100"/>
 
 ---
