@@ -4,5 +4,5 @@ Wiki Views:
 
 ---
 
-[Origin Scripting Language](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)
-
+[OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)
+[ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)
