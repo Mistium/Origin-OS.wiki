@@ -145,6 +145,7 @@ These commands and functions allow for basic arithmetic and mathematical operati
   - `"binary"` : Converts inputs from text to binary
   - `"base64"` : Converts inputs from text to base64
   - `"unicode"` : Converts inputs from single characters to unicode ids
+  - `"md5"` : Hashes the input to md5
 
 - `.from("")` : converts data from different formats
   - `"binary"` : Converts inputs from binary to text
