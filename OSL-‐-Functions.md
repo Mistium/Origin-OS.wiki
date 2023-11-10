@@ -144,7 +144,9 @@ These commands and functions allow for basic arithmetic and mathematical operati
   - `"mixed"` : example "ApPlEs aRe gReAt"
   - `"binary"` : Converts inputs from text to binary
   - `"base64"` : Converts inputs from text to base64
+  - `"unicode"` : Converts inputs from single characters to unicode ids
 
 - `.from("")` : converts data from different formats
   - `"binary"` : Converts inputs from binary to text
   - `"base64"` : Converts inputs from base64 to text
+  - `"unicode"` : Converts inputs from unicode ids to characters
