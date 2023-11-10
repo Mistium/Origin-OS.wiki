@@ -134,3 +134,17 @@ These commands and functions allow for basic arithmetic and mathematical operati
   - Example: `[10,5,10,0].dist()` returns 5
   - Or     : `[10,5].dist(10,0)` returns 5
   - Data in:`[x1,y1,x2,y2].dist()` or `[x1,y1].dist(x2,y2)`
+
+## Convert Functions
+
+- `.to("")` : converts data to different formats
+  - `"upper"` : example "APPLES ARE GREAT"
+  - `"lower"` : example "apples are great"
+  - `"title"` : example "Apples Are Great"
+  - `"mixed"` : example "ApPlEs aRe gReAt"
+  - `"binary"` : Converts inputs from text to binary
+  - `"base64"` : Converts inputs from text to base64
+
+- `.from("")` : converts data from different formats
+  - `"binary"` : Converts inputs from binary to text
+  - `"base64"` : Converts inputs from base64 to text
