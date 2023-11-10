@@ -151,3 +151,6 @@ These commands and functions allow for basic arithmetic and mathematical operati
   - `"binary"` : Converts inputs from binary to text
   - `"base64"` : Converts inputs from base64 to text
   - `"unicode"` : Converts inputs from unicode ids to characters
+
+## Array Functions
+  - Found [here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
