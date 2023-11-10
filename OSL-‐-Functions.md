@@ -92,6 +92,10 @@ These functions and operators provide essential tools for performing various log
 
 - `.regex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
 
+- `.left(in1)` - gets in1 number of characters from the left of the input string
+
+- `.right(in1)` - gets in1 number of characters from the right of the input string
+
 ---
 
 ## Number Functions
