@@ -80,31 +80,33 @@ These functions and operators provide essential tools for performing various log
 
 ## String Functions
 
-- `input.type` - returns the data type of the input
+- `.type` - returns the data type of the input
 
-- `input.contents` - if the input is a variable name, it returns the value of that variable but if it isn't it just returns the input
+- `.contents` - if the input is a variable name, it returns the value of that variable but if it isn't it just returns the input
+
+- `.reverse` - the input in reverse (works on arrays and strings)
+
+- `.index` - returns the first index of a string in another string
 
 ---
 
 ## Number Functions
-
-
-#3# Absolute Value:
 
 - `.abs` - Returns the absolute value of any input.
   - Examples:
     - `1.abs` returns `1`.
     - `-1.abs` returns `1`.
 
+- `.clamp(number-low, number-high)`
+  - Clamps the input value between the specified "number-low" and "number-high" values.
+
+- `.sqrt` - Returns the square root of the input
+
 ### Trigonometric Functions:
 
 - `.sin` - Calculates the sine of the input.
 - `.cos` - Calculates the cosine of the input.
 - `.tan` - Calculates the tangent of the input.
-
-### Value Clamping:
-
-- `.clamp(number-low, number-high)` - Clamps the input value between the specified "number-low" and "number-high" values.
 
 ### Rounding:
 
