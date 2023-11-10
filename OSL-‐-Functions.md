@@ -88,6 +88,10 @@ These functions and operators provide essential tools for performing various log
 
 - `.index` - returns the first index of a string in another string
 
+- `.replace(in1,in2)` - returns the input string with in1 replaced with in2
+
+- `.regex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
+
 ---
 
 ## Number Functions
