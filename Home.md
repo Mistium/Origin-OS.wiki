@@ -13,5 +13,5 @@ OSL is the main scripting language for originOS, used for applications
 [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
 Icn is the language in originOS used to render icons
 
-[TSF](https://github.com/Mistium/Origin-OS/wiki/TSF-‐-Vector-Language)
+[TSF](https://github.com/Mistium/Origin-OS/wiki/TSF-‐-Vector-Language)<br>
 Tsf is a turtle based language in originOS used to render icons
