@@ -6,7 +6,7 @@ for example
 
 "hello".len will not return "hello" anymore but instead it will return the integer 5
 
-## Key Pressed Functions
+# Key Pressed Functions
 
 ## Code-Based Inputs:
 
@@ -164,3 +164,30 @@ These commands and functions allow for basic arithmetic and mathematical operati
 
 ## Array Functions
   - Found [here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
+
+## Input Functions
+
+  - .ask - asks the user for text input (pauses os until the user enters a value)
+
+(originOS v4.3.5 and later)
+- `.ask("")` : asks the user for input
+  - `"text"` : Pops up a small text box for the user to enter data into
+
+    ![Screenshot 2023-11-19 at 15 15 45](https://github.com/Mistium/Origin-OS/assets/92952823/981a5f4f-cf96-4d49-95c0-4bec5c9261ea)<br>
+    ![Screenshot 2023-11-19 at 15 16 18](https://github.com/Mistium/Origin-OS/assets/92952823/7f7a4629-b2d2-4f47-a198-5bd5e70a740d)
+
+  - `"bool"` : Pops up a box without an input, just the confirm and cancel buttons
+
+    ![Screenshot 2023-11-19 at 15 14 54](https://github.com/Mistium/Origin-OS/assets/92952823/a1e2e16a-cfbb-446f-b664-cb511e66f48d)<br>
+    ![Screenshot 2023-11-19 at 15 14 26](https://github.com/Mistium/Origin-OS/assets/92952823/3664fca2-871b-45d2-a3e8-209f244abbc2)
+
+  - `slider_start,slider_end,slider_default` : Creates a slider
+
+    ![Screenshot 2023-11-19 at 15 12 11](https://github.com/Mistium/Origin-OS/assets/92952823/c7c199fe-f5cc-4172-bed7-7244a4511638)<br>
+    ![Screenshot 2023-11-19 at 15 12 42](https://github.com/Mistium/Origin-OS/assets/92952823/d583c2c7-e18f-4742-a34f-eea2d7fddf92)
+
+  - `"option","option","option","option" (et-cetera)` : Creates a dropdown
+
+    ![Screenshot 2023-11-19 at 15 19 05](https://github.com/Mistium/Origin-OS/assets/92952823/530aadad-0e5c-46f0-800b-7876bf4204a7)<br>
+    ![Screenshot 2023-11-19 at 15 17 25](https://github.com/Mistium/Origin-OS/assets/92952823/fe45f30e-9d24-43e0-b8c8-56974b0440eb)
+
