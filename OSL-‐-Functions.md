@@ -145,6 +145,9 @@ These commands and functions allow for basic arithmetic and mathematical operati
   - Or     : `[10,5].dist(10,0)` returns 5
   - Data in:`[x1,y1,x2,y2].dist()` or `[x1,y1].dist(x2,y2)`
 
+- `.getcol` : gets the colour at an x,y
+  - Example: `[100,50].getcol` returns the colour at x=100 y=50 within the current frame
+
 ## Convert Functions
 
 - `.to("")` : converts data to different formats
