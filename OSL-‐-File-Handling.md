@@ -38,9 +38,15 @@
 11. **rightclick "file/text/window" "file-id/text/window-id"**:
     - Represents a right-click action on a file, text, or window with specified IDs.
 
+# originOS v4.3.7 or later
+12. **file "install_type" type_code(`examples:app/osl/icn`) file_type_icon(`this is written in icn`) file_type(`examples:3d Model/Script/Application`)**:
+    - Adds a new file type to the os system
+    - Example:
+       - `file "install_type" "txt" "c #588fbf w 6 square 0 -2 5 6 square -2 3 3 5 w 3 c #335776 line 2 9.5 6.5 5 cont 2 5 cont 2 9.5 w 2 line -4 1 4 1 line -4 -3 0 -3 line -4 -7 2 -7" "Text File"`
+
 These commands and file attributes allow for file management and manipulation within the OriginOS environment. They enable you to work with files, open them, render them, and perform various operations on them.
 
 You can find the file id of the current window's app file using the "current_file" variable
 
 # Supported on originOS v4.2.4 or later
-Or you can get the file path of the current window's app file with the "current_file_path" variable
+You can get the file path of the current window's app file with the "current_file_path" variable
