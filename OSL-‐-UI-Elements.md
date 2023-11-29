@@ -101,7 +101,7 @@ You can access the current rotation using the variable "direction"
 
 ## Video Player
 
-[Functions to interact with videos are here (grab video height, duration and much more)](https://github.com/Mistium/Origin-OS/wiki/OSL-Functions#video-functions)
+[Functions to interact with videos are here (grab video height, duration and much more)](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions#video-functions)
 
 ### Video Commands
 
