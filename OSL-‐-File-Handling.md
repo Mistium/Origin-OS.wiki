@@ -41,8 +41,7 @@
 # originOS v4.3.7 or later
 12. **file "install_type" type_code(`examples:app/osl/icn`) file_type_icon(`this is written in icn`) file_type(`examples:3d Model/Script/Application`)**:
     - Adds a new file type to the os system
-    - Example:
-       - `file "install_type" "txt" "c #588fbf w 6 square 0 -2 5 6 square -2 3 3 5 w 3 c #335776 line 2 9.5 6.5 5 cont 2 5 cont 2 9.5 w 2 line -4 1 4 1 line -4 -3 0 -3 line -4 -7 2 -7" "Text File"`
+    - Example:`file "install_type" "txt" "c #588fbf w 6 square 0 -2 5 6 square -2 3 3 5 w 3 c #335776 line 2 9.5 6.5 5 cont 2 5 cont 2 9.5 w 2 line -4 1 4 1 line -4 -3 0 -3 line -4 -7 2 -7" "Text File"`
 
 These commands and file attributes allow for file management and manipulation within the OriginOS environment. They enable you to work with files, open them, render them, and perform various operations on them.
 
