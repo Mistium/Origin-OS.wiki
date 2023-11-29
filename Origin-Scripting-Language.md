@@ -13,7 +13,12 @@ Origin Scripting Language (OSL) is the primary system scripting language for ori
 
 [OSL Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions)
 
+## Environment
+
+[Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
+
 ## Data
+
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
 [Data Types](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Data-Types)
