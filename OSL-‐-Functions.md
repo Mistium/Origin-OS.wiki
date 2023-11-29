@@ -62,7 +62,7 @@ These functions and operators provide essential tools for performing various log
 ---
 
 ## Video Functions
-[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-UI-Elements#video-player)
+[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL---UI-Elements#video-player)
 
 - `url` = any string of a video url
 
