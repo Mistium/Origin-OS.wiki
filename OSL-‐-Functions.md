@@ -87,11 +87,11 @@ These functions and operators provide essential tools for performing various log
 
 - `.reverse` - the input in reverse (works on arrays and strings)
 
-- `.index` - returns the first index of a string in another string
+- `.index(in1)` - returns the first index of a string in another string
 
 - `.replace(in1,in2)` - returns the input string with in1 replaced with in2
 
-- `.regex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
+- `.matchregex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
 
 - `.left(in1)` - gets in1 number of characters from the left of the input string
 
