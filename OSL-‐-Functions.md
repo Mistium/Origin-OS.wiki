@@ -38,6 +38,8 @@ These commands allow you to create and interact with various UI elements and det
 
 - `.defined` - Checks whether the variable with the specified name has any data (is defined). It returns `true` if the variable is defined and `false` otherwise.
 
+- `.matchregex("regex")` - returns a true or false based on whether or not the input string matches the input regex 
+
 These functions and operators provide essential tools for performing various logical and data manipulation operations in programming, making it possible to work with different data types and conditions.
 
 ### Older Type Functions ( Replaced by ".istype()" )
@@ -91,7 +93,7 @@ These functions and operators provide essential tools for performing various log
 
 - `.replace(in1,in2)` - returns the input string with in1 replaced with in2
 
-- `.matchregex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
+- `.regex(in1)` - matches the input string and returns an array of matches to the in1 regular expression
 
 - `.left(in1)` - gets in1 number of characters from the left of the input string
 
