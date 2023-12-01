@@ -41,7 +41,7 @@ Title is a string of the name of the song or video
 Subtext is a string of some extra info
 Icon is a url, pointing to a png
 
-Applications can access now playing using the global variables [here]()
+Applications can access now playing using the global variables [here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Global-Variables#now-playing)
 
 Example of the now playing system being used in a dock module:
 <br>
