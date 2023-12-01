@@ -67,7 +67,7 @@ Global variables are osl variables, accessed like you would with any osl variabl
 
 - **cursor**: The current state of the cursor.
 
-- **system_accent**: The default application accent color.
+- **global_accent**: The default application accent color.
 
 - **focused_application**: The window ID of the application currently in focus.
 
