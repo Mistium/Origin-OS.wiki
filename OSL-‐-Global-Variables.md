@@ -128,3 +128,7 @@ Global variables are osl variables, accessed like you would with any osl variabl
 - **nowplaying_mediaurl**: The url of the current media
 
 - **nowplaying_title**: The title of the media
+
+- **nowplaying_icon**: The url for the image of the current media
+
+- **nowplaying_subtext**: Secondary data for the current media
