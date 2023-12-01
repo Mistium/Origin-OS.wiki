@@ -1,6 +1,6 @@
 # Video Player
 
-## Video Funtions
+## Video Functions
 
 - `url` = any string of a video url
 
