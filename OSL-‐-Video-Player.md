@@ -1,7 +1,6 @@
 # Video Player
 
-## Video Functions
-[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#video-player)
+## Video Funtions
 
 - `url` = any string of a video url
 
