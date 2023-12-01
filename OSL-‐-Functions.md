@@ -16,11 +16,7 @@ Key detection is done using the following commands:
    - Function: Returns whether the space key is currently down.
    - Example: `"space".pressed`
 
-2. `"space".released`:
-   - Function: Returns whether the space key is currently up.
-   - Example: `"space".released`
-
-3. `"space".onpress`:
+2. `"space".onpress`:
    - Function: Returns true on the same frame that the space key is pressed.
    - Example: `"space".onpress`
 
