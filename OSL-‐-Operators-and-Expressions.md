@@ -16,22 +16,22 @@ data (operator) data2
 
 ## Operators
 
-1. +
+1. `"+"`
  - (if both data are integers) adds the number on the right and left together
  - (if either data is not an integer) joins the right and left with a space in-between
-2. ++
+2. `"++"`
  - (if both data are arrays) concatenates the two arrays together
    - example: ["hello"] ++ ["wow"] would become ["hello","wow"]
  - (else) joins the two sides together with no spaces
-3. "-"
+3. `"-"`
  - takes the number on the right away from the number on the left
-4. "/"
+4. `"/"`
  - divides the number on the left by the number on the right
-5. "*"
+5. `"*"`
  - multiplies the number on the left and right together
-6. "%"
+6. `"%"`
  - runs modulus on the left number using the right number
-7. "^"
+7. `"^"`
  - runs an exponential on the left number
  - `2 ^ 2 is 2 squared` `2 ^ 3 is 2 cubed` 
 
