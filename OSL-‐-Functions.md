@@ -60,23 +60,6 @@ These functions and operators provide essential tools for performing various log
 
 ---
 
-## Video Functions
-[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#video-player)
-
-- `url` = any string of a video url
-
-- `url.videoinfo("loaded")` - true or false if a video is loaded
-
-- `url.videoinfo("duration")` - integer in seconds of the video length
-
-- `url.videoinfo("width")` - integer in pixels of the video width
-
-- `url.videoinfo("height")` - integer in pixels of the video height
-
-- `url.videoinfo("current_time")` - integer in seconds of the current time through the video
-
----
-
 ## String Functions
 
 - `.type` - returns the data type of the input
