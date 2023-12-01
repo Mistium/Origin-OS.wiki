@@ -1,8 +1,22 @@
-## Video Player
+# Video Player
 
-[Functions to interact with videos are here (grab video height, duration and much more)](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions#video-functions)
+## Video Functions
+[Video Commands Can be Found Here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#video-player)
 
-### Video Commands
+- `url` = any string of a video url
+
+- `url.videoinfo("loaded")` - true or false if a video is loaded
+
+- `url.videoinfo("duration")` - integer in seconds of the video length
+
+- `url.videoinfo("width")` - integer in pixels of the video width
+
+- `url.videoinfo("height")` - integer in pixels of the video height
+
+- `url.videoinfo("current_time")` - integer in seconds of the current time through the video
+
+
+## Video Commands
 
 The video player is useful for.. well videos
 
@@ -18,7 +32,7 @@ The video player is useful for.. well videos
 
 <img src=https://github.com/Mistium/Origin-OS/assets/92952823/365d39be-d232-41f0-a46c-10158fd510bc width=50%>
 
-### Now Playing
+## Now Playing API
 
 Title, Subtext and Icon are the variables used with the nowplaying system to allow other apps to access current media
 
