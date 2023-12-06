@@ -19,14 +19,6 @@
 
 ---
 
-## Window Title:
-
-- **window "title" "Window_name"**:
-  - Allows you to set the title of the current window to the specified name.
-  - Example: `window "title" "My App"` sets the window's title to "My App."
-
----
-
 ## Showing/Hiding Window:
 
 - **window "show"/"hide"**:
