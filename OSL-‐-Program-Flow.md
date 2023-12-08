@@ -39,9 +39,9 @@ if condition "command" else "command"
   - The `loop` statement is used to repeat a block of code a specified number of times.
   - Example: `loop number-of-times (`
 
-- `until condition (commands)`:
-  - The `until` statement is used to repeat a block of code until a condition is met.
-  - Example: `until boolean (`
+- `while condition (commands)`:
+  - The `while` statement is used to repeat a block of code while a condition is true.
+  - Example: `while boolean (`
 
 ## Control Flow (goto and label):
 
