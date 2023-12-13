@@ -40,7 +40,7 @@ Example hex codes:
 
 ## Main Ui Elements
 
-- `square px-width px-height outline-px-width filled invisible?` - draws a rectangle centered on the draw cursor
+- `square px-width px-height border_weight filled invisible?` - draws a rectangle centered on the draw cursor
 
 - `icon "icon-name"/"raw-icon-data" size` - draws an icon centered on the draw cursor<br>
 Example Of Icon Render:<br>
@@ -54,8 +54,13 @@ Example Of Text Render:<br>
 
 - `image "url" width_in_pixels` - Renders an image from the web or from a data uri with a specified width
 
-All of the above set the `clicked` and `touching_mouse` variables
+All of the above set the `clicked` and `touching_mouse` and `onclick` variables
 
+### originOS v4.4.2 and above
+
+triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight
+
+^^ the triangle element is not clickable
 
 ---
 
