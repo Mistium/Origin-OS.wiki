@@ -58,7 +58,7 @@ All of the above set the `clicked` and `touching_mouse` and `onclick` variables
 
 ### originOS v4.4.2 and above
 
-triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight
+- `triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight`
 
 ^^ the triangle element is not clickable
 
