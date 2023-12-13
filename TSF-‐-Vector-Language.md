@@ -52,9 +52,11 @@ pendown
 
 - `pu` or `penup`: Lifts the pen to prevent drawing.
 - `pd` or `pendown`: Places the pen down to start drawing.
+- `ps` or `setpensize`: Sets the width of the pen
 - `fd int` or `forward int`: Moves the turtle forward by the specified integer units.
+- `bk int` or `backward int`: Moves the turtle backward by the specified integer units.
 - `h` or `home`: Sets the turtle back to its starting position.
-- `seth` or `setheading angle`: Sets the turtle's heading (direction) to the specified angle.
+- `seth angle` or `setheading angle`: Sets the turtle's heading (direction) to the specified angle.
 - `lt degrees` or `left degrees`: Turns the turtle left by the specified number of degrees.
 - `rt degrees` or `right degrees`: Turns the turtle right by the specified number of degrees.
 - `int times [ actions ]`: Runs the enclosed actions the specified number of times.
