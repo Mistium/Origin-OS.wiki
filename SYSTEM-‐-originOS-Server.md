@@ -8,7 +8,7 @@ This was mostly implemented for fun but you can store extra data along with your
 
 ## New_Account
 
-Terminal: `account create [username] [plaintext_password]`
+Terminal: `network "signup" [username] [plaintext_password]`
 
 ### Possible errors:
 
@@ -19,7 +19,7 @@ Terminal: `account create [username] [plaintext_password]`
 
 ## Update
 
-Terminal: `account update [key] [value]`
+Terminal: `network "update" [key] [value]`
 
 Some keys are:
 
@@ -29,7 +29,7 @@ Some keys are:
 
 ## Link
 
-Terminal: `account link [platform] [value]`
+Terminal: `network "link" [platform] [value]`
 
 Supported platforms:
 
@@ -40,7 +40,7 @@ Supported platforms:
 
 This command allows you to log into an origin account
 
-terminal: `login [username] [password_as_plaintext]`
+terminal: `network "login" [username] [password_as_plaintext]`
 
 Your payload is sent in this format
 
@@ -51,13 +51,14 @@ Your payload is sent in this format
 ]
 ```
 
-### Errors:
+### Responses:
 
 - "Invalid Details" The login details are wrong
+- "Successful Login" You are now logged in on the server
 
 ## Get_Account_Username
 
-Terminal: `account fetch [username]`
+Terminal: `network "search" [username]`
 
 ### Example response:
 
