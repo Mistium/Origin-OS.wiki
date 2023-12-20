@@ -5,10 +5,10 @@ Json is a major part of large data storage in osl. It allows for much more compl
 OSL has array documentation here: [Array Documentation](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
 ## Defining Json objects and arrays
-
+```
 object = {"key":"data","key2":"data2"}
 array = ["data","data2","data3"]
-
+```
 ---
 
 You can store arrays in arrays 😱
@@ -21,15 +21,30 @@ Official JSON docs: [Json Documentation](https://www.json.org/json-en.html)
 array.[itemid] = "data"
 
 ## Setting json keys
+```
 object.key("key") = "data"
 object."key" = "data"
-
+```
 ## Examples
-
+```
 array = ["data",["data2","data3"]]
 
 temp = array.[2]
 temp.[2] = "data4"
 array.[2] = temp
+```
+If you run the above code, array is now equal to ["data",["data2","data4"]]
 
-array is now equal to ["data",["data2","data4"]]
+# ARRAY INDEXES START AT 1!!
+```
+item_of_array = array.[index]
+^ Newer replacement command ^
+
+item_of_array = array.item(index)
+^ Old Command (Not in wide use anymore) ^
+```
+```
+key_of_object = object.["key"]
+key_of_object = object."key"
+key_of_object = object.key("key")
+```
