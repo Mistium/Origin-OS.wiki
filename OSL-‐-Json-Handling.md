@@ -17,10 +17,12 @@ array = [["data","data2"],"data3","data4"]
 
 Official JSON docs: [Json Documentation](https://www.json.org/json-en.html)
 
-## Setting data in json
-
+## Setting json array items
 array.[itemid] = "data"
+
+## Setting json keys
 object.key("key") = "data"
+object."key" = "data"
 
 ## Examples
 
