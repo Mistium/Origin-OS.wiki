@@ -2,7 +2,7 @@
 
 Files are stored in one massive array that is saved and loaded from local storage when the user loads originOS
 
-Each file has 13 entries
+Each file has 14 entries
 
 Those entries consist of:
 
@@ -39,3 +39,6 @@ Those entries consist of:
 
 13. **permissions**:
     - Stores the permissions needed to access this file by any application.
+
+14. **Uuid**:
+    - A unique identifier for the system to use for each file (you don’t need to worry about this)
