@@ -17,9 +17,11 @@ Those entries consist of:
    - A file path indicating the location of the file.
 
 4. **data**,
+   - this is the main file data, where osl scripts keep their actual program data, folders have an array of files that they contain and most files use this as the main data storage.
 5. **data2**,
-6. **data3**,
-7. **data4**:
+   - in a folder this data field stores how many files are inside itself however, this may soon be unnecessary
+6. **x**,
+7. **y**:
     - These are fields for various data associated with the file. Each field may store different data related to the file.
 
 8. **id**:
