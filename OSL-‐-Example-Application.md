@@ -12,10 +12,14 @@ mainloop:
 variable = variable + 1
 // sets variable to itself + 1
 
+goto 0 0
+// sets the location for the next ui command to be drawn
+
 colour #fff ⚪ 
 // sets the colour to white
 
 text variable 10
+// this renders text that says the value of "variable" at 0,0 that has the colour white and a size of 10
 
 import "win-buttons"
 ```
