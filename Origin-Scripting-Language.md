@@ -9,11 +9,11 @@ if you have questions on how to program specific things, join my [discord server
 
 [Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables)
 
-[UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements)
+[UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
 [Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor)
 
-[OSL Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions)
+[OSL Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions) (.len and the such)
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
