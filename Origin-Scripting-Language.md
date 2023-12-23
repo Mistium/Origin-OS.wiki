@@ -1,6 +1,6 @@
 Origin Scripting Language (OSL) is the primary system scripting language for originOS, a user interface platform or operating system. It is designed to facilitate various tasks, such as data management, GUI (Graphical User Interface) creation, and application development within the originOS environment.
 
-if you have questions on how to program specific things, join my [discord server](https://discord.gg/ReyzwPx2g9) and dm me your questions, i don't mind lol.
+if you have questions on how to program specific things, join my [discord server](https://discord.gg/ReyzwPx2g9) and dm me your questions, i don't mind :D
 
 # Categories:
 
