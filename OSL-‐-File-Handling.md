@@ -49,6 +49,4 @@ file "install_type" "txt" "c #588fbf w 6 square 0 -2 5 6 square -2 3 3 5 w 3 c #
 
 These commands and file attributes allow for file management and manipulation within the OriginOS environment. They enable you to work with files, open them, render them, and perform various operations on them.
 
-You can find the file id of the current window's app file using the "current_file" variable
-
 - (v4.2.4) You can get the file path of the current window's app file with the "current_file_path" variable
