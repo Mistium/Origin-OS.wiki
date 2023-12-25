@@ -40,7 +40,7 @@ Example hex codes:
 
 ## Main Ui Elements
 
-- `square px-width px-height border_weight filled invisible?` - draws a rectangle centered on the draw cursor
+- `square px-width px-height border_weight 0 invisible?` - draws a rectangle centered on the draw cursor
 
 - `icon "icon-name"/"raw-icon-data" size` - draws an icon centered on the draw cursor<br>
 Example Of Icon Render:<br>
@@ -66,11 +66,15 @@ All of the above set the `clicked` and `touching_mouse` and `onclick` variables
 
 ## Other Ui
 
+- `input px-width px-height "input_id" "default_text" border_weight text_colour`
+  - "Input_id" is the identifier for the input, for example if you have a input with the id of `"test"` you would get the value of the text inside it with the variable "input_test" and you could set the text inside the input with `input_test = "string"`
+  - "Default_text" is the text that is shown when the user doesn't have the input selected and the input's value is null
+  - "Text_colour" is the colour of the text inside the input
+  - Example: `input 300 20 "test" "type here!" 10 #fff`
+
 - `hitbox width height checkx checky` - This command acts like a hidden square.
-
-You can check the "collided" variable for if checkx and checky are inside the hitbox.
-
-`hitbox "hide"` and `hitbox "show"` allow you to show all the hitboxes being rendered in a window
+  - You can check the "collided" variable for if checkx and checky are inside the hitbox.
+  - `hitbox "hide"` and `hitbox "show"` allow you to show all the hitboxes being rendered in a window
 
 ---
 
