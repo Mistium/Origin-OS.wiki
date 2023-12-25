@@ -1,12 +1,12 @@
 # About
 
-OSL functions are pieces of code that you append onto data or other functions to modify their output
+OSL methods are pieces of code that you append onto data or other methods to modify their output
 
 for example 
 
 "hello".len will not return "hello" anymore but instead it will return the integer 5
 
-# Key Pressed Functions
+# Key Pressed Methods
 
 ## Code-Based Inputs:
 
@@ -20,7 +20,7 @@ Key detection is done using the following commands:
 
 These commands allow you to create and interact with various UI elements and detect key presses within your graphical user interface or game. You can use these commands to design user interfaces and implement interactivity based on user input.
 
-## Boolean Functions
+## Boolean Methods
 
 - `.not` : Flips a boolean value.
   - `true.not` returns false because `not true` is false
@@ -66,7 +66,7 @@ These functions and operators provide essential tools for performing various log
 
 ---
 
-## String Functions
+## String Methods
 
 - `.type`
   - returns the data type of the input
@@ -97,7 +97,7 @@ These functions and operators provide essential tools for performing various log
 
 ---
 
-## Number Functions
+## Number Methods
 
 - `.abs` - Returns the absolute value of any input.
   - `1.abs` returns `1`.
@@ -109,7 +109,7 @@ These functions and operators provide essential tools for performing various log
 - `.sqrt`
   - Returns the square root of the input
 
-### Trigonometric Functions:
+### Trigonometric Methods:
 
 - `.sin`
   - Calculates the sine of the input.
@@ -118,27 +118,27 @@ These functions and operators provide essential tools for performing various log
 - `.tan`
   - Calculates the tangent of the input.
 
-### Rounding:
+### Rounding Methods:
 
 - `.round`
-  - Rounds a number to the nearest whole number (integer).
+  - Rounds a number to the nearest integer.
 - `.ceiling`
-  - Rounds a number up to the nearest whole number (integer).
+  - Rounds a number to the nearest and biggest integer.
 - `.floor`
-  - Rounds a number down to the nearest whole number (integer).
+  - Rounds a number to the nearest and smallest integer.
 
 ### Arithmetic Operations:
 
-- `.multiply(int)` : Multiplies a number by the specified integer.
+- `.multiply(int)`: Multiplies a number by the specified integer.
   - Example: `2.5.multiply(2)` or `2.5.*(2)` returns `10`.
 
-- `.divide(int)` : Divides a number by the specified integer.
+- `.divide(int)`: Divides a number by the specified integer.
   - Example: `10.divide(2)` or `10./(2)` returns `5`.
 
-- `.add(int)` : Adds an integer to the number.
+- `.add(int)`: Adds an integer to the number.
   - Example: `3.add(2)` or `3.+(2)` returns `5`.
 
-- `.minus(int)` : Subtracts an integer from the number.
+- `.minus(int)`: Subtracts an integer from the number.
   - Example: `7.minus(2)` or `7.-(2)` returns `5`.
 
 These commands and functions allow for basic arithmetic and mathematical operations, making it possible to perform various calculations and manipulations on numeric values within originOS applications.
@@ -147,7 +147,7 @@ These commands and functions allow for basic arithmetic and mathematical operati
 
 - `.dist(,)` : finds the distance between two x y values
   - Example: `[10,5,10,0].dist()` returns 5
-  - Or     : `[10,5].dist(10,0)` returns 5
+  - Or: `[10,5].dist(10,0)` returns 5
   - Data in:`[x1,y1,x2,y2].dist()` or `[x1,y1].dist(x2,y2)`
 
 - `.getcol` : gets the colour at an x,y
