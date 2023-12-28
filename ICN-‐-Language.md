@@ -25,7 +25,7 @@
   - Sets the color of subsequent objects using a hexadecimal color code.
   
 - **w int**:
-  - Sets the width of the lines in subsequent objects to the specified number value
+  - Sets the weight of the lines in subsequent objects to the specified number value
 
 ### Drawing Shapes:
 
