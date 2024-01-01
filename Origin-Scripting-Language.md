@@ -45,6 +45,8 @@ if you have questions on how to program specific things, join my [discord server
 
 [File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
 
+[Reading and writing save data](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Saving-Data-Locally)
+
 [Permissions and Configuration](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Permissions-And-Configurations)
 
 ## Other
