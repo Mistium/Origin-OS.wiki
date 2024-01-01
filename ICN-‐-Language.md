@@ -47,8 +47,8 @@
   - `cutcircle 0 0 10 9 90` creates an outline of a half circle facing right.
   - `cutcircle 0 0 10 18 90` creates an outline of a half circle facing downwards.
 
-
 [This block](https://github.com/Mistium/Origin-OS/blob/main/SystemUpdates/Systems/standalone_icn_renderer.sprite3) allows you to render .icn files easily, just pass the code and the size
 
+Icn does not support indentation
 
 These commands allow you to define and render various shapes and vectors in .Icn files, specifying their positions, colors, sizes, and orientations to create graphical elements for the GUI system.
