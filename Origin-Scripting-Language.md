@@ -5,13 +5,13 @@ if you have questions on how to program specific things, join my [discord server
 # Categories:
 
 ## Important
-[Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow)
+[Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
-[Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables)
+[Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables) (Set values)
 
 [UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
-[Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor)
+[Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
 
 [OSL Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions) (.len and the such)
 
