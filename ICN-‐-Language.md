@@ -50,5 +50,6 @@
 [This block](https://github.com/Mistium/Origin-OS/blob/main/SystemUpdates/Systems/standalone_icn_renderer.sprite3) allows you to render .icn files easily, just pass the code and the size
 
 Icn does not support indentation
+Icn does not support comments
 
 These commands allow you to define and render various shapes and vectors in .Icn files, specifying their positions, colors, sizes, and orientations to create graphical elements for the GUI system.
