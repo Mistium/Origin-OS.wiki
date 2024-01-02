@@ -13,7 +13,7 @@ if you have questions on how to program specific things, join my [discord server
 
 [Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
 
-[OSL Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions) (.len and the such)
+[OSL Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Methods) (.len and the such)
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
