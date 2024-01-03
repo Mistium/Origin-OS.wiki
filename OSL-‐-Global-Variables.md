@@ -28,7 +28,13 @@ The variables are formatted like this
 ## User
 
 - `user`: A json object of the user data
-  - `{"username":"Guest","accent":"#57cdac","pfp":"https://cdn.discordapp.com/attachments/1147471100742209566/1155532513154965634/R_1_2.png"}`
+  - ``` 
+    {
+      "username":"Guest",
+      "accent":"#57cdac",
+      "pfp":"https://cdn.discordapp.com/attachments/1147471100742209566/1155532513154965634/R_1_2.png"
+    }
+    ```
 
 - `username` : The username of the logged-in user.
   - `"Guest"`
@@ -41,7 +47,7 @@ The variables are formatted like this
 
 ## Control
 
-- `mouse_down**: Whether the left mouse button is currently pressed.
+- `mouse_down` : Whether the left mouse button is currently pressed.
   - `True`
 
 - `mouse_right` : Whether the right mouse button is currently pressed.
@@ -141,9 +147,9 @@ The variables are formatted like this
 
 ## Disk Data
 
-- **Disk_Write_Speed**: The speed of disk write operations.
+- `Disk_Write_Speed` : The speed of disk write operations.
 
-- **Disk_Read_Speed**: The speed of disk read operations.
+- `Disk_Read_Speed` : The speed of disk read operations.
 
 - `Disk_Total_Writes` : The total number of disk writes.
 
@@ -154,4 +160,12 @@ The variables are formatted like this
 ## Now Playing
 
 - `nowplaying` : A Json object that contains info on currently playing media
-  - `{"playing":false,"title":"Not Playing","url":"","icon":"","subtext":"Play A Video"}`
+  - ```
+    {
+      "playing":a boolean of if the user has paused it or not,
+      "title":"the title of the media",
+      "url":"url of the current media",
+      "icon":"url to the current media's image",
+      "subtext":"Play A Video"
+    }
+    ```
