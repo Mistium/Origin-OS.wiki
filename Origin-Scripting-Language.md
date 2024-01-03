@@ -4,13 +4,13 @@ if you have questions on how to program specific things, join my [discord server
 
 # How To:
 
-## .OSL
+### .OSL
 
 [Create an osl file](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Setting-up-a-new-project)
 
 [Run an osl file](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Running-your-osl-file)
 
-## .APP
+### .APP
 [Make a basic application]()
 
 # Documentation:
