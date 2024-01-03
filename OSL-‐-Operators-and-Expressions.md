@@ -19,6 +19,7 @@ data (operator) data2
 1. `"+"`
  - (if both data are integers) adds the number on the right and left together
  - (if either data is not an integer) joins the right and left with a space in-between
+ - (if data on left is array) appends data on right to the array
 2. `"++"`
  - (if both data are arrays) concatenates the two arrays together
    - example: ["hello"] ++ ["wow"] would become ["hello","wow"]
