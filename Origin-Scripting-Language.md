@@ -15,7 +15,7 @@ if you have questions on how to program specific things, join my [discord server
 
 # Documentation:
 
-## Important
+### Important
 [Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
 [Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables) (Set values)
@@ -28,11 +28,11 @@ if you have questions on how to program specific things, join my [discord server
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
-## Environment
+### Environment
 
 [Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
 
-## Data
+### Data
 
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
@@ -46,13 +46,13 @@ if you have questions on how to program specific things, join my [discord server
 
 [Time and Timestamps](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Time)
 
-## Inputs
+### Inputs
 
 [Text Input](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#:~:text=input%20px%2Dwidth%20px%2Dheight%20%22input_id%22%20%22default_text%22%20border_weight%20text_colour)
 
 [Colour Picker](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Colour-Picker)
 
-## Files
+### Files
 
 [File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
 
@@ -60,7 +60,7 @@ if you have questions on how to program specific things, join my [discord server
 
 [Permissions and Configuration](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Permissions-And-Configurations)
 
-## Other
+### Other
 
 [Network](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Network)
 
