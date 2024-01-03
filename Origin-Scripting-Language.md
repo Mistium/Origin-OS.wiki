@@ -13,7 +13,7 @@ if you have questions on how to program specific things, join my [discord server
 ## .APP
 [Make a basic application]()
 
-# Categories:
+# Documentation:
 
 ## Important
 [Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
