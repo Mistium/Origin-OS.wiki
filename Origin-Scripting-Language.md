@@ -8,6 +8,8 @@ if you have questions on how to program specific things, join my [discord server
 
 [Run an osl file]()
 
+[Make a basic application]()
+
 # Categories:
 
 ## Important
