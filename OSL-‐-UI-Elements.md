@@ -40,22 +40,45 @@ Example hex codes:
 
 ## Main Ui Elements
 
-- `square px-width px-height border_weight 0 invisible?` - draws a rectangle centered on the draw cursor
+- `square px-width px-height border_weight 0 invisible?` 
+  - Function: draws a rectangle centered on the draw cursor
 
-- `icon "icon-name"/"raw-icon-data" size` - draws an icon centered on the draw cursor<br>
-Example Of Icon Render:<br>
+- `icon "icon-name"/"raw-icon-data" size`
+  - Function: draws an icon centered on the draw cursor<br>
+  - Example Of Icon Render:<br>
     <img src=https://github.com/Mistium/Origin-OS/assets/92952823/bfd3b5ee-7a7c-4812-a0c9-3357b9ad5137>
 
-- `text "text-to-draw" size` - Renders text at the draw cursor with a size<br>
-Example Of Text Render:<br>
+- `text "text-to-draw" size`
+  - Function: Renders text at the draw cursor with a size<br>
+  - Example Of Text Render:<br>
     <img src=https://github.com/Mistium/Origin-OS/assets/92952823/6048f993-3552-48c2-aef4-d23d0d7c45ab>
 
-- `text "fileurl" "setfont"` - Sets the font of all subsequent text to a specific text file in the system
+- `text "fileurl" "setfont"`
+  - Function: Sets the font of all subsequent text to a specific text file in the system
 
-- `image "url" width_in_pixels` - Renders an image from the web or from a data uri with a specified width
+- `image "url" width_in_pixels`
+  - Function: Renders an image from the web or from a data uri with a specified width
 
 All of the above set the `clicked` and `touching_mouse` and `onclick` variables
 
+- `toggle`
+   - Parameters: id, size
+   - Function: Draws a toggle switch.
+   - Example: `toggle notificationToggle 10`
+
+- `slider`
+   - Parameters: width, height, id
+   - Function: Draws a slider.
+   - Example: `slider 200 20 volumeSlider`
+
+- `bar`:
+   - Parameters: width, height, rounding, percent (0-1)
+   - Function: Draws a progress bar.
+   - Example: `bar 300 10 5 0.75`
+
+5. **input_id**:
+   - Function: Sets data for an input element.
+   - Example: `input_identifier = set-data`
 ### originOS v4.4.2 and above
 
 - `triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight`
