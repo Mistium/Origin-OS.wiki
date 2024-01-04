@@ -28,6 +28,8 @@ if you have questions on how to program specific things, join my [discord server
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
+[Subroutines](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines)
+
 ### Environment
 
 [Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
