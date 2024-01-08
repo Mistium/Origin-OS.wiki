@@ -43,15 +43,6 @@ if condition "command" else "command"
   - The `while` statement is used to repeat a block of code while a condition is true.
   - Example: `while boolean (`
 
-## Control Flow (goto and label):
-
-- `goto "label_name"`:
-  - The `goto` command is used to jump to a specified label within the script.
-  - Example: `goto "label_name"`
-
-- `label_name:`:
-  - The `label` command defines a label that can be used as a target for the `goto` command.
-
 ## Including External Files:
 
 - `import "file_path"` or `import "file_name" "file_type"`:
