@@ -5,17 +5,6 @@ for example
 
 ---
 
-# Commands
-
-`goto 100 0`
-
-[`square 50 50 10 1`](https://github.com/Mistium/Origin-OS/wiki/OSL-UI-Elements#main-ui-elements)
-
-draws a square at 100 0
-The goto command in OSL (Origin Scripting Language) is used to move the drawing cursor to a specific location on the screen. It takes two parameters:
-
----
-
 # Goto
 
 The first parameter is the x-coordinate. It represents the horizontal position of the cursor.
@@ -99,20 +88,20 @@ The set_x and set_y commands in originOS v4.2.4 or later allow precise control o
 
 ## Set X Coordinate
 
-The `set_x` command adjusts the horizontal position of the cursor to the specified value.
+The set_x command adjusts the horizontal position of the cursor to the specified value.
 
 Example:
-```lua
+```
 set_x 50
 ```
 In this example, the x-coordinate of the cursor is set to 50.
 
 ## Set Y Coordinate
 
-The `set_y` command adjusts the vertical position of the cursor to the specified value.
+The set_y command adjusts the vertical position of the cursor to the specified value.
 
 Example:
-```lua
+```
 set_y 75
 ```
 Here, the y-coordinate of the cursor is set to 75.
