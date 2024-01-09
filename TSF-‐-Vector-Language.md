@@ -3,7 +3,7 @@
 
 #### Drawing an Octagon:
 
-```tsf
+```lua
 penup
 setpensize 3
 forward 5
@@ -26,7 +26,7 @@ pendown
 
 #### Drawing a Square:
 
-```tsf
+```lua
 penup
 setpensize 3
 setheading 90
