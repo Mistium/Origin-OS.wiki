@@ -1,132 +1,168 @@
-# About
+## Basics
 
-OSL uses ui commands to draw images, rectangles, icons and wayyyy more.
-
-These are the backbone of your application gui
-
-UI is rendered once every frame.
-This is non negotiable with the system
-
-? means the input is a boolean
+- **Rendering Frequency:** UI is rendered once every frame; this is non-negotiable within the system.
 
 ## Icon Info
 
-Icons are pulled from files. Use the file name 
-
-of a icon on the computer to render it or just plain
-
-icon data.
-
----
+Icons are sourced from files using either the file name or raw icon data.
 
 ## Colour Commands
 
-`colour #hexcode`
+- `colour #hexcode` or `c #hexcode`: Sets the current colour for subsequent UI elements.
+- OSL supports hexadecimal colours and single-value RGB colours.
 
-`c #hexcode`
+   Example:
+   ```
+   colour #3498db
+   c #3498db
+   ```
 
-sets the current colour of any subsequent ui
+## Main UI Elements
 
-### Colour Info
+1. **Square:**
+   - `square px-width px-height border_weight 0 invisible?`
+   - Function: Draws a centered rectangle on the draw cursor.
 
-OSL uses hexadecimal colours in most of it's system however,
-single value rgb colours are supported too.
+   Example:
+   ```
+   square 100 50 5 0 false
+   ```
 
-Example hex codes:
-`#fff`
-`#ffffff`
+2. **Icon:**
+   - `icon "icon-name"/"raw-icon-data" size`
+   - Function: Draws a centered icon on the draw cursor.
 
----
+   Example:
+   ```
+   icon "my_icon" 20
+   ```
 
-## Main Ui Elements
+3. **Text:**
+   - `text "text-to-draw" size`
+   - Function: Renders text at the draw cursor with a specified size.
+   - `text "fileurl" "setfont"`
+   - Function# : Sets the font for subsequent text to a specific text file.
 
-- `square px-width px-height border_weight 0 invisible?` 
-  - Function: draws a rectangle centered on the draw cursor
+   Example:
+   ```
+   text "Hello, World!" 16
+   ```
 
-- `icon "icon-name"/"raw-icon-data" size`
-  - Function: draws an icon centered on the draw cursor<br>
-  - Example Of Icon Render:<br>
-    <img src=https://github.com/Mistium/Origin-OS/assets/92952823/bfd3b5ee-7a7c-4812-a0c9-3357b9ad5137>
+4. **Image:**
+   - `image "url" width_in_pixels`
+   - Function: Renders an image from the web or a data URI with a specified width.
 
-- `text "text-to-draw" size`
-  - Function: Renders text at the draw cursor with a size<br>
-  - Example Of Text Render:<br>
-    <img src=https://github.com/Mistium/Origin-OS/assets/92952823/6048f993-3552-48c2-aef4-d23d0d7c45ab>
+   Example:
+   ```
+   image "https://example.com/image.jpg" 120
+   ```
 
-- `text "fileurl" "setfont"`
-  - Function: Sets the font of all subsequent text to a specific text file in the system
-
-- `image "url" width_in_pixels`
-  - Function: Renders an image from the web or from a data uri with a specified width
-
-All of the above set the `clicked` and `touching_mouse` and `onclick` variables
-
-- `toggle`
-   - Parameters: id, size
+5. **Toggle**:
+   - `toggle id size`
    - Function: Draws a toggle switch.
-   - Example: `toggle notificationToggle 10`
 
-- `slider`
-   - Parameters: width, height, id
+   Example:
+   ```
+   toggle myToggle 15
+   ```
+
+### All of the above set the `clicked`, `touching_mouse`, and `onclick` variables
+
+6. Slider
+   - `slider width height id`
    - Function: Draws a slider.
-   - Example: `slider 200 20 volumeSlider`
+   Example:
+   ```
+   slider 200 20 volumeSlider
+   ```
 
-- `bar`:
-   - Parameters: width, height, rounding, percent (0-1)
+7. Bar
+   - `bar width height rounding percent`
    - Function: Draws a progress bar.
-   - Example: `bar 300 10 5 0.75`
 
-5. **input_id**:
-   - Function: Sets data for an input element.
-   - Example: `input_identifier = set-data`
-### originOS v4.4.2 and above
+   Example:
+   ```
+   bar 300 10 5 0.75
+   ```
 
-- `triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight`
+8. Input
+   - `input px-width px-height "input_id" "default_text" border_weight text_colour`
+   - Function: Renders an input field.
 
-^^ the triangle element is not clickable
+   Example:
+   ```
+   input 300 20 "test" "type here!" 10 #fff
+   ```
 
----
+## Triangle
 
-## Other Ui
+- **Command:**
+  - `triangle point1_x point1_y point2_x point2_y point3_x point3_y border_weight`
 
-- `input px-width px-height "input_id" "default_text" border_weight text_colour`
-  - "Input_id" is the identifier for the input, for example if you have a input with the id of `"test"` you would get the value of the text inside it with the variable "input_test" and you could set the text inside the input with `input_test = "string"`
-  - "Default_text" is the text that is shown when the user doesn't have the input selected and the input's value is null
-  - "Text_colour" is the colour of the text inside the input
-  - Example: `input 300 20 "test" "type here!" 10 #fff`
+- **Function:**
+  - Draws a triangle with specified vertices on the draw cursor.
 
-- `hitbox width height checkx checky` - This command acts like a hidden square.
-  - You can check the "collided" variable for if checkx and checky are inside the hitbox.
-  - `hitbox "hide"` and `hitbox "show"` allow you to show all the hitboxes being rendered in a window
+- **Parameters:**
+  - `point1_x`: x-coordinate of the first vertex.
+  - `point1_y`: y-coordinate of the first vertex.
+  - `point2_x`: x-coordinate of the second vertex.
+  - `point2_y`: y-coordinate of the second vertex.
+  - `point3_x`: x-coordinate of the third vertex.
+  - `point3_y`: y-coordinate of the third vertex.
+  - `border_weight`: Thickness of the triangle's border.
 
----
+- **Example:**
+  ```
+  triangle 10 20 30 40 50 60 2
+  ```
+  In this example, a triangle is drawn with vertices at (10, 20), (30, 40), and (50, 60), with a border thickness of 2.
+  The vertices are offset by the xy of the triangle element
+
+- **Note:**
+  - The triangle element is not clickable. It serves as a visual element without interactive functionality.
+
+This command allows you to create triangles with specific vertices, providing flexibility in designing geometric shapes within the UI.
+
+## Other UI
+
+- `hitbox width height checkx checky`: Acts like a hidden square for collision detection.
+  - `hitbox "hide"` and `hitbox "show"` allow showing/hiding hitboxes.
+
+   Example:
+   ```
+   hitbox 50 50 0 0
+   ```
 
 ## Pen
 
-The pen draws a line behind the draw cursor
+The pen draws a line behind the draw cursor.
 
-- `pen "down"/"up"` - lifts or lowers the pen
+- `pen "down"/"up"`: Lifts or lowers the pen.
+- `pen "size" pen-size`: Sets the size of the pen.
 
-- `pen "size" pen-size` - Sets the size of the pen
+   Example:
+   ```
+   pen "down"
+   ```
 
-## Image Manipulation
-
-In versions of originOS 4.2.7 and upwards you can manipulate how images are displayed using commands to change their direction, and stretched width and height
+## Image Manipulation (v4.2.7 and above)
 
 ### Stretch
-- `stretch "x" 100` - (sets the width of the image to its normal width)
+- `stretch "x" 100`: Sets the width of the image to its normal width.
+- `stretch "y" 50`: Sets the height of the image to half its normal height.
 
-- `stretch "y" 50` - (sets the height of the image to half it's normal height)
-
-You can access the current x stretch and y stretch using the variables "x_stretch" and "y_stretch"
+   Example:
+   ```lua
+   stretch "x" 120
+   ```
 
 ### Rotate
-- `direction 90` - (points right)
+- `direction 90`: Points right.
+- `direction -45`: Points top left.
+- `turnleft 10`: Changes direction by 10 degrees counterclockwise.
+- `turnright 20`: Changes direction by 20 degrees clockwise.
 
-- `direction -45` - (points top left)
-
-- `turnleft 10` - (changes direction by 10 degrees counterclockwise)
-
-- `turnright 20` - (changes direction by 20 degrees clockwise)
-
-You can access the current rotation using the variable "direction"
+   Example:
+   ```lua
+   direction 45
+   ```
