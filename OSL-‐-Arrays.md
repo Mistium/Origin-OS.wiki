@@ -3,7 +3,7 @@
 Arrays in OSL are defined by `[]` and can have any length and any data type in any item. This flexibility allows for arrays of arrays with JSON objects and integers in the same structure.
 
 Example array:
-```osl
+```json
 ["Hello", "Wow", 100, {"huh": 10}]
 ```
 
@@ -14,7 +14,7 @@ Example array:
 To define an array, type the name of the array, followed by `=` and then the array data.
 
 Example:
-```osl
+```lua
 myArray = ["test", "data"]
 ```
 
@@ -23,7 +23,7 @@ myArray = ["test", "data"]
 - `.append("string")`:
    - Adds a new element (in this case, a string) to the end of an array.
    - **Example:**
-     ```osl
+     ```lua
      myArray = ["hi"]
      myArray.append("goodbye")
      ```
@@ -32,7 +32,7 @@ myArray = ["test", "data"]
 - `.index("string")`:
    - Finds the index of a specific element (string) in an array.
    - **Example:**
-     ```osl
+     ```lua
      myArray = ["hi", "goodbye"]
      index = myArray.index("hi")
      ```
@@ -41,7 +41,7 @@ myArray = ["test", "data"]
 - `.delete(int)`:
    - Removes an element at a specific index from an array.
    - **Example:**
-     ```osl
+     ```lua
      myArray = ["hi", "goodbye"]
      myArray.delete(1)
      ```
@@ -50,7 +50,7 @@ myArray = ["test", "data"]
 - `.item(int)` or `.[int]`:
    - Retrieves the item at a specific index in the array.
    - **Example:**
-     ```osl
+     ```lua
      myArray = ["hi", "goodbye"]
      item = myArray.item(1)
      ```
@@ -59,7 +59,7 @@ myArray = ["test", "data"]
 - `.join("string")`:
    - Combines all elements of an array into a single string, separated by the specified separator.
    - **Example:**
-     ```osl
+     ```lua
      myArray = ["hello", "how are you"]
      result = myArray.join(", ")
      ```
@@ -68,7 +68,7 @@ myArray = ["test", "data"]
 - `.split("string")`:
    - Splits a string into an array of substrings, separated by the specified separator.
    - **Example:**
-     ```osl
+     ```lua
      myString = "hello, how are you"
      resultArray = myString.split(" ")
      ```
