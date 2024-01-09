@@ -1,43 +1,75 @@
-# About
+# About Arrays in OSL
 
-Arrays in OSL are defined by [] and can have any length and any data type in any item
-
-So you can have arrays of arrays with json objects and integers if you really want
+Arrays in OSL are defined by `[]` and can have any length and any data type in any item. This flexibility allows for arrays of arrays with JSON objects and integers in the same structure.
 
 Example array:
+```osl
+["Hello", "Wow", 100, {"huh": 10}]
+```
 
-["Hello","Wow",100,{"huh":10}]
+## Commands
 
-# Commands
+### Defining an Array
 
-## Defining an array
+To define an array, type the name of the array, followed by `=` and then the array data.
 
-type the name of the array and then = and then the array data
+Example:
+```osl
+myArray = ["test", "data"]
+```
 
-array = ["test","data"]
+### Array Functions
 
-## Array Functions:
-
-- `.append("string")`
+- `.append("string")`:
    - Adds a new element (in this case, a string) to the end of an array.
-   - Example: `["hi"].append("goodbye")` results in `["hi", "goodbye"]`.
+   - **Example:**
+     ```osl
+     myArray = ["hi"]
+     myArray.append("goodbye")
+     ```
+     Results in `["hi", "goodbye"]`.
 
-- `.index("string")`
+- `.index("string")`:
    - Finds the index of a specific element (string) in an array.
-   - Example: `["hi", "goodbye"].index("hi")` returns `1`, with array indices starting from 1.
+   - **Example:**
+     ```osl
+     myArray = ["hi", "goodbye"]
+     index = myArray.index("hi")
+     ```
+     `index` now contains `1`, with array indices starting from 1.
 
-- `.delete(int)`
+- `.delete(int)`:
    - Removes an element at a specific index from an array.
-   - Example: `["hi", "goodbye"].delete(1)` returns `["goodbye"]`.
+   - **Example:**
+     ```osl
+     myArray = ["hi", "goodbye"]
+     myArray.delete(1)
+     ```
+     Results in `["goodbye"]`.
 
-- `.item(int)` or `.[int]`
+- `.item(int)` or `.[int]`:
    - Retrieves the item at a specific index in the array.
-   - Example: `["hi", "goodbye"].item(1)` or `["hi", "goodbye"].[1]` returns `"hi"`.
+   - **Example:**
+     ```osl
+     myArray = ["hi", "goodbye"]
+     item = myArray.item(1)
+     ```
+     `item` now contains `"hi"`.
 
-- `.join("string")`
+- `.join("string")`:
    - Combines all elements of an array into a single string, separated by the specified separator.
-   - Example: `["hello", "how are you"].join(", ")` returns `"hello, how are you"`.
+   - **Example:**
+     ```osl
+     myArray = ["hello", "how are you"]
+     result = myArray.join(", ")
+     ```
+     `result` now contains `"hello, how are you"`.
 
-- `.split("string")`
+- `.split("string")`:
    - Splits a string into an array of substrings, separated by the specified separator.
-   - Example: `"hello, how are you".split(" ")` returns `["hello,", "how", "are", "you"]`.
+   - **Example:**
+     ```osl
+     myString = "hello, how are you"
+     resultArray = myString.split(" ")
+     ```
+     `resultArray` now contains `["hello,", "how", "are", "you"]`.
