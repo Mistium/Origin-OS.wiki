@@ -38,14 +38,6 @@ Example:
 if condition "command"
 ```
 
-- `if condition "command" else "command"`:
-  - Short form with an alternative command for false condition.
-
-Example:
-```osl
-if condition "command" else "command"
-```
-
 # Looping Constructs (loop):
 
 - `loop number-of-times (commands)`:
