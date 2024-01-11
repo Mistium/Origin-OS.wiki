@@ -12,7 +12,7 @@ Icons are sourced from files using either the file name or raw icon data.
 - OSL supports hexadecimal colours and single-value RGB colours.
 
    Example:
-   ```
+   ```osl
    colour #3498db
    c #3498db
    ```
