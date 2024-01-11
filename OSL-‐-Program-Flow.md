@@ -9,7 +9,7 @@
   - The `if` statement tests a condition. If true, the code within the block (enclosed in parentheses) is executed.
 
 Example:
-```osl
+```lua
 if condition (
    command
    command
@@ -20,7 +20,7 @@ if condition (
   - The `if-else` statement allows for an alternative code block to be executed if the condition is false.
 
 Example:
-```osl
+```lua
 if condition (
    command
    command
@@ -34,7 +34,7 @@ if condition (
   - Short form: Executes a single command if the condition is true.
 
 Example:
-```osl
+```lua
 if condition "command"
 ```
 
@@ -44,7 +44,7 @@ if condition "command"
   - The `loop` statement repeats a block of code a specified number of times.
 
 Example:
-```osl
+```lua
 loop 5 (
    command
    command
@@ -55,7 +55,7 @@ loop 5 (
   - The `while` statement repeats a block of code while a condition is true.
 
 Example:
-```osl
+```lua
 while boolean (
    command
    command
@@ -68,7 +68,7 @@ while boolean (
   - The `import` command runs another OSL file's data, specifying the file by path or name and type.
 
 Example:
-```osl
+```python
 import "path/to/file.osl"
 ```
 
@@ -78,6 +78,6 @@ import "path/to/file.osl"
   - The `run` command loops through a JSON array, executing the specified commands inside the array.
 
 Example:
-```osl
+```python
 run ["command1", "command2"]
 ```
