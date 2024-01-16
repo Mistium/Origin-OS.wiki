@@ -36,6 +36,9 @@
   - Draws a single dot at the specified `(x, y)` position.
 
 - **cutcircle x y size angle filled**:
+
+  `cutcircle x y size angle(0 to 36) filled(0 to 360)`
+
   - This command creates a circle at the `(x, y)` position.
   - It sets the radius of the circle to "size."
   - It rotates the circle to the specified "angle" in degrees.
