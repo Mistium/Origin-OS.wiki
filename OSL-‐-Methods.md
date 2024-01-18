@@ -152,6 +152,7 @@ dataType = "hello".type  // dataType contains "string"
 
 - `.contents` : If the input is a variable name, it returns the value of that variable, but if it isn't, it just returns the input.
   - **Example:** `"myVar".contents` - Returns the value of the variable `myVar`.
+  - **Example:** `1.contents` - Returns the value of the variable at index `1`.
 
 ```osl
 // Example: Getting the contents of a variable
