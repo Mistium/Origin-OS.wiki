@@ -62,8 +62,10 @@ if you have questions on how to program specific things, join my [discord server
 
 [Permissions and Configuration](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Permissions-And-Configurations)
 
-### Other
+### External
 
 [Network](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Network)
 
 [Video Player](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Video-Player)
+
+[Sound Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Sound-Handling)
