@@ -93,6 +93,10 @@ Icons are sourced from files using either the file name or raw icon data.
    ```
    input 300 20 "test" "type here!" 10 #fff
    ```
+  - You can make a password input that looks like this:<br>
+    ![Screenshot 2024-01-18 at 20 19 06](https://github.com/Mistium/Origin-OS/assets/92952823/b6770c13-0f54-473f-a2a8-4d3b14eb86f9)<br>
+    by changing the input command and doing `"hidden.input_id"` instead of `"input_id"` THIS INPUT FUNCTIONS THE EXACT SAME AND THE "hidden." 
+    doesn't get used in the input's variable.
 
 ## Triangle
 
