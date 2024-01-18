@@ -6,7 +6,7 @@
 
 - `url.videoinfo("loaded")` - true or false if a video is loaded
 
-- `url.videoinfo("paused")` - true or false if a video is paused
+- `url.videoinfo("playing")` - true or false if a video is playing
 
 - `url.videoinfo("duration")` - integer in seconds of the video length
 
