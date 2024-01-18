@@ -94,9 +94,7 @@ These functions and operators provide essential tools for performing various log
   - **Example:** `42.isnumber` - Returns `true` as 42 is a number.
 
 ```osl
-# Example: Checking
-
- if a value is a number
+# Example: Checking if a value is a number
 isNumber = 42.isnumber  # isNumber is true
 ```
 
