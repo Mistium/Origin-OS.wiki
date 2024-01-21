@@ -1,5 +1,17 @@
 # HTTP Request Commands
 
+## `Sending an HTTP Request in One Line`
+
+### Description
+Sends a complete HTTP request in a single line, specifying the method, body, and URL.
+
+### Example
+```bash
+http "method" "body" "url"
+```
+
+---
+
 ## `new`
 
 ### Description
@@ -86,7 +98,7 @@ http "sendto" "https://example.com/api/resource"
 Grabs the response from the website and sets the variable called "response" to the response value.
 
 ### Example
-```c#
+```bash
 http "get_response"
 
 if response != null (
