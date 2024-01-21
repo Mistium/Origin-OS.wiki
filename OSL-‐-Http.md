@@ -1,47 +1,99 @@
-# Commands
+# HTTP Request Commands
 
-## new
+## `new`
 
-`http "new"`
+### Description
+Resets the current HTTP data, clearing any previously set values for method, type, body, and URL.
 
-resets the current http data
-
-## method
-
-`http "method" "get"`
-
-sets the currently used http method
-
-## type
-
-`http "type" "text/plain"`
-
-sets the currently used request type
-
-## body
-
-`http "body" "content goes here"`
-sets the body content for the request
-
-## sendto
-
-`http "sendto" "url"`
-
-sends the request to a url
-
-## get_response
-
-`http "get_response"`
-
-grabs the response from the website, and sets the variable called "response" to the response value
-
-(will be null when you have no response)
-
-check for a response like this:
+### Example
+```bash
+http "new"
 ```
+
+---
+
+## `method`
+
+### Description
+Sets the currently used HTTP method for the request.
+
+### Parameters
+- `"get"`: HTTP GET method
+- `"post"`: HTTP POST method
+- `"put"`: HTTP PUT method
+- `"delete"`: HTTP DELETE method
+- `"patch"`: HTTP PATCH method
+- ... (other HTTP methods)
+
+### Example
+```bash
+http "method" "get"
+```
+
+---
+
+## `type`
+
+### Description
+Sets the currently used request type or content type.
+
+### Parameters
+- `"text/plain"`: Plain text
+- `"application/json"`: JSON data
+- `"application/xml"`: XML data
+- ... (other content types)
+
+### Example
+```bash
+http "type" "text/plain"
+```
+
+---
+
+## `body`
+
+### Description
+Sets the body content for the HTTP request.
+
+### Parameters
+- Specify the content of the request body.
+
+### Example
+```bash
+http "body" "content goes here"
+```
+
+---
+
+## `sendto`
+
+### Description
+Sends the HTTP request to the specified URL.
+
+### Parameters
+- Provide the target URL where the request should be sent.
+
+### Example
+```bash
+http "sendto" "https://example.com/api/resource"
+```
+
+---
+
+## `get_response`
+
+### Description
+Grabs the response from the website and sets the variable called "response" to the response value.
+
+### Example
+```c#
 http "get_response"
 
 if response != null (
-  // my code to run if i have a response
+  // Your code to run if there is a response
 )
 ```
+
+---
+
+**Note:** These commands are designed to assist in making HTTP requests and handling responses in a scripted environment. Ensure proper error handling and security measures are implemented in a real-world scenario.
