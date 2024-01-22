@@ -35,7 +35,15 @@ if condition (
 
 Example:
 ```lua
-if condition "command"
+if nice == true "say hi"
+```
+
+- `if condition "command" else "command2"`:
+  - Short form: Executes a single command if the condition is true or a second command if the condition is false.
+
+Example:
+```lua
+if nice == true "say hi" else "say goodbye" 
 ```
 
 # Looping Constructs (loop):
