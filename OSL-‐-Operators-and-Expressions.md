@@ -22,14 +22,17 @@ data (operator) data2
  - (if data on left is array) appends data on right to the array
 2. `"++"`
  - (if both data are arrays) concatenates the two arrays together
-   - example: ["hello"] ++ ["wow"] would become ["hello","wow"]
+   - example: `["hello"] ++ ["wow"]` would become `["hello","wow"]`
  - (else) joins the two sides together with no spaces
 3. `"-"`
  - takes the number on the right away from the number on the left
 4. `"/"`
  - divides the number on the left by the number on the right
 5. `"*"`
- - multiplies the number on the left and right together
+ - (if the data on the left is a number) multiplies the number on the left and right together
+  - example: `10 * 3` would become `30`
+ - (if the data on the left is text) repeats the text by the number on the right
+   - example: `"hello" * 3` would become `"hellohellohello"`
 6. `"%"`
  - runs modulus on the left number using the right number
 7. `"^"`
