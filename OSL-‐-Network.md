@@ -1,6 +1,6 @@
 # Info
 
-Network commands let you interact with the internet, and the origin account server, the accounts system requires the `"account_manager"` permission.
+Network commands let you interact with the internet, and the origin account server, the accounts system requires the `"account"` permission.
 
 The originOS server allows you to log into your accounts and sync things like your profile picture, username, accent colour and a few other things over any originOS installation, on any computer.
 
