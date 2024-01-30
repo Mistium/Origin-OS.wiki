@@ -140,7 +140,7 @@ This command returns the data for the account you are currently logged into.
 {
   "username":"Mist",
   "password":"",
-  "ips":[""],
+  "ips":[],
   "accent":"#57cdac","last_login":1703515687862,
   "max_size":"50000",
   "pfp":"https://cdn.discordapp.com/avatars/603952506330021898/6ae8c3eb990a3989be5cc92892336d33"
