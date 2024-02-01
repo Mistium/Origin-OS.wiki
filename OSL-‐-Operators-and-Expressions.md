@@ -36,7 +36,8 @@ data (operator) data2
 
 - (If both data are integers) Adds the number on the right and left together.
 - (If either data is not an integer) Joins the right and left with a space in-between.
-- (If data on the left is an array) Appends data on the right to the array.
+- (If data on the left is an array) Appends the right data on the right to the array.
+- (If data on the right is an array) Appends the left data on the left to the array. (v4.6.9 or later)
 
 **Example:**
 
