@@ -168,7 +168,7 @@ if 10 > 5 (
 
 ```osl
 if 5 < 10 (
-   // This block will be executed because 10 is greater than 5.
+   // This block will be executed because 5 is less than 10.
 )
 ```
 
@@ -194,7 +194,7 @@ if 10 >= 10 (
 
 ```osl
 if 5 <= 10 (
-   // This block will be executed because 10 is greater than 5.
+   // This block will be executed because 5 is less that 10.
 )
 ```
 
