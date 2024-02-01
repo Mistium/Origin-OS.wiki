@@ -120,7 +120,7 @@ result = 2 ^ 3    // result is 8
 
 ```osl
 if "apple" == "Apple" (
-   // This block won't be executed because the comparison is not case-sensitive.
+   // This block will be executed because the comparison is not case-sensitive.
 )
 ```
 
