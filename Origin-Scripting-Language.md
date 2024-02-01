@@ -66,6 +66,8 @@ if you have questions on how to program specific things, join my [discord server
 
 ### External
 
+[Iframes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Iframes)
+
 [http in osl](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Http)
 
 [Network](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Network)
