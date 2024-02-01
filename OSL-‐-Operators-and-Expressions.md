@@ -57,11 +57,15 @@ text_result = "hello" ++ "world"    // text_result is "helloworld"
 ### 3. `-`
 
 - Takes the number on the right away from the number on the left.
+- (If the data on the left is an array) Removes all instances of the specified string from the array.
 
 **Example:**
 
 ```osl
 result = 8 - 3    // result is 5
+array_result1 = ["hello"] - "hello"    // array_result1 is []
+array_result2 = ["hello"] - 1    // array_result2 is []
+text_result = "hello" - "llo"    // text_result is "he"
 ```
 
 ### 4. `/`
@@ -110,19 +114,19 @@ result = 2 ^ 3    // result is 8
 
 ### 1. `==`
 
-- True if both sides are the same (not case sensitive).
+- True if both sides are the same (non-case-sensitive).
 
 **Example:**
 
 ```osl
 if "apple" == "Apple" (
-   // This block will be executed because the comparison is not case-sensitive.
+   // This block won't be executed because the comparison is not case-sensitive.
 )
 ```
 
 ### 2. `!=`
 
-- True if both sides aren't the same (not case sensitive).
+- True if both sides aren't the same (non-case-sensitive).
 
 **Example:**
 
@@ -182,13 +186,15 @@ if 10 >= 10 (
 
 ### 7. `<=`
 
-- True if the number on the right is bigger than or equal to the one on the left.
+- True
+
+ if the number on the right is bigger than or equal to the one on the left.
 
 **Example:**
 
 ```osl
-if 10 <= 20 (
-   // This block will be executed because 20 is greater than or equal to 10.
+if 5 <= 10 (
+   // This block will be executed because 10 is greater than 5.
 )
 ```
 
@@ -196,54 +202,82 @@ if 10 <= 20 (
 
 ### 1. `and`
 
-- True Examples: `true and true`.
-- False Examples: `false and true`, `true and false`, `false and false`.
+- True if both sides are true.
 
 **Example:**
 
 ```osl
-if true and ( 3 > 2 ) (
-   // This block will be executed because both conditions are true.
+if true and false (
+   // This block won't be executed because the condition is false.
 )
 ```
 
 ### 2. `or`
 
-- True Examples: `true or true`, `false or true`, `true or false`.
-- False Examples: `false or false`.
+- True if at least one side is true.
 
 **Example:**
 
 ```osl
-if false or ( 5 == 5 ) (
-   // This block will be executed because at least one condition is true.
+if true or false (
+   // This block will be executed because the condition is true.
 )
 ```
 
 ### 3. `xor`
 
-- True Examples: `true xor false`, `false xor true`.
-- False Examples: `true xor true`, `false xor false`.
+- True if exactly one side is true.
 
 **Example:**
 
 ```osl
-if true xor ( 5 < 3 ) (
-   // This block will be executed because one condition is true and the other is false.
+if true xor false (
+   // This block will be executed because only one side is true.
 )
 ```
 
 ### 4. `nor`
 
-- True Examples: `false and false`.
-- False Examples: `false and true`, `true and false`, `true and true`.
+- True if both sides are false.
 
 **Example:**
 
 ```osl
-if false nor ( 2 != 2 ) (
-   // This block will be executed because both conditions are false.
+if false nor false (
+   // This block will be executed because both sides are false.
 )
 ```
 
-These mathematical equations and boolean expressions provide a powerful toolkit for creating dynamic and responsive behavior in originOS applications. Choose the appropriate operators and comparisons based on your specific needs and desired outcomes.
+## Example Use Cases
+
+### Use Case 1: Mathematical Operations
+
+```osl
+number_result = 5 + 3    // number_result is 8
+text_result = "hello" * 3    // text_result is "hellohellohello"
+```
+
+### Use Case 2: Data Manipulation
+
+```osl
+array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
+text_result = "hello" - "llo"    // text_result is "he"
+```
+
+### Use Case 3: String Comparison
+
+```osl
+if "apple" == "Apple" (
+   // This block will be executed because the comparison is not case-sensitive.
+)
+```
+
+### Use Case 4: Boolean Expressions
+
+```osl
+if true and false (
+   // This block won't be executed because the condition is false.
+)
+```
+
+These examples showcase the versatility of mathematical equations and boolean expressions in originOS scripting, providing you with powerful tools to manipulate data and make logical decisions in your applications.
