@@ -8,12 +8,16 @@ Mathematical expressions are evaluated based on the given operators and data. Fo
 
 ```osl
 if true and false (
+
+)
 ```
 
 When parsed, it becomes:
 
 ```osl
 if false (
+
+)
 ```
 
 The `and` statement replaces `true and false` with `false`, demonstrating how expressions can be dynamically altered.
