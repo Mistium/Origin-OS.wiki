@@ -39,7 +39,7 @@ data (operator) data2
 ```osl
 result = 5 + 3    // result is 8
 text_result = "hello" + "world"    // text_result is "hello world"
-array_result = ["apple"] + ["orange"]    // array_result is ["apple", "orange"]
+array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
 ```
 
 ### 2. `++`
