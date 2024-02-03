@@ -77,7 +77,7 @@ This example renders an image with a specified URL and width of 120 pixels. When
 ## Combined Example
 
 ```osl
-square 50 50 1 : c#336699 chx#20 chy#-10 : hover_c#ff9900 hover_size#1.1
+square 50 50 1 : c#336699 chx#20 chy#-10 hover_c#ff9900 hover_size#1.1
 ```
 
 In this combined example, a square with a size of 50, border weight of 1, color `#336699`, and initial X and Y positions is drawn. When hovered, the color changes to `#ff9900`, and the size increases by 10%.
