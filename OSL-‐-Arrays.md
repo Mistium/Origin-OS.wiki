@@ -73,3 +73,12 @@ myArray = ["test", "data"]
      resultArray = myString.split(" ")
      ```
      `resultArray` now contains `["hello,", "how", "are", "you"]`.
+
+- `.insert(position, "string")`:
+   - Inserts a new element (string) at a specified position in the array.
+   - **Example:**
+     ```lua
+     myArray = ["apple", "banana", "cherry"]
+     myArray = myArray.insert(2, "orange")
+     ```
+     Results in `["apple", "orange", "banana", "cherry"]`. The string "orange" is inserted at position 2, shifting the subsequent elements to make room.
