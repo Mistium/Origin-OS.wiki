@@ -1,12 +1,17 @@
 # About Arrays in OSL
 
-Arrays in OSL are defined by `[]` and can have any length and any data type in any item. This flexibility allows for arrays of arrays with JSON objects and integers in the same structure.
+Arrays in OSL are defined by `[]` and can have any length and any data type in any item. This flexibility allows for arrays of arrays with JSON objects and integers in the same structure. 
+
 
 Example array:
 ```json
 ["Hello", "Wow", 100, {"huh": 10}]
 ```
 
+## Important
+```
+Indexes start at "1"
+```
 ## Commands
 
 ### Defining an Array
