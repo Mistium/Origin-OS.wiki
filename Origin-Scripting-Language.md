@@ -8,10 +8,7 @@ if you have questions on how to program specific things, join my [discord server
 
 [Create an osl file](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Setting-up-a-new-project)
 
-[Run an osl file](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Running-your-osl-file)
-
-### .APP
-[Make a basic application]()
+[Run an osl app](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Running-your-osl-file)
 
 # Documentation:
 
