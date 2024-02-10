@@ -10,6 +10,10 @@ if you have questions on how to program specific things, join my [discord server
 
 [Run a basic osl app](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Running-your-osl-file)
 
+# Learn OSL Tasks
+
+1. [Variables](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Variables)
+
 # Documentation:
 
 ### Important
