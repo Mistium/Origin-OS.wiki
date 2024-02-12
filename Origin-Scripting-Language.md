@@ -33,6 +33,8 @@ if you have questions on how to program specific things, join my [discord server
 
 [Modifiers](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modifiers) (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
 
+[Vectors and 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
+
 ### Environment
 
 [Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
