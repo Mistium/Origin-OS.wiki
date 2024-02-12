@@ -6,6 +6,55 @@ The originOS server allows you to log into your accounts and sync things like yo
 
 You can also store your files in your origin account so you can log in and get back everything you had on any other computer.
 
+# Example Client Server
+
+Server:
+```lua
+network "set_app_id" "Pinger"
+total_pings = 0
+mainloop:
+if new_network_data (
+  new_network_data = false
+  if network_data == "ping" (
+    // replies with the server timestamp
+    network "send" ["ping"] + timestamp network_data_from
+    total_pings ++
+  )
+)
+
+loc 2 2 20 -20
+text total_pings 10
+
+import "win-buttons"
+```
+
+Client:
+```lua
+network "set_app_id" "Pinger"
+
+ping = "No Data"
+
+mainloop:
+if new_network_data (
+  new_network_data = false
+  if network_data.[1] == "ping" (
+    // only runs if the source command is "ping"
+    ping = network_data.[2]
+  )
+)
+loc 2 2 20 -20
+text ping 10 : c#fff
+
+loc 2 2 20 -50
+text "Press Space To Ping" 10
+
+if "space".onpress (
+  network "send" "ping" "server_name"
+)
+import "win-buttons"
+```
+
+
 # Commands
 
 ## New_Account
