@@ -8,13 +8,10 @@ OSL documentation will be one of the main focuses of this wiki but I will also a
 ## Docs:
 
 [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)<br>
-OSL is the main scripting language for originOS, used for applications
+Origin Scripting Language is the main scripting language for originOS, used for applications
 
-[Terminal](https://github.com/Mistium/Origin-OS/wiki/Terminal)<br>
-Commands to use in the terminal system
+[OTS](https://github.com/Mistium/Origin-OS/wiki/Terminal)<br>
+Origin Terminal Syntax is a set of terminal commands to allow for system manipulation through osl and to allow the user to complete tasks through text commands instead of ui
 
 [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
-Icn is the language in originOS used to render icons
-
-[TSF](https://github.com/Mistium/Origin-OS/wiki/TSF-‐-Vector-Language)<br>
-Tsf is a turtle based language in originOS used to render icons (Unsupported in v4.7.0 and newer)
+Icon Construct Notation is the language in originOS used to render icons
