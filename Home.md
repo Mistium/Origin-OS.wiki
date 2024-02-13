@@ -11,7 +11,7 @@ OSL documentation will be one of the main focuses of this wiki but I will also a
 Origin Scripting Language is the main scripting language for originOS, used for applications
 
 [OTS](https://github.com/Mistium/Origin-OS/wiki/Terminal)<br>
-Origin Terminal Syntax is a set of terminal commands to allow for system manipulation through osl and to allow the user to complete tasks through text commands instead of ui
+Origin Terminal Syntax is used to allow for system manipulation through text
 
 [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
 Icon Construct Notation is the language in originOS used to render icons
