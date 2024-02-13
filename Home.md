@@ -10,6 +10,9 @@ OSL documentation will be one of the main focuses of this wiki but I will also a
 [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)<br>
 OSL is the main scripting language for originOS, used for applications
 
+[Terminal]()
+Commands to use in the terminal system
+
 [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
 Icn is the language in originOS used to render icons
 
