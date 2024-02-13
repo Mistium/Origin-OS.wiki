@@ -26,6 +26,15 @@ The system returns the current directory
 
 # Data
 
+## wget name.extension url
+Installs a file from the internet
+
+Installing 2048 looks like this
+```
+wget 2048.osl https://raw.githubusercontent.com/Mistium/Origin-OS/main/OSL%20Programs/apps/games/2048.osl
+```
+![Screenshot 2024-02-13 at 14 08 31](https://github.com/Mistium/Origin-OS/assets/92952823/91c86796-8e64-4efe-8b54-cbf837292886)
+
 ## htop
 Returns a list of processes and how long they take to render in milliseconds
 ```
