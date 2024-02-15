@@ -49,7 +49,7 @@
   - Ends the current script process, closing the window associated with the script.
 
 - **exit "exit_code"**:
-  - Ends the current process with an optional exit code. This can be used to terminate scripts cleanly with a specified exit code.
+  - Ends the current process with an optional exit code. This can be used to terminate scripts cleanly with a specified exit code. (does not stop the window, just ends the current sequence of it)
 
 ---
 
