@@ -102,7 +102,35 @@ Grabs the response from the website and sets the variable called "response" to t
 http "get_response"
 
 if response != null (
-  // Your code to run if there is a response
+  if response_code == 404 (
+    say "404: Not Found"
+  ) else (
+    if response_success (
+      say response
+      // Your code to run if there is a response
+    )
+  )
+)
+```
+
+---
+
+## `wait_response`
+
+### Description
+Waits for a response from the website and sets the variable called "response" to the response value.
+
+### Example
+```bash
+http "wait_response"
+
+if response_code == 404 (
+  say "404: Not Found"
+) else (
+  if response_success (
+    say response
+    // Your code to run if there is a response
+  )
 )
 ```
 
