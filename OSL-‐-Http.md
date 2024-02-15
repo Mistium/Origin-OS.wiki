@@ -44,6 +44,43 @@ http "method" "get"
 
 ---
 
+## `headers`
+
+### Description
+Sets the currently used headers for the request.
+
+### Example
+```bash
+http "headers" {}
+```
+
+---
+
+## `getheaders`
+
+### Description
+Gets the currently used headers for the request.
+
+Returns as a json object
+
+### Example
+```bash
+http "getheaders"
+say data
+```
+
+## `setheader`
+
+### Description
+Sets a single header key and value
+
+### Example
+```bash
+http "setheader" "key" "value"
+```
+
+---
+
 ## `type`
 
 ### Description
