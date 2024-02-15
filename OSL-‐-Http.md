@@ -57,7 +57,7 @@ http "headers" {}
 ---
 
 ## `getheaders`
-
+(v4.7.4 and above)
 ### Description
 Gets the currently used headers for the request.
 
@@ -70,7 +70,7 @@ say data
 ```
 
 ## `setheader`
-
+(v4.7.4 and above)
 ### Description
 Sets a single header key and value
 
