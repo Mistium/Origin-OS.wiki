@@ -113,6 +113,8 @@ if response != null (
 )
 ```
 
+This command also sets `response_error`
+
 ---
 
 ## `wait_response`
@@ -133,6 +135,8 @@ if response_code == 404 (
   )
 )
 ```
+
+This command also sets `response_error`
 
 ---
 
