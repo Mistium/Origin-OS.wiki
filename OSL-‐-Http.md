@@ -92,6 +92,13 @@ http "sendto" "https://example.com/api/resource"
 
 ---
 
+# You need v4.7.4 or later to use the below variables:
+response_code
+response_success
+response_failed
+response_error
+
+---
 ## `get_response`
 
 ### Description
