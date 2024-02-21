@@ -17,7 +17,7 @@ Hello, World! Goodbye now!
 ```
 
 ### new line append
-(v4.6.0 and later)
+(v4.7.7 and later)
 ```
 save "data.txt" "newline" "Goodbye now!"
 ```
@@ -29,7 +29,7 @@ Goodbye now!
 
 ## Getting data from your save
 
-(use `save-data` in versions 4.5.9 and earlier)
+(use `save-data` in versions 4.7.6 and earlier)
 
 ```
 save "data.txt" "get"
@@ -38,7 +38,7 @@ my_text = save_data
 ```
 
 ## Checking if a save file exists
-(v4.6.0 and later)
+(v4.7.7 and later)
 ```
 save "data.txt" "exists"
 
