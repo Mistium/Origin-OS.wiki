@@ -55,6 +55,78 @@ Returns data about your user (and all ip addresses that have ever logged into yo
 
 ![Screenshot 2024-02-13 at 13 10 33](https://github.com/Mistium/Origin-OS/assets/92952823/52a5077b-98be-44b1-8d48-2a2923739d8f)
 
+# Get
+
+## get network
+```
+returns an integer of how many network requests are currently in execution
+collect the value in osl using the "data" variable
+```
+## get logs
+```
+returns an array of system logs
+collect the value in osl using the "data" variable
+```
+## get filepaths
+```
+returns an array of every file path in the system
+collect the value in osl using the "data" variable
+```
+## get windowpositions
+```
+returns an array of the window positions
+collect the value in osl using the "data" variable
+
+example:
+[
+  "-1,0", // the window is snapped horizontally left and vertically middle
+  "1,1", // the window is snapped horizontally right and vertically top
+  "" // the window is not snapped
+]
+```
+## get packetlist
+```
+returns an array of all packets sent to and from your device
+collect the value in osl using the "data" variable
+
+example:
+[
+  "{\"timestamp\":1708477125284,\"payload\":\"Upload_Files\",\"recipient\":\"origin.System\",\"network_identifier\":\"Quick_Settings\"}",
+  "{\"timestamp\":1708476833098,\"payload\":[160347,25000000,0.00641388],\"source\":\"origin.System\"}", // from origin.System
+]
+```
+## get heapinf
+```
+returns the info about the js heap (is not accessible using "data")
+```
+## get mediadevices
+```
+returns an object of your current media devices
+collect the value in osl using the "data" variable
+
+example:
+{
+  "inputDevices": [
+    "Default - AirPods",
+    "AirPods",
+    "Mist's iphoneXS Microphone",
+    "MacBook Pro Microphone (Built-in)",
+    "Immersed (Virtual)",
+    "Meta Quest Remote Desktop Audio (Virtual)",
+    "Virtual Desktop Mic (Virtual)",
+    "Virtual Desktop Speakers (Virtual)"
+  ],
+  "outputDevices": [
+    "Default - AirPods",
+    "AirPods",
+    "MacBook Pro Speakers (Built-in)",
+    "Immersed (Virtual)",
+    "Meta Quest Remote Desktop Audio (Virtual)",
+    "Virtual Desktop Mic (Virtual)",
+    "Virtual Desktop Speakers (Virtual)"
+  ]
+}
+```
 # Flags
 
 ## Flags donotdisturb
