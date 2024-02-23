@@ -13,7 +13,7 @@ file "open" user_folder ++ "/Downloads/test.txt"
 - **file "open" "id" file-id**:
    - Opens a file with the specified "file-id" for modification.
    
-- **file "open" file-name**:
+- **file "open" file-name file-type**:
    - Opens a file with the specified "file-name" and "file-id" for modification.
 
 - **file "open" "myself"**:
