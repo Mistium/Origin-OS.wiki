@@ -1,5 +1,3 @@
-Certainly! Here are the commands with descriptions and examples:
-
 ## Variable Assignment:
 
 - **variablename = "assign-data"**:
