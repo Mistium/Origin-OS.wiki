@@ -7,7 +7,7 @@
    - Sets the "file" variable to the raw JSON of the current file.
    - Sets the "data" variable to the data value of the open file.
 
-file "open" "test.osl"
+file "open" "test.osl" <br>
 file "open" user_folder ++ "/Downloads/test.txt"
 
 - **file "open" "id" file-id**:
