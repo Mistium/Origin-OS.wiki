@@ -1,3 +1,5 @@
+# if you are modifying files you will NEED to read the page linked below
+
 [Info About files structure here](https://github.com/Mistium/Origin-OS/wiki/SYSTEM-%E2%80%90-originOS-Files)
 
 # Supported File Commands:
