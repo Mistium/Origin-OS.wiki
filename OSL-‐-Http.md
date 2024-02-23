@@ -1,5 +1,19 @@
 # HTTP Request Commands
 
+## Example:
+
+Send to a discord webhook through osl
+
+```py
+http "new"
+http "method" "POST"
+http "type" "application/json"
+body = {}
+body.key("content") = ""
+http "body" body
+http "sendto" "https://discord.com/api/webhooks/"
+```
+
 ## `Sending an HTTP Request in One Line`
 
 ### Description
