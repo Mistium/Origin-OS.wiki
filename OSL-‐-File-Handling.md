@@ -9,12 +9,11 @@
 
 file "open" "test.osl"
 file "open" user_folder ++ "/Downloads/test.txt"
-file "open"
 
 - **file "open" "id" file-id**:
    - Opens a file with the specified "file-id" for modification.
    
-- **file "open" file-name file-id**:
+- **file "open" file-name**:
    - Opens a file with the specified "file-name" and "file-id" for modification.
 
 - **file "open" "myself"**:
