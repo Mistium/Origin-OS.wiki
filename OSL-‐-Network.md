@@ -55,6 +55,34 @@ import "win-buttons"
 ```
 
 
+# Example send apps between instances of origin
+
+```lua
+permission "request" "terminal"
+network "set_app_id" "linker_handler"
+linked_to = "throwaway"
+window "responsive" true
+mainloop:
+if new_network_data (
+  if network_data_from == linked_to (
+    window "add" network_data."name"
+  )
+  new_network_data = false
+)
+
+terminal "-get.windows"
+windows = windows-names
+terminal "get windowpositions"
+if data.contains("-1,0") (
+  id = data.index("-1,0")
+  send_data = {}
+  send_data.key("name") = windows.[id]
+  send_data.key("side") = data.[id]
+  network "send" send_data linked_to
+  terminal "system windows close" + windows.[id]
+)
+```
+
 # Commands
 
 ## New_Account
