@@ -2,10 +2,14 @@
 
 # Supported File Commands:
 
-- **file "open" file-path**:
+- **file "open" (file-path or file-uuid or file-name)**:
    - Opens the selected file to be modified.
    - Sets the "file" variable to the raw JSON of the current file.
    - Sets the "data" variable to the data value of the open file.
+
+file "open" "test.osl"
+file "open" user_folder ++ "/Downloads/test.txt"
+file "open"
 
 - **file "open" "id" file-id**:
    - Opens a file with the specified "file-id" for modification.
