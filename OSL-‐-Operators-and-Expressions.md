@@ -6,7 +6,7 @@ In originOS scripting, mathematical equations play a crucial role in creating dy
 
 Mathematical expressions are evaluated based on the given operators and data. For example:
 
-```osl
+```lua
 if true and false (
 
 )
@@ -14,7 +14,7 @@ if true and false (
 
 When parsed, it becomes:
 
-```osl
+```lua
 if false (
 
 )
@@ -41,7 +41,7 @@ data (operator) data2
 
 **Example:**
 
-```osl
+```lua
 result = 5 + 3    // result is 8
 text_result = "hello" + "world"    // text_result is "hello world"
 array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
@@ -54,7 +54,7 @@ array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
 
 **Example:**
 
-```osl
+```lua
 array_result = ["hello"] ++ ["world"]    // array_result is ["hello", "world"]
 text_result = "hello" ++ "world"    // text_result is "helloworld"
 ```
@@ -66,7 +66,7 @@ text_result = "hello" ++ "world"    // text_result is "helloworld"
 
 **Example:**
 
-```osl
+```lua
 result = 8 - 3    // result is 5
 array_result1 = ["hello"] - "hello"    // array_result1 is []
 array_result2 = ["hello"] - 1    // array_result2 is []
@@ -79,7 +79,7 @@ text_result = "hello" - "llo"    // text_result is "he"
 
 **Example:**
 
-```osl
+```lua
 result = 10 / 2    // result is 5
 ```
 
@@ -90,7 +90,7 @@ result = 10 / 2    // result is 5
 
 **Example:**
 
-```osl
+```lua
 result = 5 * 3    // result is 15
 text_result = "hello" * 3    // text_result is "hellohellohello"
 ```
@@ -101,7 +101,7 @@ text_result = "hello" * 3    // text_result is "hellohellohello"
 
 **Example:**
 
-```osl
+```lua
 result = 10 % 3    // result is 1
 ```
 
@@ -111,7 +111,7 @@ result = 10 % 3    // result is 1
 
 **Example:**
 
-```osl
+```lua
 result = 2 ^ 3    // result is 8
 ```
 
@@ -123,7 +123,7 @@ result = 2 ^ 3    // result is 8
 
 **Example:**
 
-```osl
+```lua
 if "apple" == "Apple" (
    // This block will be executed because the comparison is not case-sensitive.
 )
@@ -135,7 +135,7 @@ if "apple" == "Apple" (
 
 **Example:**
 
-```osl
+```lua
 if "apple" != "orange" (
    // This block will be executed because the strings are not the same.
 )
@@ -147,7 +147,7 @@ if "apple" != "orange" (
 
 **Example:**
 
-```osl
+```lua
 if "apple" === "apple" (
    // This block will be executed because the strings are the same in a case-sensitive manner.
 )
@@ -159,7 +159,7 @@ if "apple" === "apple" (
 
 **Example:**
 
-```osl
+```lua
 if 10 > 5 (
    // This block will be executed because 10 is greater than 5.
 )
@@ -171,7 +171,7 @@ if 10 > 5 (
 
 **Example:**
 
-```osl
+```lua
 if 5 < 10 (
    // This block will be executed because 5 is less than 10.
 )
@@ -183,7 +183,7 @@ if 5 < 10 (
 
 **Example:**
 
-```osl
+```lua
 if 10 >= 10 (
    // This block will be executed because 10 is equal to 10.
 )
@@ -197,11 +197,34 @@ if 10 >= 10 (
 
 **Example:**
 
-```osl
+```lua
 if 5 <= 10 (
    // This block will be executed because 5 is less that 10.
 )
 ```
+
+### 8. `!==`
+
+- True if both sides aren't the same (case-sensitive).
+
+**Example:**
+
+```lua
+if "apple" !== "apple" (
+   // This block will not be executed because the strings are the same in a case-sensitive manner.
+)
+```
+
+### 9. `in`
+
+- True if the right data contains the left data
+
+**Example:**
+
+```lua
+if "apple" in "apples are great" (
+    // This block will be executed because the string "apple" is in the string "apples are great"
+)
 
 ## Boolean Expressions
 
@@ -211,7 +234,7 @@ if 5 <= 10 (
 
 **Example:**
 
-```osl
+```lua
 if true and false (
    // This block won't be executed because the condition is false.
 )
@@ -223,7 +246,7 @@ if true and false (
 
 **Example:**
 
-```osl
+```lua
 if true or false (
    // This block will be executed because the condition is true.
 )
@@ -235,7 +258,7 @@ if true or false (
 
 **Example:**
 
-```osl
+```lua
 if true xor false (
    // This block will be executed because only one side is true.
 )
@@ -247,31 +270,43 @@ if true xor false (
 
 **Example:**
 
-```osl
+```lua
 if false nor false (
    // This block will be executed because both sides are false.
 )
 ```
 
+### 5. `nand`
+
+- True if both sides aren't true.
+
+**Example:**
+
+```lua
+if false nand false (
+   // This block will be executed because both sides aren't true.
+)
+```
+
 ## Example Use Cases
 
-### Use Case 1: Mathematical Operations
+### Use Case 1: Mathematical Operation.
 
-```osl
+```lua
 number_result = 5 + 3    // number_result is 8
 text_result = "hello" * 3    // text_result is "hellohellohello"
 ```
 
 ### Use Case 2: Data Manipulation
 
-```osl
+```lua
 array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
 text_result = "hello" - "llo"    // text_result is "he"
 ```
 
 ### Use Case 3: String Comparison
 
-```osl
+```lua
 if "apple" == "Apple" (
    // This block will be executed because the comparison is not case-sensitive.
 )
@@ -279,7 +314,7 @@ if "apple" == "Apple" (
 
 ### Use Case 4: Boolean Expressions
 
-```osl
+```lua
 if true and false (
    // This block won't be executed because the condition is false.
 )
