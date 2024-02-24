@@ -30,6 +30,26 @@ if condition (
 )
 ```
 
+- `if condition (commands) else if condition (commands) else (commands)`
+  - The `else-if` statement allows for an alternative code block to be executed if the condition is false and another condition is true.
+
+Example:
+```lua
+if condition (
+   command
+   command
+) else if condition (
+   command
+   command
+) else if condition (
+   command
+   command
+) else (
+  command
+  command
+)
+```
+
 - `if condition "command"`:
   - Short form: Executes a single command if the condition is true.
 
@@ -65,6 +85,17 @@ loop 5 (
 Example:
 ```lua
 while boolean (
+   command
+   command
+)
+```
+
+- `until condition (commands)`:
+  - The `until` statement repeats a block of code until a condition is true.
+
+Example:
+```lua
+until boolean (
    command
    command
 )
