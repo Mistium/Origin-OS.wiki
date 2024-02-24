@@ -115,6 +115,25 @@ result = 10 % 3    // result is 1
 result = 2 ^ 3    // result is 8
 ```
 
+### 8. `//`
+
+- Divides the number on the left by the number on the right and then rounds it down to the biggest whole number.
+
+**Example:**
+
+```lua
+
+(floor divide):
+result = 10 // 3    
+
+^ result is 3
+
+(normal divide):
+result = 10 / 3    
+
+^ result is 3.3333333
+```
+
 ## Comparisons
 
 ### 1. `==`
@@ -225,6 +244,7 @@ if "apple" !== "apple" (
 if "apple" in "apples are great" (
     // This block will be executed because the string "apple" is in the string "apples are great"
 )
+```
 
 ## Boolean Expressions
 
@@ -286,6 +306,25 @@ if false nor false (
 if false nand false (
    // This block will be executed because both sides aren't true.
 )
+```
+
+
+## Advanced
+
+### 1. `?`
+
+- If the boolean before the ? is true it returns the first string on the right else it returns the second string
+
+**Example:**
+
+```lua
+say false ? "hello" "world"
+
+^ this will output "world"
+
+say true ? "hello" "world"
+
+^ this will output "hello"
 ```
 
 ## Example Use Cases
