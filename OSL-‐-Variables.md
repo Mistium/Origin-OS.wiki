@@ -12,7 +12,27 @@
     ```lua
     array = ["hello", "world"]
     ```
+    or 
+    ```lua
+    array = [
+      "hello",
+      "world"
+    ]
+    ```
     This sets the variable `array` to the value `["hello", "world"]`.
+
+  - **Example (Setting a variable to an object):**
+    ```lua
+    array = {"hello":"world"}
+    ```
+    or 
+    ```lua
+    array = {
+      "hello":"world"
+    }
+    ```
+    This sets the variable `array` to the value `["hello", "world"]`.
+
 
 ## List Item Assignment:
 
