@@ -70,4 +70,12 @@
     ```
     This subtracts 10 from the value of the variable `balance`.
 
+- **variable %= 5**:
+  - **Description:** Sets the variable to itself mod 5. This operation works only on number data types.
+  - **Example:**
+    ```lua
+    balance %= 10
+    ```
+    This does a modulus calculation on the value of `balance`.
+
 These commands and modifiers enable you to manipulate variables, lists, and JSON objects, performing assignments and arithmetic operations as needed in your script.
