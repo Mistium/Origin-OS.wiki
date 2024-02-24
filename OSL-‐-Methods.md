@@ -18,14 +18,14 @@ Key detection is done using the following commands:
 
 These commands allow you to create and interact with various UI elements and detect key presses within your graphical user interface or game. You can use these commands to design user interfaces and implement interactivity based on user input.
 
-```osl
+```lua
 // Example: Detecting if the space key is pressed
 if "space".pressed (
     // Your code here for when the space key is pressed
 )
 ```
 
-```osl
+```lua
 // Example: Detecting when the 'a' key is pressed
 if "a".onpress (
     // Your code here for when the 'a' key is pressed
@@ -38,52 +38,58 @@ if "a".onpress (
   - `true.not` returns `false` because `not true` is `false`.
   - `input_data.not` returns `false` if the input data is equal to `true` and returns `true` if the input data is not `true`.
 
-```osl
+```lua
 // Example: Flipping a boolean value
 isTrue = false
-flippedValue = isTrue.not  // flippedValue is now true
+flippedValue = isTrue.not
+// flippedValue is now true
 ```
 
 - `.contains("string")` : Checks if the input contains a specific string. It returns `true` if the input contains the specified string and `false` otherwise.
   - **Example:** `"apple".contains("p")` - Returns `true` because "apple" contains the letter 'p'.
 
-```osl
+```lua
 // Example: Checking if a string contains a specific character
-containsP = "apple".contains("p")  // containsP is true
+containsP = "apple".contains("p")
+// containsP is true
 ```
 
 - `.istype("type")` : Checks if the input is of a specific data type. It returns `true` if the input matches the specified data type ("string," "integer," "boolean," "object," or "array"), and `false` otherwise.
   - **Example:** `"hello".istype("string")` - Returns `true` as "hello" is a string.
 
-```osl
+```lua
 // Example: Checking if a variable is of a specific type
 myVar = "Hello World"
-isString = myVar.istype("string")  // isString is true
+isString = myVar.istype("string")
+// isString is true
 ```
 
 - `.is(input)` : Compares two values for equality. It returns `true` if the input matches the value on which the function is called, and `false` otherwise. It's similar to using a double equals sign (`==`) for comparison.
   - **Example:** `"apple".is("orange")` - Returns `false` as "apple" is not equal to "orange".
 
-```osl
+```lua
 // Example: Comparing two values for equality
-isEqual = "apple".is("apple")  // isEqual is true
+isEqual = "apple".is("apple")
+// isEqual is true
 ```
 
 - `.defined` : Checks whether the variable with the specified name has any data (is defined). It returns `true` if the variable is defined and `false` otherwise.
   - **Example:** `myVar = "Hello World"; myVar.defined` - Returns `true` as the variable `myVar` is defined.
 
-```osl
-# Example: Checking if a variable is defined
+```lua
+// Example: Checking if a variable is defined
 myVar = "Hello World"
-isDefined = myVar.defined  # isDefined is true
+isDefined = myVar.defined
+// isDefined is true
 ```
 
 - `.matchregex("regex")` : Returns true or false based on whether the input string matches the input regex.
-  - **Example:** `"123".matchregex("\\d+")` - Returns `true` because "123" is a sequence of digits.
+  - **Example:** `"123".matchregex("/\\d+/")` - Returns `true` because "123" is a sequence of digits.
 
-```osl
+```lua
 // Example: Matching a string against a regular expression
-matchesRegex = "hello123".matchregex("\\d+")  // matchesRegex is true
+matchesRegex = "hello123".matchregex("/\\d+/")
+// matchesRegex is true
 ```
 
 These functions and operators provide essential tools for performing various logical and data manipulation operations in programming, making it possible to work with different data types and conditions.
@@ -93,25 +99,28 @@ These functions and operators provide essential tools for performing various log
 - `.isnumber` : Checks if the input is a number (numeric value). It returns `true` if the input is a number and `false` otherwise.
   - **Example:** `42.isnumber` - Returns `true` as 42 is a number.
 
-```osl
+```lua
 // Example: Checking if a value is a number
-isNumber = 42.isnumber  // isNumber is true
+isNumber = 42.isnumber
+// isNumber is true
 ```
 
 - `.istext` : Checks if the input is text (a string). It returns `true` if the input is a string and `false` otherwise.
   - **Example:** `"hello".istext` - Returns `true` as "hello" is a string.
 
-```osl
+```lua
 // Example: Checking if a value is text
-isText = "hello".istext  // isText is true
+isText = "hello".istext
+// isText is true
 ```
 
 - `.isbool` : Checks if the input is a boolean value. It returns `true` if the input is a boolean and `false` otherwise.
   - **Example:** `true.isbool` - Returns `true` as true is a boolean value.
 
-```osl
+```lua
 // Example: Checking if a value is a boolean
-isBoolean = true.isbool  // isBoolean is true
+isBoolean = true.isbool
+// isBoolean is true
 ```
 
 ## Image Functions
@@ -119,25 +128,28 @@ isBoolean = true.isbool  // isBoolean is true
 - `url.imageinfo("loaded")` : Checks if the input value URL of an image has been loaded or not.
   - **Example:** `"https://example.com/image.jpg".imageinfo("loaded")` - Returns `true` if the image is loaded.
 
-```osl
+```lua
 // Example: Checking if an image is loaded
-isLoaded = "https://example.com/image.jpg".imageinfo("loaded")  // isLoaded is true
+isLoaded = "https://example.com/image.jpg".imageinfo("loaded")
+// isLoaded is true
 ```
 
 - `url.imageinfo("width")` : Returns the width of the inputed image if it is loaded.
   - **Example:** `"https://example.com/image.jpg".imageinfo("width")` - Returns the width of the loaded image.
 
-```osl
+```lua
 // Example: Getting the width of an image
-imageWidth = "https://example.com/image.jpg".imageinfo("width")  // imageWidth contains the width of the image
+imageWidth = "https://example.com/image.jpg".imageinfo("width")
+// imageWidth contains the width of the image
 ```
 
 - `url.imageinfo("height")` : Returns the height of the inputed image if it is loaded.
   - **Example:** `"https://example.com/image.jpg".imageinfo("height")` - Returns the height of the loaded image.
 
-```osl
+```lua
 // Example: Getting the height of an image
-imageHeight = "https://example.com/image.jpg".imageinfo("height")  // imageHeight contains the height of the image
+imageHeight = "https://example.com/image.jpg".imageinfo("height")
+// imageHeight contains the height of the image
 ```
 
 ## String Methods
@@ -145,27 +157,30 @@ imageHeight = "https://example.com/image.jpg".imageinfo("height")  // imageHeigh
 - `.type` : Returns the data type of the input.
   - **Example:** `"hello".type` - Returns `"string"`.
 
-```osl
+```lua
 // Example: Getting the data type of a value
-dataType = "hello".type  // dataType contains "string"
+dataType = "hello".type
+// dataType contains "string"
 ```
 
 - `.contents` : If the input is a variable name, it returns the value of that variable, but if it isn't, it just returns the input.
   - **Example:** `"myVar".contents` - Returns the value of the variable `myVar`.
   - **Example:** `1.contents` - Returns the value of the variable at index `1`. (requires originOS v4.6.4 or later)
 
-```osl
+```lua
 // Example: Getting the contents of a variable
 myVar = "Hello World"
-contents = "myVar".contents  // contents contains "Hello World"
+contents = "myVar".contents
+// contents contains "Hello World"
 ```
 
 - `.reverse` : Returns the input in reverse (works on arrays and strings).
   - **Example:** `"hello".reverse` - Returns `"olleh"`.
 
-```osl
+```lua
 // Example: Reversing a string
-reversedString = "hello".reverse  // reversedString contains "olleh"
+reversedString = "hello".reverse
+// reversedString contains "olleh"
 ```
 
 - `.index()` : Returns the index of a string inside another string.
@@ -173,41 +188,46 @@ reversedString = "hello".reverse  // reversedString contains "olleh"
   - **Example:** `"input".index("np")` - Returns `2` because `"np"` starts at the 2nd character in `"input"`.
   - **Example:** `"input".index("daf")` - Returns `0` because `"daf"` is not contained in `"input"`.
 
-```osl
+```lua
 // Example: Finding the index of a character in a string
-indexU = "input".index("u")  // indexU contains 4
+indexU = "input".index("u")
+// indexU contains 4
 ```
 
 - `.replace(in1,in2)` : Returns the input string with (string)in1 replaced with (string)in2.
   - **Example:** `"apple".replace("p", "b")` - Returns `"abble"`.
 
-```osl
+```lua
 // Example: Replacing a substring in a string
-newString = "apple".replace("p", "b")  // newString contains "abble"
+newString = "apple".replace("p", "b")
+// newString contains "abble"
 ```
 
 - `.regex("in1")` : Matches the input string and returns an array of matches to the (string)in1 regular expression.
-  - **Example:** `"hello123".regex("\\d+")` - Returns `["123"]`.
+  - **Example:** `"hello123".regex("/\\d+/")` - Returns `["123"]`.
 
-```osl
+```lua
 // Example: Matching a string against a regular expression
-matches = "hello123".regex("\\d+")  // matches contains ["123"]
+matches = "hello123".regex("/\\d+/")
+// matches contains ["123"]
 ```
 
 - `.left(in1)` : Gets (integer)in1 number of characters from the left of the input string.
   - **Example:** `"apple".left(2)` - Returns `"ap"`.
 
-```osl
+```lua
 // Example: Getting a substring from the left of a string
-leftSubstring = "apple".left(2)  // leftSubstring contains "ap"
+leftSubstring = "apple".left(2)
+// leftSubstring contains "ap"
 ```
 
 - `.right(in1)` : Gets (integer)in1 number of characters from the right of the input string.
   - **Example:** `"apple".right(3)` - Returns `"ple"`.
 
-```osl
+```lua
 // Example: Getting a substring from the right of a string
-rightSubstring = "apple".right(3)  // rightSubstring contains "
+rightSubstring = "apple".right(3)
+// rightSubstring contains "
 ```
 
 ## Number Methods
@@ -220,6 +240,10 @@ rightSubstring = "apple".right(3)  // rightSubstring contains "
 
 - `.sqrt`: Returns the square root of the input.
   - **Example:** `25.sqrt` - Returns `5`.
+
+- `.sign`: Returns the sign of the input.
+  - **Example:** `100.sign` - returns "+"
+  - **Example:** `-40.sign` - returns "-"
 
 ### Trigonometric Methods:
 
