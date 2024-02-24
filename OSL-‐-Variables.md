@@ -34,6 +34,22 @@
     ```
     This sets the value associated with the key `"name"` in the JSON object `myobject` to `"John"`.
 
+- **object."key" = "assign-data"**:
+  - **Description:** Sets the selected key of a JSON object (specified by `"key"`) to the inputted data ("assign-data").
+  - **Example:**
+    ```lua
+    myobject."name" = "John"
+    ```
+    This sets the value associated with the key `"name"` in the JSON object `myobject` to `"John"`.
+
+- **object.["key"] = "assign-data"**:
+  - **Description:** Sets the selected key of a JSON object (specified by `"key"`) to the inputted data ("assign-data").
+  - **Example:**
+    ```lua
+    myobject.["name"] = "John"
+    ```
+    This sets the value associated with the key `"name"` in the JSON object `myobject` to `"John"`.
+
 ---
 
 ## Arithmetic Modifiers:
