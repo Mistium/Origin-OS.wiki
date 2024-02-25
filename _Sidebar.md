@@ -4,4 +4,4 @@ Wiki Views:
 
 ---
 
-# [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language) | [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language) | [TSF](https://github.com/Mistium/Origin-OS/wiki/TSF-‐-Vector-Language)
+# [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language) | [OTS](https://github.com/Mistium/Origin-OS/wiki/Terminal) | [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language) | [OASM](https://github.com/Mistium/Origin-OS/wiki/OASM-%E2%80%90-Origin-Assembly)
