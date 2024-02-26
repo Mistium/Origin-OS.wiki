@@ -43,3 +43,11 @@
 [MTUK] - A Method is unknown, not defined, or unavailable on the data type you tried to give it
 
 [OPUK] - An osl command is unknown, undefined or not available on the version you are using
+
+# 3D (3 dimensional)
+
+[3DSP] - An error occurred with setting the position of the camera
+
+[3DSR] - An error occurred with setting the rotation of the camera
+
+[3DSV] - An error occurred with setting the field of view of the camera
