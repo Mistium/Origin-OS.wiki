@@ -83,7 +83,7 @@ say data
 
 # Get chat history
 
-```
+```lua
 gpt "history" "bot_name"
 // grab the history of chats with a bot as a json array
 
