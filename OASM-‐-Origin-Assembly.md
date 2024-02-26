@@ -1,5 +1,5 @@
 # v3 interpreter - (5kb, 173 blocks)
-[download v3](https://github.com/Mistium/Origin-OS/blob/main/VersionsSource/Systems/OASM%20Interpreterv3.sb3)
+[download v3](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv3.sb3)
 
 ```totv int``` - define the number of variables to be used in the script (run first)
 
