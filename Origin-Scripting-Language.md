@@ -81,6 +81,8 @@ if you have questions on how to program specific things, join my [discord server
 
 [Sound Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Sound-Handling)
 
+[OSL Gpt](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-GPT)
+
 ### Other
 
 [Fatal Error Codes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Fatal-Errors)
