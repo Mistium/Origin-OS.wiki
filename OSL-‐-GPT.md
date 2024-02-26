@@ -62,11 +62,31 @@ if my_image == "" (
   // Send to bot
 
   my_image = data
-  // save the image url to a varible
+  // save the image url to a variable
 )
 image my_image 100
 // draw the image
 
 import "win-buttons"
 // imports the window buttons
+```
+
+# Generate text with no context and no bots
+
+```lua
+gpt "generate_text" "hello, how are you?"
+// generates the text
+
+say data
+// outputs the text to the user
+```
+
+# Get chat history
+
+```
+gpt "history" "bot_name"
+// grab the history of chats with a bot as a json array
+
+history = data
+// sets the history variable to a json array of your chats with a specific bot
 ```
