@@ -6,6 +6,8 @@
 
 [SVMS] - A multiline string was not closed properly
 
+[SVNO] - Attempted to set a value of an object using `var.key("key") = value` or `var."key" = value` and "var" wasn't an object
+
 # PF (Program Flow)
 
 [PFLI] - A loop was attempted to run infinite (or -infinite) times
