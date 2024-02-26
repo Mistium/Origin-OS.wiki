@@ -1,6 +1,8 @@
+# v3 interpreter - (5kb, 173 blocks)
+
 ```totv int``` - define the number of variables to be used in the script (run first)
 
-# variables
+## variables
 
 ```setv index1 data``` - set the variable at the index `int`
 
@@ -12,7 +14,7 @@
 
 ```divv index1 index2``` - set index1 to index1 / index2
 
-# jumps
+## jumps
 ```jump line``` - always jump to a line no matter what
 
 ```gthn index1 index2 line``` if the data in the var at index1 is greater than the data in the var at index2, jump to line
