@@ -1,3 +1,5 @@
+Here's the updated documentation for conditional statements, looping constructs, including external files, and running commands in a JSON array:
+
 # Mainloop Label:
 
 - `mainloop:`:
@@ -33,6 +35,9 @@ if condition (
 ## if condition (commands) else if condition (commands) else (commands):
   - The `else-if` statement allows for an alternative code block to be executed if the condition is false and another condition is true.
 
+
+You cannot use else on the end of an else if statement
+
 Example:
 ```lua
 if condition (
@@ -44,26 +49,16 @@ if condition (
 ) else if condition (
    command
    command
-) else (
-  command
-  command
 )
 ```
 
-## if condition "command":
-  - Short form: Executes a single command if the condition is true.
-
-Example:
+## Short Forms:
+Short forms of if-else statements:
 ```lua
-if nice == true "say hi"
+if condition "command"
 ```
-
-## if condition "command" else "command2":
-  - Short form: Executes a single command if the condition is true or a second command if the condition is false.
-
-Example:
 ```lua
-if nice == true "say hi" else "say goodbye" 
+if condition "command" else "command2"
 ```
 
 # Looping Constructs (loop):
