@@ -19,43 +19,174 @@ Icons are sourced from files using either the file name or raw icon data.
 
 ## Main UI Elements
 
-1. **Square:**
-   - `square px-width px-height border_weight 0 invisible?`
-   - Function: Draws a centered rectangle on the draw cursor.
+Thank you for the clarification. Here's an updated version of the documentation for the `square` command:
 
-   Example:
-   ```
-   square 100 50 5 0 false
+---
+
+# Square
+
+The `square` command draws a centered rectangle with specified dimensions and border weight on the draw cursor.
+
+## Syntax:
+
+```
+square px-width px-height border_weight 0/1 invisible?
+```
+
+## Parameters:
+
+- `px-width`: The width of the square in pixels.
+- `px-height`: The height of the square in pixels.
+- `border_weight`: The thickness of the square's border.
+- `0` (required): If you want to set a square to be invisible and to use it as a hitbox, you need this item in the command
+- `invisible?` (optional): Specifies whether the square is invisible. If omitted, defaults to 1 (visible).
+
+## Example:
+
+```
+square 100 50 5 0 1
+```
+
+In this example:
+- A square with a width of 100 pixels, height of 50 pixels, and a border thickness of 5 pixels is drawn.
+- The square is centered on the draw cursor.
+- The square is set to be invisible (0).
+
+## Additional Notes:
+
+- The `invisible` parameter determines the visibility of the square. It defaults to visible (1).
+- The `0` before `invisible?` is required for compatibility purposes.
+
+---
+
+# Icon
+
+The icon command renders a single ".icn" file that can be created locally on your account or pulled from the system.
+
+### Functionality
+
+The icon command allows you to display icons within your OSL application. These icons can be sourced from files in the system's Icons folder, specified by their names, or created using raw icon data directly within the command.
+
+### Syntax
+
+```osl
+icon "code/name" size
+```
+
+### Parameters
+
+- `"code/name"`: Specifies the name of the icon file or provides raw icon code for rendering.
+- `size`: Sets the multiplier for the size of the icon to be rendered. (1 indicates the original size of the icon)
+
+### Color Modifier
+
+You can modify the color of the icon using a modifier syntax:
+
+```osl
+icon "code/name" size : c#fff
+```
+
+### Icon Creation Recommendations
+
+It's recommended to keep all icon data inside the application and avoid referencing locally created icons. This ensures consistent access to icons across different users.
+
+### Examples
+
+1. Display an icon named "my_icon" with a size multiplier of 1:
+   ```osl
+   icon "my_icon" 1
    ```
 
-2. **Icon:**
-   - `icon "icon-name"/"raw-icon-data" size`
-   - Function: Draws a centered icon on the draw cursor.
-
-   Example:
-   ```
-   icon "my_icon" 20
+2. Draw an "X" icon using raw icon code and set its size to 2:
+   ```osl
+   icon "c #fff line -10 10 10 -10 line -10 -10 10 10" 2
    ```
 
-3. **Text:**
-   - `text "text-to-draw" size`
-   - Function: Renders text at the draw cursor with a specified size.
-   - `text "fileurl" "setfont"`
-   - Function# : Sets the font for subsequent text to a specific text file.
-
-   Example:
-   ```
-   text "Hello, World!" 16
+3. Display an icon using an array of icon data and set its color to white (#fff):
+   ```osl
+   icon ["c","#fff","line","-10","10","10","-10","line","-10","-10","10","10"] 1 : c#fff
    ```
 
-4. **Image:**
-   - `image "url" width_in_pixels`
-   - Function: Renders an image from the web or a data URI with a specified width.
+### Notes
 
-   Example:
-   ```
-   image "https://example.com/image.jpg" 120
-   ```
+- Ensure that icon files are accessible to all users by storing them within the application rather than locally.
+
+```js
+// Define the icon code as a variable
+my_icon_code = ["c","#fff","line","-10","10","10","-10","line","-10","-10","10","10"]
+
+// Render the icon using the variable
+icon my_icon_code 2
+```
+
+In this example:
+- We define an icon code as a variable named `my_icon_code`.
+- The icon code is specified as an array containing instructions to draw the icon.
+- Later, we use the `icon` command and pass the `my_icon_code` variable as the icon data. We also set the size multiplier to `2` to make the icon larger.
+
+This approach allows you to store icon data directly within your application's script, ensuring accessibility to all users without relying on external files or resources.
+
+---
+
+# Text
+
+- **Command**: 
+  - `text "text-to-draw" size`
+
+- **Function**: 
+  - Renders text at the draw cursor with a specified size.
+
+- **Parameters**:
+  - `"text-to-draw"`: The text string to be rendered.
+  - `size`: The size of the text to be rendered.
+
+- **Example**:
+  ```
+  text "Hello, World!" 16
+  ```
+
+- **Explanation**:
+  - In this example, the text "Hello, World!" is rendered at the current draw cursor position with a font size of 16.
+  - The `text` command allows for direct rendering of text strings on the screen.
+  - Additionally, the `text` command can be used to set the font for subsequent text rendering by providing the URL or file path of a text file containing font data along with the `"setfont"` parameter.
+
+This command provides a simple and effective way to display text within the UI, allowing for customization of text appearance and font selection when needed.
+
+---
+
+# Image
+
+The `image` command renders an image from a raw URL with optional width and height specifications.
+
+## Syntax:
+
+```
+image "url" width_in_pixels height_in_pixels
+```
+
+## Parameters:
+
+- `"url"`: The raw URL of the image to be rendered.
+- `width_in_pixels` (optional): The width of the rendered image in pixels. If omitted, the image will resize to fit its width correctly, and its height will adjust accordingly to maintain the original aspect ratio.
+- `height_in_pixels` (optional): The height of the rendered image in pixels. If omitted, the image will stretch or shrink to match the specified width, preserving its aspect ratio.
+
+## Example:
+
+```
+image "https://example.com/image.jpg" 120 80
+```
+
+In this example, an image from the specified URL is rendered with a width of 120 pixels and a height of 80 pixels.
+
+## Additional Notes:
+
+- The image command supports raw image URLs and can render images from web sources.
+- There is no maximum limit on the size of the image that can be rendered.
+- If the image fails to load or if the URL is inaccessible, a "not loaded" placeholder image will be displayed.
+- Images can be positioned on the screen using the draw cursor and rotated using direction commands.
+- While data URLs can be used with the `image` command, it's not recommended due to potentially large file sizes.
+- Images with alpha channels (transparency) are supported and rendered appropriately.
+- Images can be dynamically changed during runtime, similar to other UI elements.
 
 5. **Toggle**:
    - `toggle id size`
