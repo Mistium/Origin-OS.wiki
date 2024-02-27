@@ -1,24 +1,22 @@
-
-## Custom commands
+## Custom Commands
 
 - **def "name" "input1,input2,input3,input4"**:
-   - This command opens a define command block, allowing you to create custom commands that can be reused in your main script.
+   - Opens a define command block for creating custom commands.
    - `"name"` is the name of the custom command.
-   - `"input1,input2,input3,input4"` represents the input parameters that the custom command can accept.
+   - `"input1,input2,input3,input4"` represent the input parameters that the custom command can accept.
 
 - **endef**:
-   - This command closes the current define command block, indicating the end of the custom command definition.
+   - Closes the current define command block, indicating the end of the custom command definition.
 
-- **calling a definition:**
-   - To use a definition, you must use the definition name and then the inputs, seperated by spaces.
-   - `test_definition "hello" 10` Runs the test command with the inputs `"hello"` and `10`
-
+- **Calling a Definition:**
+   - To use a definition, you must use the definition name followed by the inputs, separated by spaces.
+   - `test_definition "hello" 10` runs the test command with the inputs `"hello"` and `10`.
 
 ## Event Command
 
-Place this code in the setup part of your code before the mainloop label
+Place this code in the setup part of your code before the mainloop label.
 
-Events are checked after your script is finished running
+Events are checked after your script finishes running.
 
 ```
 event "value1" "condition" "value2"
@@ -26,22 +24,34 @@ event "value1" "condition" "value2"
 endev
 ```
 
-## Conditions
+### Conditions
 
-- "pressed"
-  - Runs the event if a key is pressed
-- "=="
-  - Runs the event if value1 is the same as value2
-- "!="
-  - Runs the event if value1 is different to value2
+- `"pressed"`: Runs the event if a key is pressed.
+- `"=="`: Runs the event if `value1` is the same as `value2`.
+- `"!="`: Runs the event if `value1` is different from `value2`.
 
 ---
 
-# Example Use
+## Example Use
+
+```lua
+def "test_command" "input1,input2"
+    // Your custom command logic here
+    print(input1)
+    print(input2)
+endef
 ```
+
+```lua
+test_command "hello" 10
+```
+
+```lua
 event "space" "pressed"
   if touched_ground (
     y_velocity = 30
   )
 endev
 ```
+
+These commands and structures allow you to define custom commands and event-based logic in your OSL script, providing flexibility and organization in your code.
