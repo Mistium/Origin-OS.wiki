@@ -1,5 +1,5 @@
 # Commands
-```
+```js
 Camera Commands
 
 3d "camera" "position" vector3
@@ -12,14 +12,14 @@ Camera Commands
 
 
 ## Create a Vector
-```
+```js
 "vector".new(dimensions)
 
-Make a new vector2
+// Make a new vector2
 
 "vector".new(2)
 
-Make a new vector3
+// Make a new vector3
 
 "vector".new(3)
 ```
