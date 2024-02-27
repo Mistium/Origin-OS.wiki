@@ -352,30 +352,83 @@ For example, `"hello".len` will not return "hello" anymore but instead, it will 
     [{"id":12},{"id":24}].getall("id") // Returns [12,24]
     ```
 
-## Convert Functions
-
 - `.to("")` : Converts data to different formats.
-  - `"upper"` : Example `"APPLES ARE GREAT"`.
-  - `"lower"` : Example `"apples are great"`.
-  - `"title"` : Example `"Apples Are Great"`.
-  - `"mixed"` : Example `"ApPlEs aRe gReAt"`.
-  - `"binary"` : Converts inputs from text to binary.
-  - `"base64"` : Converts inputs from text to base64.
-  - `"unicode"` : Converts inputs from single characters to unicode ids.
-  - `"md5"` : Hashes the input to md5.
-  - `"lz_raw"` : Compresses the text with lz compression.
-  - **Example:** `"apple".to("upper")` - Returns `"APPLE"`.
+
+  - `"upper"` : Converts the input string to uppercase.
+    ```javascript
+    "apple".to("upper") // Returns "APPLE"
+    ```
+
+  - `"lower"` : Converts the input string to lowercase.
+    ```javascript
+    "APPLE".to("lower") // Returns "apple"
+    ```
+
+  - `"title"` : Converts the input string to title case.
+    ```javascript
+    "apples are great".to("title") // Returns "Apples Are Great"
+    ```
+
+  - `"mixed"` : Converts the input string to mixed case.
+    ```javascript
+    "APPLES ARE GREAT".to("mixed") // Returns "ApPlEs aRe gReAt"
+    ```
+
+  - `"binary"` : Converts text to binary.
+    ```javascript
+    "apple".to("binary") // Returns binary representation
+    ```
+
+  - `"base64"` : Converts text to base64.
+    ```javascript
+    "apple".to("base64") // Returns base64 representation
+    ```
+
+  - `"unicode"` : Converts characters to Unicode IDs.
+    ```javascript
+    "A".to("unicode") // Returns Unicode ID
+    ```
+
+  - `"md5"` : Hashes the input to MD5.
+    ```javascript
+    "apple".to("md5") // Returns MD5 hash
+    ```
+
+  - `"lz_raw"` : Compresses the text with LZ compression.
+    ```javascript
+    "apple".to("lz_raw") // Returns compressed text
+    ```
 
 - `.from("")` : Converts data from different formats.
-  - `"binary"` : Converts inputs from binary to text.
-  - `"base64"` : Converts inputs from base64 to text.
-  - `"unicode"` : Converts inputs from unicode ids to characters.
-  - `"lz_raw"` : Decompresses input lz compressed text to plain text.
-  - **Example:** `"APPLE".from("lower")` - Returns `"apple"`.
+
+  - `"binary"` : Converts binary to text.
+    ```javascript
+    "01100001".from("binary") // Returns "a"
+    ```
+
+  - `"base64"` : Converts base64 to text.
+    ```javascript
+    "YXBwbGU=".from("base64") // Returns "apple"
+    ```
+
+  - `"unicode"` : Converts Unicode IDs to characters.
+    ```javascript
+    "65".from("unicode") // Returns "A"
+    ```
+
+  - `"lz_raw"` : Decompresses LZ compressed text to plain text.
+    ```javascript
+    compressedText.from("lz_raw") // Returns decompressed text
+    ```
 
 ## Array Functions
   - Found [here](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays).
 
 ## Input Functions
-  - `.ask` - Asks the user for text input (pauses OS until the user enters a value).
-  - **Example:** `userInput = "Enter your name: ".ask` - Pauses the script and assigns the user's input to the variable `userInput`.
+
+- `.ask` : Asks the user for text input (pauses the script until the user enters a value).
+
+  - **Example:** Prompts the user to enter their name and assigns the input to the variable `userInput`.
+    ```javascript
+    userInput = "Enter your name: ".ask
+    ```
