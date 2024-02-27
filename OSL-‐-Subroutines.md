@@ -37,8 +37,8 @@ endev
 ```lua
 def "test_command" "input1,input2"
     // Your custom command logic here
-    print(input1)
-    print(input2)
+    log input1
+    log input2
 endef
 ```
 
