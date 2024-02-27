@@ -8,290 +8,349 @@ For example, `"hello".len` will not return "hello" anymore but instead, it will 
 
 ## Code-Based Inputs:
 
-Key detection is done using the following commands:
-
 - `"key".pressed`: Returns true if a `"key"` is currently held down, otherwise returns false.
-   - **Example:** `"space".pressed` - Returns `true` if the space key is currently held down.
+
+  - **Example:** Checks if the space key is currently held down.
+    ```js
+    if "space".pressed (
+        // Your code here for when the space key is pressed
+    )
+    ```
 
 - `"key".onpress`: Returns true on the same frame that a `"key"` is pressed, otherwise returns false.
-   - **Example:** `"a".onpress` - Returns `true` on the frame the 'a' key is pressed.
 
-These commands allow you to create and interact with various UI elements and detect key presses within your graphical user interface or game. You can use these commands to design user interfaces and implement interactivity based on user input.
-
-```lua
-// Example: Detecting if the space key is pressed
-if "space".pressed (
-    // Your code here for when the space key is pressed
-)
-```
-
-```lua
-// Example: Detecting when the 'a' key is pressed
-if "a".onpress (
-    // Your code here for when the 'a' key is pressed
-)
-```
+  - **Example:** Checks if the 'a' key is pressed on the frame.
+    ```js
+    if "a".onpress (
+        // Your code here for when the 'a' key is pressed
+    )
+    ```
 
 ## Boolean Methods
 
 - `.not` : Flips a boolean value.
-  - `true.not` returns `false` because `not true` is `false`.
-  - `input_data.not` returns `false` if the input data is equal to `true` and returns `true` if the input data is not `true`.
 
-```lua
-// Example: Flipping a boolean value
-isTrue = false
-flippedValue = isTrue.not
-// flippedValue is now true
-```
+  - **Example:** Flips the boolean value `true`.
+    ```javascript
+    true.not // Returns false
+    ```
 
-- `.contains("string")` : Checks if the input contains a specific string. It returns `true` if the input contains the specified string and `false` otherwise.
-  - **Example:** `"apple".contains("p")` - Returns `true` because "apple" contains the letter 'p'.
+  - **Example:** Flips the boolean value stored in a variable `input_data`.
+    ```javascript
+    input_data.not // Returns the opposite of the boolean value stored in input_data
+    ```
 
-```lua
-// Example: Checking if a string contains a specific character
-containsP = "apple".contains("p")
-// containsP is true
-```
+- `.contains("string")` : Checks if the input contains a specific string.
 
-- `.istype("type")` : Checks if the input is of a specific data type. It returns `true` if the input matches the specified data type ("string," "integer," "boolean," "object," or "array"), and `false` otherwise.
-  - **Example:** `"hello".istype("string")` - Returns `true` as "hello" is a string.
+  - **Example:** Checks if the string "apple" contains the letter 'p'.
+    ```javascript
+    "apple".contains("p") // Returns true
+    ```
 
-```lua
-// Example: Checking if a variable is of a specific type
-myVar = "Hello World"
-isString = myVar.istype("string")
-// isString is true
-```
+- `.istype("type")` : Checks if the input is of a specific data type.
 
-- `.is(input)` : Compares two values for equality. It returns `true` if the input matches the value on which the function is called, and `false` otherwise. It's similar to using a double equals sign (`==`) for comparison.
-  - **Example:** `"apple".is("orange")` - Returns `false` as "apple" is not equal to "orange".
+  - **Example:** Checks if the variable "hello" is of type "string".
+    ```javascript
+    "hello".istype("string") // Returns true
+    ```
 
-```lua
-// Example: Comparing two values for equality
-isEqual = "apple".is("apple")
-// isEqual is true
-```
+- `.is(input)` : Compares two values for equality.
 
-- `.defined` : Checks whether the variable with the specified name has any data (is defined). It returns `true` if the variable is defined and `false` otherwise.
-  - **Example:** `myVar = "Hello World"; myVar.defined` - Returns `true` as the variable `myVar` is defined.
+  - **Example:** Compares the string "apple" with the string "orange".
+    ```javascript
+    "apple".is("orange") // Returns false
+    ```
 
-```lua
-// Example: Checking if a variable is defined
-myVar = "Hello World"
-isDefined = myVar.defined
-// isDefined is true
-```
+- `.defined` : Checks whether the variable with the specified name has any data.
+
+  - **Example:** Checks if the variable `myVar` is defined.
+    ```javascript
+    myVar = "Hello World"; myVar.defined // Returns true
+    ```
 
 - `.matchregex("regex")` : Returns true or false based on whether the input string matches the input regex.
-  - **Example:** `"123".matchregex("/\\d+/")` - Returns `true` because "123" is a sequence of digits.
 
-```lua
-// Example: Matching a string against a regular expression
-matchesRegex = "hello123".matchregex("/\\d+/")
-// matchesRegex is true
-```
-
-These functions and operators provide essential tools for performing various logical and data manipulation operations in programming, making it possible to work with different data types and conditions.
-
-### Older Type Functions ( Replaced by ".istype()" )
-
-- `.isnumber` : Checks if the input is a number (numeric value). It returns `true` if the input is a number and `false` otherwise.
-  - **Example:** `42.isnumber` - Returns `true` as 42 is a number.
-
-```lua
-// Example: Checking if a value is a number
-isNumber = 42.isnumber
-// isNumber is true
-```
-
-- `.istext` : Checks if the input is text (a string). It returns `true` if the input is a string and `false` otherwise.
-  - **Example:** `"hello".istext` - Returns `true` as "hello" is a string.
-
-```lua
-// Example: Checking if a value is text
-isText = "hello".istext
-// isText is true
-```
-
-- `.isbool` : Checks if the input is a boolean value. It returns `true` if the input is a boolean and `false` otherwise.
-  - **Example:** `true.isbool` - Returns `true` as true is a boolean value.
-
-```lua
-// Example: Checking if a value is a boolean
-isBoolean = true.isbool
-// isBoolean is true
-```
+  - **Example:** Checks if the string "123" matches the regex pattern for digits.
+    ```javascript
+    "123".matchregex(/\d+/) // Returns true
+    ```
 
 ## Image Functions
 
 - `url.imageinfo("loaded")` : Checks if the input value URL of an image has been loaded or not.
-  - **Example:** `"https://example.com/image.jpg".imageinfo("loaded")` - Returns `true` if the image is loaded.
 
-```lua
-// Example: Checking if an image is loaded
-isLoaded = "https://example.com/image.jpg".imageinfo("loaded")
-// isLoaded is true
-```
+  - **Example:** Checks if the image at `"https://example.com/image.jpg"` is loaded.
+    ```javascript
+    "https://example.com/image.jpg".imageinfo("loaded") // Returns true if the image is loaded
+    ```
 
 - `url.imageinfo("width")` : Returns the width of the inputed image if it is loaded.
-  - **Example:** `"https://example.com/image.jpg".imageinfo("width")` - Returns the width of the loaded image.
 
-```lua
-// Example: Getting the width of an image
-imageWidth = "https://example.com/image.jpg".imageinfo("width")
-// imageWidth contains the width of the image
-```
+  - **Example:** Retrieves the width of the image at `"https://example.com/image.jpg"`.
+    ```javascript
+    "https://example.com/image.jpg".imageinfo("width") // Returns the width of the loaded image
+    ```
 
 - `url.imageinfo("height")` : Returns the height of the inputed image if it is loaded.
-  - **Example:** `"https://example.com/image.jpg".imageinfo("height")` - Returns the height of the loaded image.
 
-```lua
-// Example: Getting the height of an image
-imageHeight = "https://example.com/image.jpg".imageinfo("height")
-// imageHeight contains the height of the image
-```
+  - **Example:** Retrieves the height of the image at `"https://example.com/image.jpg"`.
+    ```javascript
+    "https://example.com/image.jpg".imageinfo("height") // Returns the height of the loaded image
+    ```
 
 ## String Methods
 
 - `.type` : Returns the data type of the input.
-  - **Example:** `"hello".type` - Returns `"string"`.
 
-```lua
-// Example: Getting the data type of a value
-dataType = "hello".type
-// dataType contains "string"
-```
+  - **Example:** Returns the data type of the string "hello".
+    ```javascript
+    "hello".type // Returns "string"
+    ```
 
-- `.contents` : If the input is a variable name, it returns the value of that variable, but if it isn't, it just returns the input.
-  - **Example:** `"myVar".contents` - Returns the value of the variable `myVar`.
-  - **Example:** `1.contents` - Returns the value of the variable at index `1`. (requires originOS v4.6.4 or later)
+- `.contents` : If the input is a variable name, it returns the value of that variable; otherwise, it returns the input itself.
 
-```lua
-// Example: Getting the contents of a variable
-myVar = "Hello World"
-contents = "myVar".contents
-// contents contains "Hello World"
-```
+  - **Example:** Returns the value of the variable `myVar`.
+    ```javascript
+    "myVar".contents // Returns the value of the variable myVar
+    ```
 
-- `.reverse` : Returns the input in reverse (works on arrays and strings).
-  - **Example:** `"hello".reverse` - Returns `"olleh"`.
+  - **Example:** Returns the value of the variable at index `1`.
+    ```javascript
+    1.contents // Returns the value of the variable at index 1
+    ```
 
-```lua
-// Example: Reversing a string
-reversedString = "hello".reverse
-// reversedString contains "olleh"
-```
+- `.reverse` : Returns the input string or array in reverse.
+
+  - **Example:** Returns the string "hello" in reverse.
+    ```javascript
+    "hello".reverse // Returns "olleh"
+    ```
 
 - `.index()` : Returns the index of a string inside another string.
-  - **Example:** `"input".index("u")` - Returns `4` because `"u"` is the 4th character in `"input"`.
-  - **Example:** `"input".index("np")` - Returns `2` because `"np"` starts at the 2nd character in `"input"`.
-  - **Example:** `"input".index("daf")` - Returns `0` because `"daf"` is not contained in `"input"`.
 
-```lua
-// Example: Finding the index of a character in a string
-indexU = "input".index("u")
-// indexU contains 4
-```
+  - **Example:** Returns the index of "u" in "input".
+    ```javascript
+    "input".index("u") // Returns 4
+    ```
 
-- `.replace(in1,in2)` : Returns the input string with (string)in1 replaced with (string)in2.
-  - **Example:** `"apple".replace("p", "b")` - Returns `"abble"`.
+  - **Example:** Returns the index where "np" starts in "input".
+    ```javascript
+    "input".index("np") // Returns 2
+    ```
 
-```lua
-// Example: Replacing a substring in a string
-newString = "apple".replace("p", "b")
-// newString contains "abble"
-```
+  - **Example:** Returns 0 if "daf" is not contained in "input".
+    ```javascript
+    "input".index("daf") // Returns 0
+    ```
 
-- `.regex("in1")` : Matches the input string and returns an array of matches to the (string)in1 regular expression.
-  - **Example:** `"hello123".regex("/\\d+/")` - Returns `["123"]`.
+- `.replace(in1,in2)` : Returns the input string with occurrences of in1 replaced with in2.
 
-```lua
-// Example: Matching a string against a regular expression
-matches = "hello123".regex("/\\d+/")
-// matches contains ["123"]
-```
+  - **Example:** Replaces "p" with "b" in the string "apple".
+    ```javascript
+    "apple".replace("p", "b") // Returns "abble"
+    ```
 
-- `.left(in1)` : Gets (integer)in1 number of characters from the left of the input string.
-  - **Example:** `"apple".left(2)` - Returns `"ap"`.
+- `.regex("in1")` : Matches the input string against a regular expression and returns an array of matches.
 
-```lua
-// Example: Getting a substring from the left of a string
-leftSubstring = "apple".left(2)
-// leftSubstring contains "ap"
-```
+  - **Example:** Matches digits in the string "hello123".
+    ```javascript
+    "hello123".regex(/\d+/) // Returns ["123"]
+    ```
 
-- `.right(in1)` : Gets (integer)in1 number of characters from the right of the input string.
-  - **Example:** `"apple".right(3)` - Returns `"ple"`.
+- `.left(in1)` : Gets a substring from the left of the input string.
 
-```lua
-// Example: Getting a substring from the right of a string
-rightSubstring = "apple".right(3)
-// rightSubstring contains "
-```
+  - **Example:** Gets the first 2 characters from the string "apple".
+    ```javascript
+    "apple".left(2) // Returns "ap"
+    ```
+
+- `.right(in1)` : Gets a substring from the right of the input string.
+
+  - **Example:** Gets the last 3 characters from the string "apple".
+    ```javascript
+    "apple".right(3) // Returns "ple"
+    ```
 
 ## Number Methods
 
 - `.abs`: Returns the absolute value of any input.
-  - **Example:** `-5.abs` - Returns `5`.
+
+  - **Example:** Returns the absolute value of -5.
+    ```javascript
+    -5.abs // Returns 5
+    ```
 
 - `.clamp(number-low, number-high)`: Clamps the input value between the specified "number-low" and "number-high" values.
-  - **Example:** `10.clamp(0, 5)` - Returns `5` because 10 is clamped between 0 and 5.
+
+  - **Example:** Clamps 10 between 0 and 5.
+    ```javascript
+    10.clamp(0, 5) // Returns 5
+    ```
 
 - `.sqrt`: Returns the square root of the input.
-  - **Example:** `25.sqrt` - Returns `5`.
+
+  - **Example:** Returns the square root of 25.
+    ```javascript
+    25.sqrt // Returns 5
+    ```
 
 - `.sign`: Returns the sign of the input.
-  - **Example:** `100.sign` - returns "+"
-  - **Example:** `-40.sign` - returns "-"
+
+  - **Example:** Returns the sign of 100.
+    ```javascript
+    100.sign // Returns "+"
+    ```
+
+  - **Example:** Returns the sign of -40.
+    ```javascript
+    -40.sign // Returns "-"
+    ```
 
 ### Trigonometric Methods:
 
-- `.sin`: Calculates the sine of the input.
-  - **Example:** `90.sin` - Returns `1` because the sine of 90 degrees is 1.
+- `.sin`: Calculates the sine of the input in degrees.
 
-- `.cos`: Calculates the cosine of the input.
-  - **Example:** `0.cos` - Returns `1` because the cosine of 0 degrees is 1.
+  - **Example:** Calculates the sine of 90 degrees.
+    ```javascript
+    90.sin // Returns 1
+    ```
 
-- `.tan`: Calculates the tangent of the input.
-  - **Example:** `45.tan` - Returns `1` because the tangent of 45 degrees is 1.
+- `.cos`: Calculates the cosine of the input in degrees.
+
+  - **Example:** Calculates the cosine of 0 degrees.
+    ```javascript
+    0.cos // Returns 1
+    ```
+
+- `.tan`: Calculates the tangent of the input in degrees.
+
+  - **Example:** Calculates the tangent of 45 degrees.
+    ```javascript
+    45.tan // Returns 1
+    ```
 
 ### Rounding Methods:
 
 - `.round`: Rounds a number to the nearest integer.
-  - **Example:** `3.6.round` - Returns `4`.
 
-- `.ceiling`: Rounds a number to the nearest and biggest integer.
-  - **Example:** `3.2.ceiling` - Returns `4`.
+  - **Example:** Rounds 3.6 to the nearest integer.
+    ```javascript
+    3.6.round // Returns 4
+    ```
+
+- `.ceiling`: Rounds a number to the nearest and largest integer.
+
+  - **Example:** Rounds 3.2 to the nearest and largest integer.
+    ```javascript
+    3.2.ceiling // Returns 4
+    ```
 
 - `.floor`: Rounds a number to the nearest and smallest integer.
-  - **Example:** `3.8.floor` - Returns `3`.
+
+  - **Example:** Rounds 3.8 to the nearest and smallest integer.
+    ```javascript
+    3.8.floor // Returns 3
+    ```
 
 ### Arithmetic Operations:
 
 - `.multiply(int)`: Multiplies a number by the specified integer.
-  - **Example:** `2.5.multiply(2)` or `2.5.*(2)` - Returns `5`.
+
+  - **Example:** Multiplies 2.5 by 2.
+    ```javascript
+    2.5.multiply(2) // Returns 5
+    ```
 
 - `.divide(int)`: Divides a number by the specified integer.
-  - **Example:** `10.divide(2)` or `10./(2)` - Returns `5`.
+
+  - **Example:** Divides 10 by 2.
+    ```javascript
+    10.divide(2) // Returns 5
+    ```
 
 - `.add(int)`: Adds an integer to the number.
-  - **Example:** `3.add(2)` or `3.+(2)` - Returns `5`.
+
+  - **Example:** Adds 2 to 3.
+    ```javascript
+    3.add(2) // Returns 5
+    ```
 
 - `.minus(int)`: Subtracts an integer from the number.
-  - **Example:** `7.minus(2)` or `7.-(2)` - Returns `5`.
+
+  - **Example:** Subtracts 2 from 7.
+    ```javascript
+    7.minus(2) // Returns 5
+    ```
 
 ### Other
 
-- `.dist(,)`: Finds the distance between two x y values.
-  - **Example:** `[10,5,10,0].dist()` or `[10,5].dist(10,0)` - Returns `5`.
+- `.dist(,)`: Finds the distance between two (x, y) coordinate pairs.
 
-- `.getcol`: Gets the color at an x,y.
-  - **Example:** `[100,50].getcol` - Returns the color at x=100 y=50 within the current frame.
+  - **Example:** Calculates the Euclidean distance between two points represented by (x1, y1) and (x2, y2).
+    ```javascript
+    [10,5,10,0].dist() // Returns 5
+    ```
+    or
+    ```javascript
+    [10,5].dist(10,0) // Returns 5
+    ```
+
+- `.getcol`: Gets the color at a specified (x, y) coordinate within the current frame.
+
+  - **Example:** Retrieves the color at the specified (x, y) coordinate within the current frame.
+    ```javascript
+    [100,50].getcol // Returns the color at x=100, y=50 within the current frame.
+    ```
 
 - `.new("")`: Creates some data with a specific type.
-  - `"Array"` : `"Array".new(5)` - Returns `["","","","",""]`.
-  - `"String"` : `"String".new(5)` - Returns `"     "` (a string with 5 characters).
+
+  - `"Array"` : Creates an array with a specified length, filled with empty strings.
+    ```javascript
+    "Array".new(5) // Returns ["","","","",""]
+    ```
+  - `"String"` : Creates a string with a specified length, filled with spaces.
+    ```javascript
+    "String".new(5) // Returns "     "
+    ```
+  - `"Vector"` : Creates a vector (array) with a specified length, filled with zeros.
+    ```javascript
+    "Vector".new(3) // Returns [0,0,0]
+    ```
+
+- `.getall("")`: Extracts data.
+
+  - `"Letters"` : Extracts individual letters from a string.
+    ```javascript
+    "hello!".getall("letters") // Returns ["h","e","l","l","o","!"]
+    ```
+  - `"extract-letters"` : Extracts only letters from a string, removing any non-letter characters.
+    ```javascript
+    "123, how are you? 8".getall("extract-letters") // Returns "howareyou"
+    ```
+  - `"extract-numbers"` : Extracts only numbers from a string, concatenating them together.
+    ```javascript
+    "123, how are you? 8".getall("extract-numbers") // Returns 1238
+    ```
+  - `"extract-special"` : Extracts special characters from a string.
+    ```javascript
+    "123, how are you? 8".getall("extract-special") // Returns ",   ? "
+    ```
+  - `"keys"` : Extracts keys from an object (dictionary).
+    ```javascript
+    {"hello":"world"}.getall("keys") // Returns ["hello"]
+    ```
+  - `"values"` : Extracts values from an object (dictionary).
+    ```javascript
+    {"hello":"world"}.getall("values") // Returns ["world"]
+    ```
+  - `"datas"` : Extracts key-value pairs from an object (dictionary) as arrays.
+    ```javascript
+    {"hello":"world","test":"value"}.getall("datas") // Returns [["hello","world"],["test","value"]]
+    ```
+  - `"get a list of keys inside a json array"`: Extracts a specific property value from objects within a JSON array.
+    ```javascript
+    [{"id":12},{"id":24}].getall("id") // Returns [12,24]
+    ```
 
 ## Convert Functions
 
