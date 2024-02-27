@@ -1,16 +1,27 @@
-
-# About
+### About
 ![Screenshot 2023-11-07 at 10 41 37](https://github.com/Mistium/Origin-OS/assets/92952823/4f6dca27-bfd0-430c-b51d-221158d0ec17)
 
-The colour picker is a set of osl commands that pull up the html system colour picker for use by your program for colour selection
+The color picker is a set of OSL commands that utilize the HTML system color picker for selecting colors within your program.
 
+### Interacting With The Colour Picker
 
-# Interacting With The Colour Picker
+- `colourpicker "show"`:
+  - Displays the color picker interface.
 
-- `colourpicker "show"` - Shows the color picker.
+- `colourpicker "setpos" x y`:
+  - Sets the location of the color picker on the screen.
 
-- `colourpicker "setpos" x y` - Sets the location of the color picker.
+- `colourpicker "setcol" #hexcode`:
+  - Sets the current color of the color picker to the specified hexadecimal color code.
 
-- `colourpicker "setcol" #hexcode` - Sets the current color of the color picker.
+- `colourpicker "getcol"`:
+  - Retrieves the current color selected in the color picker and sets the variable `picker_colour` to that color.
 
-- `colourpicker "getcol"` - Sets the variable `picker_colour` to the current color of the color picker.
+### Example Usage
+
+```js
+colourpicker "show" // Shows the color picker interface
+colourpicker "setpos" 100 100 // Sets the position of the color picker to (100, 100)
+colourpicker "setcol" #FF0000 // Sets the color picker's current color to red
+colourpicker "getcol" // Retrieves the current color from the color picker and stores it in the variable picker_colour
+```
