@@ -1,29 +1,31 @@
-# About Arrays in OSL
+### About Arrays in OSL
 
-Arrays in OSL are defined by `[]` and can have any length and any data type in any item. This flexibility allows for arrays of arrays with JSON objects and integers in the same structure. 
-
+Arrays in OSL are defined by `[]` and can contain elements of any length and any data type, allowing for flexibility in data structure.
 
 Example array:
 ```json
 ["Hello", "Wow", 100, {"huh": 10}]
 ```
 
-## Important
-```
-Indexes start at "1"
-```
-## Commands
+### Important
 
-### Defining an Array
+Indexes in OSL arrays start at "1".
 
-To define an array, type the name of the array, followed by `=` and then the array data.
+### Commands
+
+#### Defining an Array
+
+To define an array, use the following syntax: 
+```lua
+arrayName = ["element1", "element2", ...]
+```
 
 Example:
 ```lua
 myArray = ["test", "data"]
 ```
 
-### Array Functions
+#### Array Functions
 
 - `.append("string")`:
    - Adds a new element (in this case, a string) to the end of an array.
@@ -41,7 +43,7 @@ myArray = ["test", "data"]
      myArray = ["hi", "goodbye"]
      index = myArray.index("hi")
      ```
-     `index` now contains `1`, with array indices starting from 1.
+     `index` now contains `1`.
 
 - `.delete(int)`:
    - Removes an element at a specific index from an array.
@@ -75,9 +77,9 @@ myArray = ["test", "data"]
    - **Example:**
      ```lua
      myString = "hello, how are you"
-     resultArray = myString.split(" ")
+     resultArray = myString.split(", ")
      ```
-     `resultArray` now contains `["hello,", "how", "are", "you"]`.
+     `resultArray` now contains `["hello", "how are you"]`.
 
 - `.insert(position, "string")`:
    - Inserts a new element (string) at a specified position in the array.
@@ -86,4 +88,4 @@ myArray = ["test", "data"]
      myArray = ["apple", "banana", "cherry"]
      myArray = myArray.insert(2, "orange")
      ```
-     Results in `["apple", "orange", "banana", "cherry"]`. The string "orange" is inserted at position 2, shifting the subsequent elements to make room.
+     Results in `["apple", "orange", "banana", "cherry"]`. The string "orange" is inserted at position 2, shifting the subsequent elements to make room. 
