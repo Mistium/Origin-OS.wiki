@@ -118,11 +118,15 @@ The following commands and file attributes facilitate file management and manipu
       ```js
       current_file_uuid
       ```
+13. **Closing an Opened File (`file "close"`):**
+   - The `file "close"` command closes the currently opened file, ending the editing session and freeing up resources.
+   - Syntax:
+     ```js
+     file "close"
+     ```
+   - This command is useful for concluding file editing operations and ensuring proper resource management within the OriginOS environment.
 
-These commands and attributes provide extensive capabilities for file handling within the OriginOS environment, empowering users to manage, open, render, and interact with files seamlessly.
-
-
-Thank you for providing additional information. Let's incorporate it into the documentation:
+---
 
 ### 1. **Purpose of Setting "file" and "data" Variables:**
    - The "file" variable stores metadata about the opened file, accessible as an array. For instance, `file[1]` retrieves the file type, while `file[2]` fetches the file name. Refer to the documentation link for the complete index breakdown.
