@@ -157,5 +157,3 @@ The following commands and file attributes facilitate file management and manipu
 
 ### 7. **Functionality of "file "install_type"":**
    - The `file "install_type"` command enriches the OS system by adding new file types. It defines icons for file types, ensuring consistent representation throughout the system, and sets default applications for handling those file types. This streamlines file management and enhances user experience.
-
-Let me know if you need further clarification or if there's anything else to add!
