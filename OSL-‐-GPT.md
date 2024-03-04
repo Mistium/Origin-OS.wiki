@@ -52,10 +52,10 @@ gpt "generate_img" "prompt"
 
 ## Choose a specific model
 ```lua
-gpt "generate_img" "prompt" "OpenJourney V4"
-gpt "generate_img" "prompt" "Dreamshaper 8"
-gpt "generate_img" "prompt" "Anything V5"
-gpt "generate_img" "prompt" "Realistic Vision V5"
+gpt "generate_img" "prompt" "OpenJourney"
+gpt "generate_img" "prompt" "Dreamshaper"
+gpt "generate_img" "prompt" "Anything"
+gpt "generate_img" "prompt" "Realistic"
 ```
 
 Example:
