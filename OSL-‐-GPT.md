@@ -37,7 +37,7 @@ Example:
 got "new_bot" "test_bot"
 // create bot
 
-gpt "send" "Hello! how are you?" "test_bot"
+gpt "send" "test_bot" "Hello! how are you?"
 // Send to bot
 
 say data
