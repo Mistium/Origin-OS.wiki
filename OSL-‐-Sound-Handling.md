@@ -27,9 +27,6 @@ sound ["sound1","sound2"] "pause"
 
 - sound "url" "start" time
   - starts playing a sound at a specific time
- 
-- sound "clearall"
-  - deletes all sounds
   
 - sound "url" "clear"
   - deletes a sound
