@@ -22,8 +22,8 @@ array.[itemid] = "data"
 
 ## Setting json keys
 ```
-object.key("key") = "data"
 object."key" = "data"
+object.["key"] = "data"
 ```
 ## Examples
 ```
