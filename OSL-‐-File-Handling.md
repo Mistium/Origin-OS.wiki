@@ -32,8 +32,10 @@ The following commands and file attributes facilitate file management and manipu
      ```
      Examples:
      ```js
-     file "open" "test.osl"
      file "open" user_folder ++ "/Downloads/test.txt"
+
+     // only open the file and do not set the file and data variable
+     file "open" user_folder ++ "/Downloads/test.txt" "onlyaccess"
      ```
 
 2. **Open File by ID (`file "open" "id"`)**
