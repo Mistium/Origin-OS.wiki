@@ -82,6 +82,8 @@ This moves the cursor to a position calculated based on the frame's dimensions a
 
 These cursor positioning commands provide control over the cursor's movement in a graphical environment, enabling you to specify absolute and relative positions on the screen.
 
+![Screenshot 2024-03-14 at 23 27 27](https://github.com/Mistium/Origin-OS/assets/92952823/8993ff7f-602e-425e-bd33-c87753ddeb6d)
+
 # Set X and Y Coordinates
 
 The set_x and set_y commands in originOS v4.2.4 or later allow precise control over the cursor's position.
