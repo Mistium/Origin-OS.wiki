@@ -17,4 +17,4 @@ Origin Terminal Syntax is used to allow for system manipulation through text
 Icon Construct Notation is the language in originOS used to render icons
 
 [OASM](https://github.com/Mistium/Origin-OS/wiki/OASM-%E2%80%90-Origin-Assembly)<br>
-Origin Assembly Language is a super fast assembly language that cannot be run in originOS.
+Origin Assembly Language is a super fast assembly language runnable through osl.
