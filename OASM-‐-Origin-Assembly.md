@@ -1,5 +1,6 @@
 # v4 interpreter - (4.8kb, 168 blocks)
-[download v3](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv3.sb3)
+[download v4](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv4.sb3)
+// v4 contains an oasm compiler that allows you to compile the oasm separately to remove a lot of processing time from each oasm function call
 
 ```totv int``` - define the number of variables to be used in the script (run first)
 
@@ -29,3 +30,7 @@
 ```nlth index1 index2 line``` if the data in the var at index1 is not less than the data in the var at index2, jump to line (equivalent to greater than or equal)
 
 ```prnt index``` - print the data in a variable to console
+
+[download v3](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv3.sb3)
+
+[download v2](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv2.sb3)
