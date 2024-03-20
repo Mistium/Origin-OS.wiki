@@ -6,18 +6,7 @@
 
 - **cont x y**:
   - Continues the current line to the specified x, y position.
-  
-- **path**:
-  - Defines a path consisting of a series of x, y coordinates enclosed within parentheses.
-  - Example:
-    ```
-    path
-    x1 y1
-    x2 y2
-    x3 y3
-    )
-    ```
-    This creates a path with three points `(x1, y1)`, `(x2, y2)`, and `(x3, y3)`.
+ 
 
 ### Setting Attributes:
 
