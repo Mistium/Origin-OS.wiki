@@ -66,7 +66,7 @@
 - **uri "remove_transparent" "under/over" 50**
   - **Description:** Removes pixels under or over a specified transparency level.
   - **Example:**
-    ```
+    ```js
     uri "remove_transparent" "over" 50
     ```
 
@@ -74,15 +74,17 @@
 - **uri "get_pixel" "index"**
   - **Description:** Retrieves the color of the pixel at the specified index.
   - **Example:**
-    ```
+    ```js
     uri "get_pixel" "100,200"
+    log "console" data
+    // logs the colour of the pixel to the console
     ```
 
 ### Set Pixel Colour:
 - **uri "set_pixel" "index" #hex_code**
   - **Description:** Sets the color of the pixel at the specified index.
   - **Example:**
-    ```
+    ```js
     uri "set_pixel" "100,200" #FF0000
     ```
 
@@ -90,7 +92,7 @@
 - **uri "set_pixels" index1 index2 #hex_code**
   - **Description:** Sets the color of all pixels between the specified indexes.
   - **Example:**
-    ```
+    ```js
     uri "set_pixels" "100,200" "300,400" #00FF00
     ```
 
@@ -98,7 +100,7 @@
 - **uri "stretch_uri" width height**
   - **Description:** Stretches the image to the specified width and height.
   - **Example:**
-    ```
+    ```js
     uri "stretch_uri" 800 600
     ```
 
@@ -106,7 +108,7 @@
 - **uri "effect" "Saturation/Glitch/Chunk Glitch/Clip Glitch/Vignette/Ripple/Displacement/Posterize/Blur/Scanlines/Grain/Cubism" magnitude**
   - **Description:** Applies an effect to the image with the specified magnitude.
   - **Example:**
-    ```
+    ```js
     uri "effect" "Saturation" 50
     ```
 
@@ -114,8 +116,13 @@
 - **uri "get_output"**
   - **Description:** Retrieves the edited data URI.
   - **Example:**
-    ```
+    ```js
     uri "get_output"
+    image "load" data "test_image"
+    // loads the uri into an image called "test_image"
+
+    image "test_image"
+    // renders the edited uri
     ```
 
 These commands provide a range of functionalities for editing images in OSL, including manipulation of pixels, colors, transparency, and applying various effects.
