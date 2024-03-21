@@ -63,7 +63,7 @@
     ```
 
 ### Remove Transparent Pixels:
-- **uri "remove_transparent" "under/over" 50**
+- **uri "remove_transparent" "under/over/equal_to" 50**
   - **Description:** Removes pixels under or over a specified transparency level.
   - **Example:**
     ```js
