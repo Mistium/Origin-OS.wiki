@@ -158,6 +158,21 @@ This command provides a simple and effective way to display text within the UI, 
 
 The `image` command renders an image from a raw URL with optional width and height specifications.
 
+## Load an image indirectly (more performant for bigger image urls or "data:" urls)
+```
+image "load" "data" "name"
+```
+
+## Example:
+```
+image "load" "data:url stuff goes here" "test_image"
+// put before mainloop to ensure its only loaded once
+
+mainloop:
+image "test_image" 200
+// render the loaded image at very low performance cost
+```
+
 ## Syntax:
 
 ```
