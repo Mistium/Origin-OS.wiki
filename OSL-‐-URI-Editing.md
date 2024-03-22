@@ -85,7 +85,7 @@
   - **Description:** Sets the color of the pixel at the specified index. (from top left, x is how many across, y is how many down)
   - **Example:**
     ```js
-    uri "set_pixel" "100 200" #FF0000
+    uri "set_pixel" 100 200 #FF0000
     ```
 
 ### Set Pixels Colour:
