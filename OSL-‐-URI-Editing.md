@@ -72,20 +72,20 @@
 
 ### Get Pixel Colour:
 - **uri "get_pixel" "index"**
-  - **Description:** Retrieves the color of the pixel at the specified index.
+  - **Description:** Retrieves the color of the pixel at the specified index. (from top left, x is how many across, y is how many down)
   - **Example:**
     ```js
-    uri "get_pixel" "100,200"
+    uri "get_pixel" 100 200
     log "console" data
     // logs the colour of the pixel to the console
     ```
 
 ### Set Pixel Colour:
 - **uri "set_pixel" "index" #hex_code**
-  - **Description:** Sets the color of the pixel at the specified index.
+  - **Description:** Sets the color of the pixel at the specified index. (from top left, x is how many across, y is how many down)
   - **Example:**
     ```js
-    uri "set_pixel" "100,200" #FF0000
+    uri "set_pixel" "100 200" #FF0000
     ```
 
 ### Set Pixels Colour:
