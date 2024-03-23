@@ -65,7 +65,9 @@ For example, `"hello".len` will not return "hello" anymore but instead, it will 
 
   - **Example:** Checks if the variable `myVar` is defined.
     ```javascript
-    myVar = "Hello World"; myVar.defined // Returns true
+    myVar = "Hello World"
+    say myVar.defined
+    Returns true
     ```
 
 - `.matchregex("regex")` : Returns true or false based on whether the input string matches the input regex.
