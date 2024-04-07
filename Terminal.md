@@ -139,6 +139,15 @@ flags donotdisturb get
 (Sets osl variable "data" to the state of donotdisturb)
 ```
 
+## Flags allowjs
+
+```
+flags allowjs true
+flags allowjs false
+
+enables and disables the use of the eval function in all of osl
+```
+
 # System
 
 ## kill app_name
