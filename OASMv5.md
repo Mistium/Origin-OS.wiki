@@ -1,6 +1,6 @@
-# v5 interpreter (6.7kb, 251 blocks)
+# v6 interpreter (6.7kb, 251 blocks)
 
-[download v5](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv5.sb3)
+[download v6](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv5.sb3)
 
 ```totv int``` - define the number of variables to be used in the script (run first)
 
@@ -17,6 +17,16 @@
 ```mulv index1 index2``` - set index1 to index1 * index2
 
 ```divv index1 index2``` - set index1 to index1 / index2
+
+```modv index1 index2``` - set index1 to index1 % index2
+
+```sqrt index1``` - set index1 to the square root of itself
+
+```sinv index1``` - set index1 to the sine of itself
+
+```cosv index1``` - set index1 to the cosine of itself
+
+```tanv index1``` - set index1 to the tangent of itself
 
 ## jumps
 
