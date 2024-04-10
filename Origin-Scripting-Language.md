@@ -6,6 +6,9 @@ Origin Scripting Language (OSL) is the primary system scripting language for ori
 if you have questions on how to program specific things, join my discord server below and dm me your questions, i don't mind<br>
 <a href="https://discord.gg/HNycesXRy5"><img src="https://discordapp.com/api/guilds/1147362734300725298/widget.png?style=banner3"></a>
 </p>
+
+# [BETTER DOCS](https://origin.mistium.com/osl)
+
 # How To:
 
 ### .OSL
