@@ -23,6 +23,7 @@ if new_network_data (
 )
 
 loc 2 2 20 -20
+c #fff
 text total_pings 10
 
 import "win-buttons"
