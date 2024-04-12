@@ -9,7 +9,7 @@ You can also store your files in your origin account so you can log in and get b
 # Example Client Server
 
 Server:
-```lua
+```js
 network "set_app_id" "Pinger"
 total_pings = 0
 mainloop:
@@ -30,7 +30,7 @@ import "win-buttons"
 ```
 
 Client:
-```lua
+```js
 network "set_app_id" "Pinger"
 
 ping = "No Data"
