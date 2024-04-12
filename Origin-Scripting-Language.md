@@ -70,6 +70,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [Colour Picker](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Colour-Picker)
 
+[Simulating inputs](https://github.com/Mistium/Origin-OS/wiki/Simulate-an-input)
+
 ### Files
 
 [File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
