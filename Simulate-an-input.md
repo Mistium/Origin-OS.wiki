@@ -2,7 +2,8 @@
 
 "simulate inputs"
 
-```
+# Examples
+```js
 simulate "keypress" "A"
 // Simulates the key "A" being pressed
 
