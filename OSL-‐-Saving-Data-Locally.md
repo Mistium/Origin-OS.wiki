@@ -1,5 +1,21 @@
 # Basic Save Commands
 
+
+## Getting your save data contents
+
+```
+save "contents"
+log save_data
+// logs an array of the files in your save data
+```
+
+## Setting the directory for your save data
+
+```
+save "myapp@myusername" "set_directory"
+// a basic app data directory to use for your applications
+```
+
 ## Adding data to your application's local storage
 
 ```
