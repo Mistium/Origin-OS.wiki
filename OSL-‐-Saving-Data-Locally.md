@@ -3,7 +3,7 @@
 
 ## Getting your save data contents
 
-```
+```js
 save "contents"
 log save_data
 // logs an array of the files in your save data
@@ -11,20 +11,29 @@ log save_data
 
 ## Setting the directory for your save data
 
-```
+```js
 save "myapp@myusername" "set_directory"
+if save_data == "success" (
+  // the set was successful
+)
+if save_data == "Failed (Permissions)" (
+  // was unable to choose this directory due to a lack of permissions
+)
+if save_data == "Failed (Invalid)" (
+  // was unable to choose this directory because it has a "/" in it
+)
 // a basic app data directory to use for your applications
 ```
 
 ## Adding data to your application's local storage
 
-```
+```js
 save "data.txt" "set" "Hello, World!"
 ```
 ## Appending to your save data
 
 ### same line append
-```
+```js
 save "data.txt" "append" " Goodbye now!"
 ```
 this command when run on our file `data.txt` would update it's value to:
@@ -34,7 +43,7 @@ Hello, World! Goodbye now!
 
 ### new line append
 (v4.7.7 and later)
-```
+```js
 save "data.txt" "newline" "Goodbye now!"
 ```
 this command when run on our file `data.txt` would update it's value to:
@@ -47,7 +56,7 @@ Goodbye now!
 
 (use `save-data` in versions 4.7.6 and earlier)
 
-```
+```js
 save "data.txt" "get"
 
 my_text = save_data
@@ -55,7 +64,7 @@ my_text = save_data
 
 ## Checking if a save file exists
 (v4.7.7 and later)
-```
+```js
 save "data.txt" "exists"
 
 if save_data == true (
