@@ -20,12 +20,8 @@
 - `Permission Editor` : allows the app to give other apps permissions
   - `permission "give"`
 
-- `All Desktop Interact` : allows the app to run regardless of what desktop the user is on
-
 - `terminal` : Allows the app to run terminal commands
   - `terminal "command"`
-
-- `Global Save` : A system permission that allows system apps to store data in the system data folder instead of the user data folder
 
 - `File Viewer` : Allows apps to open files from identifiers and uuids (as long as they dont require higher access levels)
   - `file "open"`
