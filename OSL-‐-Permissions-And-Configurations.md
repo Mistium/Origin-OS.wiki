@@ -33,16 +33,15 @@
 
 ## Permissions Commands:
 
-1. **permissions "request" permission-name**:
+1. **permission "request" permission-name**:
    - This command asks the user for a specific permission, indicated by "permission-name."
 
-2. **permissions "get"**:
-   - Returns the current application's permissions.
-
-3. **permissions "give" permission-name application-name**:
+2. **permission "give" permission-name application-name**:
    - Allows the current application to grant another application a specific permission.
    - This action typically requires the "permission editor" permission to be granted to the current application.
 
+
+## Get the application permissions using the `permissions` variable
 ---
 
 ## Configuration Commands:
