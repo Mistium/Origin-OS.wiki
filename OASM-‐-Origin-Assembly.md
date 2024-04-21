@@ -2,6 +2,8 @@
 
 ## Docs
 
+[v8](https://github.com/Mistium/Origin-OS/wiki/OASMv8)
+
 [v7](https://github.com/Mistium/Origin-OS/wiki/OASMv7)
 
 [v6](https://github.com/Mistium/Origin-OS/wiki/OASMv6)
