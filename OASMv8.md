@@ -70,6 +70,7 @@ This version is exclusive to originOS, and allows all indexes to be replaced wit
 
 ```getd mouseclick index1``` - puts whether the mouse left button is down into index 1 (value of 1 if mouse down, value of 0 if mouse up)
 
+```getd line index1``` - puts the current line number into the variable you pass it
 
 ```getd timer index1``` - puts the time since originOS was booted into the variable you selected
 
