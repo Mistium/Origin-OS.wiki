@@ -102,6 +102,8 @@ The above code would return "e"
 
 ```getd timer var1``` - puts the time since originOS was booted into the variable you selected
 
+```getd timestamp var1``` - puts the current timestamp into the variable you selected
+
 ```getd key_a var1``` - puts whether the a key is pressed into var1 (value of 1 if key pressed, value of 0 if key not pressed)<br>
 ^^ this works with any key
 
