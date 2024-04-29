@@ -97,3 +97,5 @@ if you have questions on how to program specific things, join my discord server 
 ### Other
 
 [Fatal Error Codes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Fatal-Errors)
+
+[Raw Kernel Access](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Raw-Kernel-Access)
