@@ -316,8 +316,11 @@ The pen draws a line behind the draw cursor.
 - `stretch "y" 50`: Sets the height of the image to half its normal height.
 
    Example:
-   ```lua
+   ```js
    stretch "x" 120
+
+   stretch [120,100]
+   // x then y if you use an array
    ```
 
 ### Rotate
