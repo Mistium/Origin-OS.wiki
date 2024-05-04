@@ -32,7 +32,7 @@ The variables are formatted like this
     {
       "username":"Guest",
       "accent":"#57cdac",
-      "pfp":"https://cdn.discordapp.com/attachments/1147471100742209566/1155532513154965634/R_1_2.png"
+      "pfp":"https://raw.githubusercontent.com/Mistium/Origin-OS/main/Resources/no-pfp.jpeg"
     }
     ```
 
