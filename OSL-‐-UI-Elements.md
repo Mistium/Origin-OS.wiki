@@ -324,10 +324,11 @@ The pen draws a line behind the draw cursor.
    ```
 
 ### Rotate
-- `direction 90`: Points right.
-- `direction -45`: Points top left.
-- `turnleft 10`: Changes direction by 10 degrees counterclockwise.
-- `turnright 20`: Changes direction by 20 degrees clockwise.
+   - `direction 90`: Points right.
+   - `direction -45`: Points top left.
+   - `turnleft 10`: Changes direction by 10 degrees counterclockwise.
+   - `turnright 20`: Changes direction by 20 degrees clockwise.
+   - `pointat x y`: Points the draw cursor towards a specific x y position on the window
 
    Example:
    ```lua
