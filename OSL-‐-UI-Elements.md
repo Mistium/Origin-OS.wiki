@@ -290,7 +290,11 @@ This command allows you to create triangles with specific vertices, providing fl
 
    Example:
    ```
-   hitbox 50 50 0 0
+   goto 0 0
+   hitbox 50 50 mouse_x mouse_y
+   if collided (
+     log "mouse pointer is near the middle of the window"
+   )
    ```
 
 ## Pen
