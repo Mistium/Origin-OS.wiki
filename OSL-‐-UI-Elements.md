@@ -244,6 +244,16 @@ In this example, an image from the specified URL is rendered with a width of 120
     by changing the input command and doing `"hidden.input_id"` instead of `"input_id"` THIS INPUT FUNCTIONS THE EXACT SAME AND THE "hidden." 
     doesn't get used in the input's variable.
 
+   To get the value from an input, use the variable "input_" with the id you put for the input at the end.
+
+   Example:
+   ```js
+   input 300 20 "test" "type here!" 10 #fff
+   if input_test == "hello" (
+     say "hello to you too!"
+   )
+   ```
+
 ## Triangle
 
 - **Command:**
