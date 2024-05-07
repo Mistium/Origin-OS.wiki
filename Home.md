@@ -18,3 +18,8 @@ Icon Construct Notation is the language in originOS used to render icons
 
 [OASM](https://github.com/Mistium/Origin-OS/wiki/OASM-%E2%80%90-Origin-Assembly)<br>
 Origin Assembly Language is a super fast assembly language runnable through osl.
+
+## Systems:
+
+[OUID](https://github.com/Mistium/Origin-OS/wiki/OUID)<br>
+OUID is a close to true random uuid generator.
