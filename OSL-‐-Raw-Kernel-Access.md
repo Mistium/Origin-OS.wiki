@@ -9,7 +9,7 @@ systemvars "setvar" "name" "data"
 ```
 
 ```
-systemvars "getvars"
+systemvars "allvars"
 log data
 // logs an array of all kernel variables to the console
 ```
@@ -27,7 +27,7 @@ systemvars "setlist" "name" ["data"]
 ```
 
 ```
-systemvars "getlists"
+systemvars "alllists"
 log data
 // logs an array of all kernel lists to the console
 ```
