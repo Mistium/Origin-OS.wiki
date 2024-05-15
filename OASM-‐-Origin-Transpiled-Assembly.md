@@ -1,5 +1,3 @@
-# v9 interpreter
-
 This version is exclusive to originOS and the OASM extension (found [here](https://extensions.mistium.com/)), and allows for high level usage of fast scratch code, through the use of oasm transpiling.
 
 All places you would normally put a variable can now be replaced with any static data you want without needing to define new variables manually for every small change in static data you make.
