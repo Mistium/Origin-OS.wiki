@@ -16,7 +16,10 @@
 ## Extension
 
 You can now run oasm entirely using javascript, just import this extension and you can use oasm in your turbowarp projects flawlessly and easily
-[Use v8 Extension](https://raw.githubusercontent.com/Mistium/extensions.mistium/main/featured/OASM.js)
+[Use Extension](https://raw.githubusercontent.com/Mistium/extensions.mistium/main/featured/OASM.js)
+
+The extension also allows for the use of OTAS, a higher level abstraction of OASM
+
 
 ## Downloads
 
