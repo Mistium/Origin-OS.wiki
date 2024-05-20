@@ -2,34 +2,7 @@
 
 ### IMPORTANT! PERMISSIONS ARE CASE SENSITIVE
 
-- `account` : allows the use of account networking commands
-  - `network "login"`
-  - `network "update"`
-  - `network "logout"`
-  - `network "new_account"`
-  - `network "myself"`
-  - `network "ping"`
-  - `network "remove_myself"`
-  - `network "my_files_usage"`
-  - `network "get_my_accounts"`
-
-- `Javascript` : allows the app to run javascript
-  - `"js code".eval`
-  - `eval "js code"`
-
-- `Permission Editor` : allows the app to give other apps permissions
-  - `permission "give"`
-
-- `terminal` : Allows the app to run terminal commands
-  - `terminal "command"`
-
-- `File Viewer` : Allows apps to open files from identifiers and uuids (as long as they dont require higher access levels)
-  - `file "open"`
-
-- `File Editor` : Allows apps to open and edit files
-  - `file "set"`
-
-- `File Admin` : Gives full unrestricted access to the files system (bad idea to give programs you don't trust, this permission)
+[All permissions](https://github.com/Mistium/Origin-OS/blob/main/Resources/permissions_info.json)
 
 ## Permissions Commands:
 
