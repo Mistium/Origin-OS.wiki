@@ -123,7 +123,7 @@ This command is used to send a message to the user(s) selected with the `msg - [
 Example:
 
 ```bash
-msg Hello, how are you?
+msg "Hello, how are you?"
 ```
 
 This command sends the message "Hello, how are you?" to the previously selected user(s).
