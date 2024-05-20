@@ -1,21 +1,52 @@
+You can use quotation marks to allow for inputs that have spaces in them
+
+Relative directories are where you can type the name of a folder that is inside the directory that you are inside. For example if you are inside of your user folder, you can type `cd Downloads` to go into the downloads folder
+
+By default you are in your user folder
+```js
+// origin/(C) Users/[Username]
+```
+
 # Files
 
-## ls /path
-Lists out the files in the current terminal directory
+Sure, here's the revised version:
 
-Example:
-```
-I use "/Mist" because that is my username 
-```
+## `ls /path`
+This command lists the files in the specified directory in the terminal.
+
+Example:<br>
 ![Screenshot 2024-02-13 at 12 54 56](https://github.com/Mistium/Origin-OS/assets/92952823/a209adea-462b-4108-9099-666bf9795ffd)
 
+You can use `ls` without any arguments to list all files in the current working directory. Alternatively, you can specify a path to list files in a different directory. For example:
+
+```bash
+ls /Downloads
+```
+
+This command will list all files in the "Downloads" directory.
+## la
+
+La is like ls except it lists every file in your system, this can be very useful for finding files that have become inaccessable to the user.
 
 ## cd /path
 Sets the working directory of the terminal system
+
+Here I set the path to the system drive
 ```
-Here i set the path to the system drive
+cd "/(A) System"
 ```
-![Screenshot 2024-02-13 at 12 56 12](https://github.com/Mistium/Origin-OS/assets/92952823/5eaa0142-e4ca-40d3-8ddc-f6689b0a513d)
+
+Examples:
+```
+cd "/(A) System"
+// Goes to a specific path
+
+cd "My Folder"
+// going into a folder called "My Folder"
+
+cd Downloads
+// goes to a relative directory
+```
 
 ## pwd
 Returns the working directory of the terminal system
@@ -24,13 +55,24 @@ The system returns the current directory
 ```
 ![Screenshot 2024-02-13 at 12 56 51](https://github.com/Mistium/Origin-OS/assets/92952823/4b776a68-f803-4598-bea5-69d2402e1593)
 
+# App System
+
+```txt
+app install [name]
+// instals an app from https://github.com/Mistium/apps
+
+
+app uninstall [name]
+// deletes an app from your applications folder
+```
+
 # Data
 
 ## wget name.extension url
 Installs a file from the internet
 
 Installing 2048 looks like this
-```
+```txt
 wget 2048.osl https://raw.githubusercontent.com/Mistium/Origin-OS/main/OSL%20Programs/apps/games/2048.osl
 ```
 ![Screenshot 2024-02-13 at 14 08 31](https://github.com/Mistium/Origin-OS/assets/92952823/91c86796-8e64-4efe-8b54-cbf837292886)
@@ -54,6 +96,37 @@ Allows you to upload files from your computer into originOS
 Returns data about your user (and all ip addresses that have ever logged into your account)
 
 ![Screenshot 2024-02-13 at 13 10 33](https://github.com/Mistium/Origin-OS/assets/92952823/52a5077b-98be-44b1-8d48-2a2923739d8f)
+
+# Messaging
+
+## `msg - [username]` and `msg [message]`
+
+These commands are used to send messages to other users in the system.
+
+### `msg - [username]`
+
+This command is used to select a user to send a message to. Replace `[username]` with the username of the recipient. The script checks if the username exists and is not "origin.System". If the username is valid, it prepares to send a message to the selected users. If the username is "origin.System", it returns an error message "Cannot send to origin.System".
+
+Example:
+
+```bash
+msg - Mist
+msg - ["Mist","Mist2"]
+```
+
+This command prepares to send a message to the user "john_doe".
+
+### `msg [user,user]`
+
+This command is used to send a message to the user(s) selected with the `msg - [username]` command. Replace `[message]` with the message you want to send. The script loops through the list of selected users and sends the message to each of them. If no users have been selected, it returns an error message "Run 'msg - ['username']' first".
+
+Example:
+
+```bash
+msg Hello, how are you?
+```
+
+This command sends the message "Hello, how are you?" to the previously selected user(s).
 
 # Get
 
