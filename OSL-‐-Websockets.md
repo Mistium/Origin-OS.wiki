@@ -6,6 +6,8 @@ Websockets are super useful ways to send data.
 
 [All websocket methods](https://osl.mistium.com/#M_Websocket)
 
+## Example App
+
 ```js
 websocket = "echo.websocket.org:443".newWebsocket()
 // setup a new websocket connection
