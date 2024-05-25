@@ -17,13 +17,13 @@ if you have questions on how to program specific things, join my discord server 
 
 [Run a basic osl app](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Example-Application)
 
-# Learn OSL Tasks
+## Learn OSL Tasks
 
 1. [Variables](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Variables)
 
 # Documentation:
 
-### Important
+## Important
 [Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
 [Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables) (Set values)
@@ -31,8 +31,6 @@ if you have questions on how to program specific things, join my discord server 
 [UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
 [Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
-
-[OSL Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Methods) (.len and the such)
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
@@ -42,13 +40,23 @@ if you have questions on how to program specific things, join my discord server 
 
 [Vectors and 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
 
-### Environment
+## Variables
+
+[All Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-System-Variables)
+
+## Methods
+
+[All Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-All-Methods)
+
+## Environment
 
 [Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
 
 [Mouse Cursor](https://github.com/Mistium/Origin-OS/wiki/Mouse-Cursor)
 
-### Data
+[Window Data](https://osl.mistium.com/#V_Window)
+
+## Data
 
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
@@ -56,15 +64,11 @@ if you have questions on how to program specific things, join my discord server 
 
 [Data Types](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Data-Types)
 
-[Default Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Default-Variables)
-
-[Global Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Global-Variables)
-
 [Time and Timestamps](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Time)
 
 [Edit a data:url](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-URI-Editing) (data urls can be edited using these commands)
 
-### Inputs
+## Inputs
 
 [Text Input](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#:~:text=input%20px%2Dwidth%20px%2Dheight%20%22input_id%22%20%22default_text%22%20border_weight%20text_colour)
 
@@ -72,7 +76,7 @@ if you have questions on how to program specific things, join my discord server 
 
 [Simulating inputs](https://github.com/Mistium/Origin-OS/wiki/Simulate-an-input)
 
-### Files
+## Files
 
 [File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
 
@@ -80,13 +84,15 @@ if you have questions on how to program specific things, join my discord server 
 
 [Permissions and Configuration](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Permissions-And-Configurations)
 
-### External
+## External
 
 [Iframes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Iframes)
 
-[http in osl](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Http)
+[Http](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Http)
 
 [Network](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Network)
+
+[Websockets](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Websockets)
 
 [Video Player](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Video-Player)
 
@@ -94,7 +100,7 @@ if you have questions on how to program specific things, join my discord server 
 
 [OSL Gpt](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-GPT)
 
-### Other
+## Other
 
 [Fatal Error Codes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Fatal-Errors)
 
