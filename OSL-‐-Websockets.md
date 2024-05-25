@@ -4,7 +4,7 @@ Websockets are super useful ways to send data.
 
 [What is a websocket?](https://www.wikiwand.com/en/WebSocket)
 
-[https://osl.mistium.com/#M_Websocket](All websocket methods)
+[All websocket methods](https://osl.mistium.com/#M_Websocket)
 
 ```js
 websocket = "echo.websocket.org:443".newWebsocket()
