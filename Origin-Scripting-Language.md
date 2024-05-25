@@ -1,5 +1,4 @@
 <h1>OSL, the most powerful turbowarp scripting language</h1>
-<img src="https://raw.githubusercontent.com/Mistium/Origin-OS/main/Resources/Dark%20Header.png" width="500px"/>
 
 Origin Scripting Language (OSL) is the primary system scripting language for originOS, a user interface platform or operating system. It is designed to facilitate various tasks, such as data management, GUI (Graphical User Interface) creation, and application development within the originOS environment.
 
@@ -7,19 +6,10 @@ if you have questions on how to program specific things, join my discord server 
 <a href="https://discord.gg/HNycesXRy5"><img src="https://discordapp.com/api/guilds/1147362734300725298/widget.png?style=banner3"></a>
 </p>
 
-# [BETTER DOCS](https://origin.mistium.com/osl)
+### Other Docs
+[BETTER DOCS](https://origin.mistium.com/osl)
 
-# How To:
-
-### .OSL
-
-[Create an osl file](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Setting-up-a-new-project)
-
-[Run a basic osl app](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Example-Application)
-
-## Learn OSL Tasks
-
-1. [Variables](https://github.com/Mistium/Origin-OS/wiki/Learn-OSL-%E2%80%90-Variables)
+[Methods, Vars and Modifiers](https://osl.mistium.com)
 
 # Documentation:
 
