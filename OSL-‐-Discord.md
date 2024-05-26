@@ -1,11 +1,10 @@
 A discord bot written entirely in osl, requires originOS v5.0.0
 
 ```js
-import "discord"
+import "discrd"
 connect
 wait 1
-login "token"
-// put token above
+login "MTI0NDA3MTQ4NTI0MTQzMDA2Nw.Gr9TMl.hy32mXItHYJmWmPVBlc0CMu0iJMzpeT0wswa_s"
 messages = 0
 mainloop:
 heartbeat
@@ -17,15 +16,15 @@ if discord.wsHasnew() (
     bot_user = msg."d"."user"
     bot_name = bot_user."username"
     bot_pfp = "https://cdn.discordapp.com/avatars/" ++ bot_user."id" ++ "/" ++ bot_user."avatar" ++ ".png?size=512"
-    log bot_user
     log "logged in as" + bot_name
   )
-  if cmd == "MESSAGE_CREATE" (
-    data = msg."d"."content"
-    if data.left(6) === "!hello" (
+  sent_by
+  if cmd == "MESSAGE_CREATE" and data."username" != bot_name (
+    dat = msg."d"."content"
+    if dat.startsWith() === "!hello" (
       send_message "Hello world!" msg."d"."channel_id"
     )
-    // make commands here
+    // commands go here
   )
   messages ++
 )
@@ -40,5 +39,4 @@ loc 2 -2 20 20
 direction timer * 200
 icon "w 3 cutcircle 0 0 10 0 100" 1
 import "win-buttons"
-
 ```
