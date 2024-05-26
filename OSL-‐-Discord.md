@@ -4,7 +4,7 @@ A discord bot written entirely in osl, requires originOS v5.0.0
 import "discrd"
 connect
 wait 1
-login "MTI0NDA3MTQ4NTI0MTQzMDA2Nw.Gr9TMl.hy32mXItHYJmWmPVBlc0CMu0iJMzpeT0wswa_s"
+login "token"
 messages = 0
 mainloop:
 heartbeat
