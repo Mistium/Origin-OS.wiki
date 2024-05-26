@@ -4,7 +4,7 @@ A discord bot written entirely in osl, requires originOS v5.0.0
 import "discord"
 connect
 wait 1
-login ""
+login "token"
 // put token above
 messages = 0
 mainloop:
