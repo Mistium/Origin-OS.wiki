@@ -16,4 +16,5 @@
 
 [Timestamps](https://osl.mistium.com/#M_Timestamp)
 
+## Original Docs
 [Original Docs](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Methods)
