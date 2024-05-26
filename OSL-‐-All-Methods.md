@@ -15,3 +15,5 @@
 [Vectors](https://osl.mistium.com/#M_Vector)
 
 [Timestamps](https://osl.mistium.com/#M_Timestamp)
+
+[Original Docs](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Methods)
