@@ -21,7 +21,7 @@ if discord.wsHasnew() (
   sent_by
   if cmd == "MESSAGE_CREATE" and data."username" != bot_name (
     dat = msg."d"."content"
-    if dat.startsWith() === "!hello" (
+    if dat.startsWith("!hello") (
       send_message "Hello world!" msg."d"."channel_id"
     )
     // commands go here
