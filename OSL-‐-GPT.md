@@ -1,16 +1,18 @@
-# Creating a new chat
+# New docs (using method syntax)
+
+## Creating a new chat
 
 ```lua
 name = gptNew()
 ```
 
-# Resetting a chat
+## Resetting a chat
 
 ```lua
 name.gptReset()
 ```
 
-# Bot Setup
+## Bot Setup
 
 ```lua
 name.gptInform(data)
@@ -24,13 +26,13 @@ programmer.gptInform("You are a master programmer")
 log programmer.gptSend("how do I print text in python?")
 ```
 
-# Deleting a bot and it's chats
+## Deleting a bot and it's chats
 
 ```lua
 name.gptRemove()
 ```
 
-# Sending a prompt to a bot
+## Sending a prompt to a bot
 
 ```lua
 log name.gptSend(data)
@@ -44,13 +46,13 @@ say test_bot.gptSend("Hello! how are you?")
 // Say the output from gpt
 ```
 
-# Generating images
+## Generating images
 
 ```lua
 gpt "generate_img" "prompt"
 ```
 
-## Choose a specific model
+### Choose a specific model
 ```lua
 gpt "generate_img" "prompt" "OpenJourney"
 gpt "generate_img" "prompt" "Dreamshaper"
@@ -80,14 +82,14 @@ import "win-buttons"
 // imports the window buttons
 ```
 
-# Generate text with no context and no bots
+## Generate text with no context and no bots
 
 ```lua
 say "hello, how are you?".gptGenerate()
 // generates the text and says it
 ```
 
-# Get chat history
+## Get chat history
 
 ```lua
 history = name.gptHistory()
@@ -97,21 +99,21 @@ history = name.gptHistory()
 
 ---
 
-old docs (using command syntax instead of methods)
+# old docs (using command syntax instead of methods)
 
-# Creating a new chat
+## Creating a new chat
 
 ```lua
 gpt "new_bot" "name"
 ```
 
-# Resetting a chat
+## Resetting a chat
 
 ```lua
 gpt "reset" "name"
 ```
 
-# Bot Setup
+## Bot Setup
 
 ```lua
 gpt "inform_bot" "name" "data"
@@ -122,13 +124,13 @@ Example:
 gpt "inform_bot" "name" "You are a master programmer"
 ```
 
-# Deleting a bot and it's chats
+## Deleting a bot and it's chats
 
 ```lua
 gpt "delete_bot" "name"
 ```
 
-# Sending a prompt to a bot
+## Sending a prompt to a bot
 
 ```lua
 gpt "send" "prompt" "name"
@@ -145,13 +147,13 @@ say data
 // show the output to the user
 ```
 
-# Generating images
+## Generating images
 
 ```lua
 gpt "generate_img" "prompt"
 ```
 
-## Choose a specific model
+### Choose a specific model
 ```lua
 gpt "generate_img" "prompt" "OpenJourney"
 gpt "generate_img" "prompt" "Dreamshaper"
@@ -181,7 +183,7 @@ import "win-buttons"
 // imports the window buttons
 ```
 
-# Generate text with no context and no bots
+## Generate text with no context and no bots
 
 ```lua
 gpt "generate_text" "hello, how are you?"
@@ -191,7 +193,7 @@ say data
 // outputs the text to the user
 ```
 
-# Get chat history
+## Get chat history
 
 ```lua
 gpt "history" "bot_name"
