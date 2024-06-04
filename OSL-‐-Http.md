@@ -1,5 +1,24 @@
 # HTTP Request Commands
 
+New methods documentation:
+https://osl.mistium.com/#M_Web
+
+The new methods aren't as powerful as the main http system but are much easier and simpler
+
+Send to a discord webhook through osl
+
+```py
+http "new"
+http "method" "POST"
+http "type" "application/json"
+body = {}
+body.key("content") = ""
+http "body" body
+http "sendto" "https://discord.com/api/webhooks/"
+```
+
+
+# EVERYTHING PAST HERE IS OLD
 ## Example:
 
 Send to a discord webhook through osl
