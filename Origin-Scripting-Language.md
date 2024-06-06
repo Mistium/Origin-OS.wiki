@@ -66,6 +66,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [Simulating inputs](https://github.com/Mistium/Origin-OS/wiki/Simulate-an-input)
 
+[Camera](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Camera)
+
 ## Files
 
 [File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
