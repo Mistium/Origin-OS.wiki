@@ -2,6 +2,9 @@
 
 ## Docs
 
+# [Newest Docs](https://github.com/Mistium/OASM/wiki/OASM)
+
+
 [v8](https://github.com/Mistium/Origin-OS/wiki/OASMv8)
 
 [v7](https://github.com/Mistium/Origin-OS/wiki/OASMv7)
