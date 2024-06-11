@@ -20,6 +20,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
+[Pen](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Pen) (draw lines and transparency)
+
 [Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
 
 [Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
