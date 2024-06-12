@@ -2,7 +2,7 @@ You can use the camera in osl, and access it using data uris or using the built 
 
 
 # Getting data from the camera
-```
+```js
 camera "start"
 // start the camera, this must be run first
 
@@ -18,7 +18,7 @@ log data
 ```
 
 # Using back or front camera
-```
+```js
 camera "use_front"
 // sets the system to use the front camera
 
@@ -28,12 +28,12 @@ log data
 ```
 
 # Rendering the camera
-```
+```js
 image "camera"
 // the easiest method, (and the fastest) and is mostly handled by the system, this is recommended
 ```
-```
-uuid = newUuid()
+```js
+uuid = newOuid()
 mainloop:
 image "load" data uuid
 image uuid
