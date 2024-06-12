@@ -28,7 +28,7 @@ states = [
 state = states.[1]
 mainloop:
   if state == states.[1] (
-    // mainmu code
+    // mainmmenu code
   )
   if state == states.[2] (
     // crafting code
@@ -45,7 +45,7 @@ states = {
 state = states.mainmenu
 mainloop:
   if state == states.mainmenu (
-    // mainmu code
+    // mainmmenu code
   )
   if state == states.crafting (
     // crafting code
