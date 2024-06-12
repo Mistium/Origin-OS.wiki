@@ -1,16 +1,58 @@
-## Custom Commands
+## Def Command
 
-- **def "name" "input1,input2,input3,input4"**:
-   - Opens a define command block for creating custom commands.
-   - `"name"` is the name of the custom command.
-   - `"input1,input2,input3,input4"` represent the input parameters that the custom command can accept.
+Place this code in the setup part of your code before the mainloop label.
 
-- **endef**:
-   - Closes the current define command block, indicating the end of the custom command definition.
+These can be run from inside of imported files
 
-- **Calling a Definition:**
-   - To use a definition, you must use the definition name followed by the inputs, separated by spaces.
-   - `test_definition "hello" 10` runs the test command with the inputs `"hello"` and `10`.
+
+```js
+def "name" "input1" "input2"
+  // code goes in here
+
+  variable = "data"
+  // this variable is global scope
+
+  this.variable = "data"
+  // only accessible inside this def
+endef
+
+name "hi" 123
+// running the def
+```
+
+## Custom methods
+
+Place this code in the setup part of your code before the mainloop label.
+
+These cannot be run from inside of imported files
+
+```js
+method "input.method(input2)"
+  // run your method code
+  return "data"
+endmethod
+
+log "hi".method()
+// this passes "hi" and null to the method and then logs "data"
+```
+
+### Making a simple text splitter
+
+```js
+method "text_data.makeLetters()"
+  data = []
+  i = 0
+  loop text_data.len (
+    i ++
+    letter = text_data.[i]
+    data = data.append(letter)
+  )
+  return data
+endmethod
+
+log "hello".makeLetters()
+// logs ["h","e","l","l","o"]
+```
 
 ## Event Command
 
