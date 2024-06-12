@@ -18,7 +18,7 @@ mainloop:
   import "win-buttons"
 ```
 
-equivalent without enum
+equivalent with array
 ```js
 states = [
   "mainmenu",
@@ -31,6 +31,23 @@ mainloop:
     // mainmu code
   )
   if state == states.[2] (
+    // crafting code
+  )
+```
+
+equivalent with object
+```js
+states = {
+  "mainmenu":"1",
+  "crafting":"2"
+}
+
+state = states.mainmenu
+mainloop:
+  if state == states.mainmenu (
+    // mainmu code
+  )
+  if state == states.crafting (
     // crafting code
   )
 ```
