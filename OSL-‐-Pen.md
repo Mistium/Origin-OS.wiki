@@ -9,3 +9,5 @@ pen “up”
 pen “size” int
 
 pen “opacity” 0-100
+
+pen "brightness" 0-100
