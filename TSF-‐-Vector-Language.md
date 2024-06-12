@@ -1,3 +1,6 @@
+# THIS DOESN'T WORK IN ORIGIN ANYMORE
+
+docs are just here so i can recreate this system in future if i want to
 
 ### Examples:
 
