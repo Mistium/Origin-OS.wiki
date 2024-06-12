@@ -10,7 +10,7 @@ state = states."mainmenu"
 log state
 mainloop:
   if state == states."mainmenu" (
-    //mainmenu code
+    //main menu code
   )
   if state == states."crafting" (
     //crafting code
@@ -28,7 +28,7 @@ states = [
 state = states.[1]
 mainloop:
   if state == states.[1] (
-    // mainmmenu code
+    // main menu code
   )
   if state == states.[2] (
     // crafting code
@@ -45,7 +45,7 @@ states = {
 state = states.mainmenu
 mainloop:
   if state == states.mainmenu (
-    // mainmmenu code
+    // main menu code
   )
   if state == states.crafting (
     // crafting code
