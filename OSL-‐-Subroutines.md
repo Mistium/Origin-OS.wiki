@@ -41,13 +41,20 @@ log "hi".method()
 ```js
 method "text_data.makeLetters()"
   data = []
+  // new array
   i = 0
   loop text_data.len (
     i ++
+    // increment counter
+
     letter = text_data.[i]
+    // get letter of string
+
     data = data.append(letter)
+    // push letter of string onto data array
   )
   return data
+  // return the array
 endmethod
 
 log "hello".makeLetters()
