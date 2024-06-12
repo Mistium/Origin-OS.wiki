@@ -47,7 +47,7 @@ pen "size" 3
 // setup the colour and size of the striped line
 goto 0 0
 stripe -100 100 100 -100 10 5
-// draws a line made of 10 segments from -100,100 to 100,-100
+// draws a line made of 10 segments from -100,100 to 100,-100 and a distance between each segment of 5
 import "win-buttons"
 // import the system window buttons
 ```
