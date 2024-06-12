@@ -33,7 +33,7 @@ image "camera"
 // the easiest method, (and the fastest) and is mostly handled by the system, this is recommended
 ```
 ```js
-uuid = newOuid()
+uuid = ouidNew()
 mainloop:
 image "load" data uuid
 image uuid
