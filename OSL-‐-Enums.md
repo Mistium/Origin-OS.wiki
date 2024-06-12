@@ -1,18 +1,18 @@
 This is how you use an enum
 
 ```js
-enum "StateEnum" [
+enum "states" [
   "mainmenu",
   "crafting"
 ]
 
-state = StateEnum."mainmenu"
+state = states."mainmenu"
 log state
 mainloop:
-  if state == StateEnum."mainmenu" (
+  if state == states."mainmenu" (
     //mainmenu code
   )
-  if state == StateEnum."crafting" (
+  if state == states."crafting" (
     //crafting code
   )
   import "win-buttons"
