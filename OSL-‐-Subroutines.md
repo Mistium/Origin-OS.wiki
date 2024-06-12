@@ -20,6 +20,25 @@ name "hi" 123
 // running the def
 ```
 
+
+### Local variables
+
+In osl, `this` is a local object that you can manipulate and add to that has data only accessible inside of the current thread
+```js
+def "hello"
+  this.test_val = "hello world"
+  log this
+  error this.test_val
+  // console.error(test_val)
+endef
+
+hello
+
+log this.test_val
+// logs "" because test_val is undefined
+
+```
+
 ## Custom methods
 
 Place this code in the setup part of your code before the mainloop label.
