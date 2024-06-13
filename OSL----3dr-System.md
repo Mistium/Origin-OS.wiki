@@ -36,12 +36,36 @@ log mesh.meshExists()
 // logs true/false of if the mesh exists
 ```
 
+## Editing Mesh Data
+```js
+3dr "set_mesh_to_obj" obj_as_array
+// load the mesh as an obj through an array of each line
+
+3dr "set_mesh_xy" array_x array_y
+// load the mesh as a 2d plane with each point inside of 2 arrays
+
+3dr "set_mesh_xyz" array_x array_y array_z
+// load the mesh as a 3d shape with each point inside of 3 arrays
+
+
+```
+
 ## Rendering a mesh
 
 ```js
+3dr "reset_transform"
+// start a new transformation
+
+3dr "transform_xyz" x y z
+// change the position of the next rendered mesh by a set of x,y,z co-ords
+
+3dr "scale_xyz" x y z
+// scale the next rendered mesh by a multiplier, default is 1 for x, y and z
+
 3dr "draw_mesh" mesh
 
 3dr "draw_mesh_at" mesh x y z
+// combines the transform_xyz command into the draw mesh command
 ```
 
 ## Mesh info
