@@ -38,16 +38,20 @@ log mesh.meshExists()
 
 ## Editing Mesh Data
 ```js
-3dr "set_mesh_to_obj" obj_as_array
+3dr "set_mesh_to_obj" mesh obj_as_array
 // load the mesh as an obj through an array of each line
 
-3dr "set_mesh_xy" array_x array_y
+3dr "set_mesh_xy" mesh array_x array_y
 // load the mesh as a 2d plane with each point inside of 2 arrays
 
-3dr "set_mesh_xyz" array_x array_y array_z
+3dr "set_mesh_xyz" mesh array_x array_y array_z
 // load the mesh as a 3d shape with each point inside of 3 arrays
 
+3dr "set_mesh_blending" mesh "default"/"additive"/"subtractive"/"multiply"/"invert"/"mask"/"erase"
+// set the render mode of the mesh
 
+3dr "set_mesh_culling" mesh "nothing"/"back faces"/"front faces"
+// change the culling of the mesh
 ```
 
 ## Rendering a mesh
