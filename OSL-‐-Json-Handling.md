@@ -50,8 +50,20 @@ item_of_array = array.[index]
 item_of_array = array.item(index)
 // Old Command (Not in wide use anymore) ^
 ```
+## Getting from an object
 ```js
 key_of_object = object.["key"]
 key_of_object = object."key"
 key of object = object.key
+```
+
+## Finding index in array
+```js
+// you can find an index of an item in an array in 2 ways
+
+log array.index(value)
+
+log array."value"
+
+// both do the same thing but only the first one allows you to use a variable in the input, the second is static
 ```
