@@ -6,9 +6,14 @@ OSL has array documentation here: [Array Documentation](https://github.com/Misti
 
 ## Defining Json objects and arrays
 Do not use spaces outside of quotation marks, it can mess up the parsing
-```
+```js
 object = {"key":"data","key2":"data2"}
 array = ["data","data2","data3"]
+// this is good json
+
+object = {"key":"data", "key2":"data2"}
+array = ["data", "data2", "data3"]
+// this json could break your program
 ```
 ---
 
