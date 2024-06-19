@@ -1,7 +1,7 @@
 This is how you use an enum
 
 ```js
-enum "states" [
+enum states [
   "mainmenu",
   "crafting"
 ]
@@ -25,12 +25,12 @@ states = [
   "crafting"
 ]
 
-state = states.[1]
+state = states.mainmenu
 mainloop:
-  if state == states.[1] (
+  if state == states.mainmenu (
     // main menu code
   )
-  if state == states.[2] (
+  if state == states.crafting (
     // crafting code
   )
 ```
