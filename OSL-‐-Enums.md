@@ -1,5 +1,7 @@
 This is how you use an enum
 
+an enum is literally exactly the same as an array, its stored the exact same. The first two examples are just different ways of writing the same thing
+
 ```js
 enum states [
   "mainmenu",
