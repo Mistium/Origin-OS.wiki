@@ -10,7 +10,7 @@ log "A".ord()
 ```
 
 ## .chr()
-```
+```js
 log 68.chr()
 
 // this method converts from the unicode character set index
