@@ -27,13 +27,13 @@ Official JSON docs: [Json Documentation](https://www.json.org/json-en.html)
 array.[itemid] = "data"
 
 ## Setting json keys
-```
+```js
 object.key = "data"
 object."key" = "data"
 object.["key"] = "data"
 ```
 ## Examples
-```
+```js
 array = ["data",["data2","data3"]]
 
 temp = array.[2]
@@ -43,14 +43,14 @@ array.[2] = temp
 If you run the above code, array is now equal to ["data",["data2","data4"]]
 
 # ARRAY INDEXES START AT 1!!
-```
+```js
 item_of_array = array.[index]
 ^ Newer replacement command ^
 
 item_of_array = array.item(index)
 ^ Old Command (Not in wide use anymore) ^
 ```
-```
+```js
 key_of_object = object.["key"]
 key_of_object = object."key"
 key of object = object.key
