@@ -6,13 +6,13 @@ enum "states" [
   "crafting"
 ]
 
-state = states."mainmenu"
+state = states.mainmenu
 log state
 mainloop:
-  if state == states."mainmenu" (
+  if state == states.mainmenu (
     //main menu code
   )
-  if state == states."crafting" (
+  if state == states.crafting (
     //crafting code
   )
   import "win-buttons"
