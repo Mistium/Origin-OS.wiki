@@ -47,6 +47,5 @@ item_of_array = array.item(index)
 ```
 key_of_object = object.["key"]
 key_of_object = object."key"
-key_of_object = object.key("key")
 key of object = object.key
 ```
