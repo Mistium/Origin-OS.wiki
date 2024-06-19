@@ -45,10 +45,10 @@ If you run the above code, array is now equal to ["data",["data2","data4"]]
 # ARRAY INDEXES START AT 1!!
 ```js
 item_of_array = array.[index]
-^ Newer replacement command ^
+// Newer replacement command ^
 
 item_of_array = array.item(index)
-^ Old Command (Not in wide use anymore) ^
+// Old Command (Not in wide use anymore) ^
 ```
 ```js
 key_of_object = object.["key"]
