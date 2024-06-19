@@ -7,7 +7,6 @@ enum states [
 ]
 
 state = states.mainmenu
-log state
 mainloop:
   if state == states.mainmenu (
     //main menu code
