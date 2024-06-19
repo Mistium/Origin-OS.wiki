@@ -5,6 +5,7 @@ Json is a major part of large data storage in osl. It allows for much more compl
 OSL has array documentation here: [Array Documentation](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
 ## Defining Json objects and arrays
+Do not use spaces outside of quotation marks, it can mess up the parsing
 ```
 object = {"key":"data","key2":"data2"}
 array = ["data","data2","data3"]
