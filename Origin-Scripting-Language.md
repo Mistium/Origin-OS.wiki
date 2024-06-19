@@ -6,6 +6,7 @@ if you have questions on how to program specific things, join my discord server 
 <a href="https://discord.gg/HNycesXRy5"><img src="https://discordapp.com/api/guilds/1147362734300725298/widget.png?style=banner3"></a>
 </p>
 
+[VS Code OSL Extension](https://github.com/Mistium/Origin-OS/blob/main/osl.zip)
 ### Other Docs
 [BETTER DOCS](https://origin.mistium.com/osl)
 
