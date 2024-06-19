@@ -65,5 +65,6 @@ log array.index(value)
 
 log array."value"
 
-// both do the same thing but only the first one allows you to use a variable in the input, the second is static
+// both do the same thing 
+// only the first one allows you to use a variable in the input, the second is static
 ```
