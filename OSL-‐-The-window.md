@@ -33,8 +33,23 @@ window "dimensions" x y
 window "x" x
 window "y" y
 // set the x and y of the window
+
+window "responsive"
+// this disables origin's application sleep mode for this window, allowing you to continue running code even when the window is not in focus
+// this may affect system performance depending on what code you are running
 ```
 
+### Closing the window and stopping execution
+
+```js
+window "stop"
+// this instantly closes the window and stops all code execution
+
+exit "exit code"
+// Ends the current cycle with a chosen exit code, if the program is hidden and 
+// doesn't have a mainloop: it will be closed, otherwise it will jump to the end 
+// of the script and start from the beginning next frame
+```
 ### Extra
 
 If your window is hidden and you are rendering things, they may leave a trail behind, so when you move the thing you are rendering and need to clear the screen use 
