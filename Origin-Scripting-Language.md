@@ -46,8 +46,6 @@ if you have questions on how to program specific things, join my discord server 
 
 [The Window System](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-The-window)
 
-[Window Control](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Window-Control)
-
 [Mouse Cursor](https://github.com/Mistium/Origin-OS/wiki/Mouse-Cursor)
 
 [Window Data](https://osl.mistium.com/#V_Window)
