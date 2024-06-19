@@ -1,1 +1,1 @@
-originOS is a web desktop gui with a self contained file system, programming languages, internet system and a whole lot of stuff an os should be able to do [Use originOS here](https://raw.githack.com/Mistium/Origin-OS/main/originOS.html)
+originOS is a web desktop gui with a self contained file system, programming languages, internet system and a whole lot of stuff an os should be able to do [Use originOS here](https://launcher.mistium.com)
