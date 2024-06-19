@@ -2,6 +2,12 @@
 
 "simulate inputs"
 
+Get the permission by running
+
+permission "request" "simulate inputs"
+
+The user will be asked to aprove or deny the permission.
+
 # Examples
 ```js
 simulate "keypress" "A"
