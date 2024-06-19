@@ -1,0 +1,117 @@
+## Important
+
+OSL applications are all run as windows, even scripts, everything is a window.
+
+Each file only has access to a single window and acts as only one window
+
+## Main
+
+If you want to do almost anything with the window in osl you will more than likely need to use either the window commands or the newer, window object
+
+Window Show and Hide
+```js
+window "show"
+// Shows the window (allowing the user to move/drag and resize the window by default)
+
+window "hide"
+// Hides the window, stopping all user interaction that is handled by origin
+```
+
+If a window is hidden and lacks a "mainloop:" label, it will be closed by origin when the program finishes execution.
+
+### Window Modification
+
+You can modify the parameters of your osl window in origin such as disabling resizing, moving, and changing the dimensions of your window.
+
+```js
+window "resizable" true/false
+// enables and disables the window from being resized by the user
+
+window "dimensions" x y
+// resize the window using code
+
+window "x" x
+window "y" y
+// set the x and y of the window
+```
+
+### Extra
+
+If your window is hidden and you are rendering things, they may leave a trail behind, so when you move the thing you are rendering and need to clear the screen use 
+
+```js
+window "redraw_bg"
+// this redraws the background behind your app
+```
+
+### Get data from your window
+
+You can access data about the window using the `window` variable. It is a json object and is writable.
+
+```js
+log window.width
+// get the width property from the window
+
+window.width = 1000
+// equivalent to
+// window "dimensions" 1000 window.height
+
+log window_width
+// window_width is a legacy variable
+
+log window.height
+```
+
+### All endpoints on the window variable
+
+```js
+window.parent.id
+// returns the window id of the window that created this window
+// this key is not a direct reference to the parent id and changing it will not edit the parent id
+
+window.parent.permissions
+// the permissions of the window that created this window
+// this key is not a direct reference to the parent permissions and changing it will not edit the parent permissions
+
+window.children
+// returns an array of the ids of windows that this window has created
+// this key is not a direct reference to the window children and changing it will only affect your program
+
+window.top
+// returns window.y + ( window.height / 2 )
+// this is only a reference to the maths above, setting it will only persist for one cycle
+
+window.bottom
+// returns window.y - ( window.height / 2 )
+// this is only a reference to the maths above, setting it will only persist for one cycle
+
+window.left
+// returns window.x - ( window.width / 2 )
+// this is only a reference to the maths above, setting it will only persist for one cycle
+
+window.right
+// returns window.x - ( window.width / 2 )
+// this is only a reference to the maths above, setting it will only persist for one cycle
+
+window.width
+// returns the width of the window
+// This is settable
+
+window.height
+// returns the height of the window
+// This is settable
+
+window.x
+// returns the x position of the window
+// This is settable
+
+window.y
+// returns the y position of the window
+// This is settable
+
+window.permissions
+// returns the permissions of the current window as an array
+// example: ["file admin","camera"]
+// this key is only a copy of the window permissions
+// it will not edit the actual permissions if you change this
+```
