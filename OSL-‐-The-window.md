@@ -34,7 +34,7 @@ window "x" x
 window "y" y
 // set the x and y of the window
 
-window "responsive"
+window "responsive" true/false
 // this disables origin's application sleep mode for this window, allowing you to continue running code even when the window is not in focus
 // this may affect system performance depending on what code you are running
 ```
