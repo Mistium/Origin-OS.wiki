@@ -90,7 +90,7 @@ The following commands and file attributes facilitate file management and manipu
    - Sets a specific file entry based on the data ID.
    - Syntax:
      ```js
-     file "set" data-id
+     file "set" data-id "data"
      ```
 
 9. **Right-Click Action (`rightclick`)**
