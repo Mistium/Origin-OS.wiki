@@ -51,6 +51,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [Window Data](https://osl.mistium.com/#V_Window)
 
+[Notifications](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Notifications)
+
 ## Data
 
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
