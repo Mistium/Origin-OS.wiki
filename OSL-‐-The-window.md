@@ -120,19 +120,19 @@ window.file.code
 #### Window Location
 ```js
 window.top
-// returns window.y + ( window.height / 2 )
+// returns window.height / 2
 // this is only a reference to the maths above, setting it will only persist for one cycle
 
 window.bottom
-// returns window.y - ( window.height / 2 )
+// returns window.height / -2
 // this is only a reference to the maths above, setting it will only persist for one cycle
 
 window.left
-// returns window.x - ( window.width / 2 )
+// returns window.width / -2
 // this is only a reference to the maths above, setting it will only persist for one cycle
 
 window.right
-// returns window.x - ( window.width / 2 )
+// returns window.width / 2
 // this is only a reference to the maths above, setting it will only persist for one cycle
 
 window.width
