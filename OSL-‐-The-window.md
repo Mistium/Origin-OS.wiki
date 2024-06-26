@@ -79,6 +79,7 @@ log window.height
 
 ### All endpoints on the window variable
 
+#### Parents and Children
 ```js
 window.parent.id
 // returns the window id of the window that created this window
@@ -88,10 +89,35 @@ window.parent.permissions
 // the permissions of the window that created this window
 // this key is not a direct reference to the parent permissions and changing it will not edit the parent permissions
 
+window.parent.name
+// the name of the window that created this window
+// this key is not a direct reference to the parent name and changing it will not edit the parent name
+
 window.children
 // returns an array of the ids of windows that this window has created
 // this key is not a direct reference to the window children and changing it will only affect your program
+```
+#### File and code data
+```js
+window.code
+// returns the fully compiled code of the window
+// this key is not a direct reference to the window code and changing it will not edit the code
 
+window.permissions
+// returns the permissions of the current window as an array
+// example: ["file admin","camera"]
+// this key is only a copy of the window permissions
+// it will not edit the actual permissions if you change this
+
+window.file.uuid
+// returns the uuid that leads to the file that controls this window
+
+window.file.code
+// returns the code that is currently running
+```
+
+#### Window Location
+```js
 window.top
 // returns window.y + ( window.height / 2 )
 // this is only a reference to the maths above, setting it will only persist for one cycle
@@ -123,10 +149,4 @@ window.x
 window.y
 // returns the y position of the window
 // This is settable
-
-window.permissions
-// returns the permissions of the current window as an array
-// example: ["file admin","camera"]
-// this key is only a copy of the window permissions
-// it will not edit the actual permissions if you change this
 ```
