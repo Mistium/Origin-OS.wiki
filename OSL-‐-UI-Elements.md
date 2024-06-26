@@ -299,15 +299,7 @@ This command allows you to create triangles with specific vertices, providing fl
 
 ## Pen
 
-The pen draws a line behind the draw cursor.
-
-- `pen "down"/"up"`: Lifts or lowers the pen.
-- `pen "size" pen-size`: Sets the size of the pen.
-
-   Example:
-   ```
-   pen "down"
-   ```
+https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Pen
 
 ## Image Manipulation (v4.2.7 and above)
 
