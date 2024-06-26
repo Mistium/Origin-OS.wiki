@@ -142,12 +142,4 @@ window.width
 window.height
 // returns the height of the window
 // This is settable
-
-window.x
-// returns the x position of the window
-// This is settable
-
-window.y
-// returns the y position of the window
-// This is settable
 ```
