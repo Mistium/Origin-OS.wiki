@@ -100,7 +100,7 @@ window.children
 #### File and code data
 ```js
 window.code
-// returns the fully compiled code of the window
+// returns the fully compiled code of the window (this is an array)
 // this key is not a direct reference to the window code and changing it will not edit the code
 
 window.permissions
@@ -113,7 +113,8 @@ window.file.uuid
 // returns the uuid that leads to the file that controls this window
 
 window.file.code
-// returns the code that is currently running
+// this data is an array
+// returns the current uncompiled code that is running
 ```
 
 #### Window Location
