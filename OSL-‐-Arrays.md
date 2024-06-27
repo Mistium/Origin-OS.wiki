@@ -60,6 +60,8 @@ myArray = ["test", "data"]
      ```lua
      myArray = ["hi", "goodbye"]
      item = myArray.item(1)
+
+     item = myArray.[int]
      ```
      `item` now contains `"hi"`.
 
