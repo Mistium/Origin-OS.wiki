@@ -33,3 +33,10 @@ You can get a list of window ids that you have created from the variable
 window.children
 // returns data like ["34","43","44","56"]
 ```
+
+any time you make a window it counts as a child, heres an example
+```js
+window "add" window.file.uuid "data"
+// the data is what that window receives in the variable "passed_data"
+// window.file.uuid returns the uud of the file that this window is made from, essentially making an exact duplicate window
+```
