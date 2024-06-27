@@ -34,6 +34,21 @@ window "x" x
 window "y" y
 // set the x and y of the window
 
+window.x = x
+window.y = y
+// equivalent as cleaner syntax
+
+window "width" width
+window "height" height
+// set the width and height of the window
+
+window.width = width
+window.height = height
+// equivalent as cleaner syntax
+
+window "dimensions" width height
+// set the width and height of the window
+
 window "responsive" true/false
 // this disables origin's application sleep mode for this window, allowing you to continue running code even when the window is not in focus
 // this may affect system performance depending on what code you are running
@@ -69,7 +84,7 @@ log window.width
 
 window.width = 1000
 // equivalent to
-// window "dimensions" 1000 window.height
+// window "width" 1000
 
 log window_width
 // window_width is a legacy variable
