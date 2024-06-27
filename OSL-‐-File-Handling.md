@@ -16,6 +16,34 @@ if file_dropped != 0 (
 
 [Info About files structure here](https://github.com/Mistium/Origin-OS/wiki/SYSTEM-%E2%80%90-originOS-Files)
 
+# New File Commands:
+
+```js
+file "set_file" "name.type" "content"
+// returns the uuid of the file
+
+file "goto_dir" "/directory"
+// slash is the user folder
+
+file "goto_dir" "/downloads"
+log listFiles()
+
+file "move" "name.type" "/downloads"
+file "rename" "name.type" "newname.type"
+
+file "get_file" "name.type"
+
+// will throw an error if you don't have the correct perms
+```
+
+# Example program to list files in your downloads
+
+```js
+file "goto_dir" "downloads"
+log listFiles()
+```
+
+
 # Supported File Commands:
 
 ### File Management and Manipulation Commands
