@@ -71,6 +71,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [Unicode](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Unicode)
 
+[Canvas](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Canvas-System)
+
 ## Inputs
 
 [Text Input](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#:~:text=input%20px%2Dwidth%20px%2Dheight%20%22input_id%22%20%22default_text%22%20border_weight%20text_colour)
