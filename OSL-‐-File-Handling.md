@@ -28,11 +28,6 @@ file "goto_dir" "/directory"
 file "goto_dir" "/downloads"
 log listFiles()
 
-file "move" "name.type" "/downloads"
-file "rename" "name.type" "newname.type"
-
-file "get_file" "name.type"
-
 // will throw an error if you don't have the correct perms
 ```
 
