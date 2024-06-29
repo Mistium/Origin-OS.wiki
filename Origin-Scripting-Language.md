@@ -39,6 +39,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [All Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-System-Variables)
 
+[Local scoped vars](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-this-and-local-data)
+
 ## Methods
 
 [All Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-All-Methods)
