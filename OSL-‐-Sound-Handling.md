@@ -60,6 +60,7 @@ sound ["sound1","sound2"] "pause"
 
 # Example Use
 
+```js
 sound_beep = "example.com/beep.wav"
 
 sound sound_beep "load"
@@ -68,3 +69,4 @@ if sound_beep.soundinfo("loaded") and sound_beep.soundinfo("playing").not (
   sound sound_beep "play"
 )
 // this script would load a sound and then start playing it only on the frames where the sound isnt playing and the sound is loaded
+```
