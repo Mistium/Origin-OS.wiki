@@ -65,6 +65,7 @@ sound_beep = "example.com/beep.wav"
 
 sound sound_beep "load"
 
+mainloop:
 if sound_beep.soundinfo("loaded") and sound_beep.soundinfo("playing").not (
   sound sound_beep "play"
 )
