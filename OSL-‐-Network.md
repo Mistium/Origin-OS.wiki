@@ -12,11 +12,11 @@ You can access data about the current packet using the following variables:
 
 `new_network_data` - a true or false of if there are new packets
 
-`network_data` - the actual payload of data
+`packet.payload` - the actual payload of data
 
-`network_data_source` - the source port of the message
+`packet.source` - the source port of the message
 
-`network_data_client` - the client data from the user that sent the packet
+`packet.client` - the client data from the user that sent the packet
 
 ```js
 { // example for client var
@@ -24,6 +24,10 @@ You can access data about the current packet using the following variables:
   "version": "v5.0.7"
 }
 ```
+
+`packet` - the entire packet as a json object
+
+
 # Handling a packet
 
 ```js
@@ -34,6 +38,25 @@ if new_network_data (
 )
 ```
 
+# Using rotur commands
+
+This app demonstrates the 2 rotur commands currently available in osl
+
+"tester" is like a port, you can set a port to send your data to with rotur.
+
+If you dont know what rotur is, find out about it here: https://github.com/RoturTW/main/wiki
+```js
+"tester".roturConnect()
+"Mist".roturSend("hello world","tester")
+mainloop:
+if new_network_data (
+  log packet
+  new_network_data = false
+)
+loc 2 2 10 -20
+text packet 10 : c#fff
+import "win-buttons"
+```
 
 # Example Client Server
 
