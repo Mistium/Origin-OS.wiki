@@ -57,6 +57,8 @@ if you have questions on how to program specific things, join my discord server 
 
 [Transmit](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Transmit)
 
+[Right Click](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Rightclick)
+
 ## Data
 
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
