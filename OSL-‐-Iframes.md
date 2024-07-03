@@ -1,6 +1,8 @@
-# Info
+## Info
 
 Iframes allow you to quickly show websites within Origin and on top of OSL applications.
+
+## Example
 
 Below is an example program to show youtube.com
 ```js
