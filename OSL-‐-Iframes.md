@@ -7,17 +7,18 @@ Iframes allow you to quickly show websites within Origin and on top of OSL appli
 
 Below is an example program to show youtube.com
 ```js
-youtube = "https://youtube.com/".newIframe()
+youtube = "https://youtube.com/".iframeNew()
 youtube.iframeShow()
-youtube.iframeCreate()
-// adds the iframe to the window
+// adds the iframe to the window and shows it
+
+// you can also use .iframeHide() to hide the iframe so that the user cant see or interact with it but you 
+// don't have to reload the webpage or lose any changes when they want to see the page again
 
 mainloop:
-youtube.iframeSize(window_width,window_height - 40)
+youtube.iframeResize(window_width,window_height - 40)
 // resizes the iframe to the window
 
-goto 0 -20
-youtube.iframeUpdate()
+youtube.iframeGoto(0,-20)
 // calls to update the iframe at the xy of the draw cursor
 
 if "up arrow".onpress (
@@ -28,6 +29,8 @@ if "space".onpress (
   youtube.iframeClose()
   // removes the iframe from the window
 )
+
+import "win-buttons"
 ```
 # Commands
 
