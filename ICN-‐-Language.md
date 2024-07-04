@@ -1,47 +1,156 @@
+## About
 
-### Drawing Lines:
+Icn files (icons) are a fundamental part of originOS and allow for simple vector images that can be used to convey things.
 
-- **line x1 y1 x2 y2**:
-  - Draws a line between two sets of x, y positions, specified by `(x1, y1)` and `(x2, y2)`.
+The icn language is simple and intuitive
 
-- **cont x y**:
-  - Continues the current line to the specified x, y position.
+## Drawing Lines
+
+To draw a line, you can choose between drawing a full line or continuing from the last point of the previously drawn element.
+
+You can draw a full line using the command below
+```js
+line x y x2 y2
+```
+
+This command will draw a single line between two x,y positions
+
+```js
+line 10 10 -10 -10
+```
+
+![Screenshot 2024-07-04 at 19 45 57](https://github.com/Mistium/Origin-OS/assets/92952823/530e164c-b3a5-40b8-ba19-7647481e1626)
+
+You can also continue the previous line using cont
+
+```js
+cont x y
+```
+---
+```js
+line 10 10 -10 -10
+line -10 -10 10 -10
+```
+would draw the exact same thing as
+```js
+line 10 10 -10 -10
+cont 10 -10
+```
  
+## Setting the colour
 
-### Setting Attributes:
+You can set the colour of all subsequent lines to be drawn using the command `c`
 
-- **c #hex-colour**:
-  - Sets the color of subsequent objects using a hexadecimal color code.
-  
-- **w int**:
-  - Sets the weight of the lines in subsequent objects to the specified number value
+```
+c #hexcode
+```
 
-### Drawing Shapes:
+You use the command to set the colour of specific parts of the icon
 
-- **square x y width height**:
-  - Draws an outline of a square at the specified `(x, y)` position with the given `width` and `height`.
+```
+c #555
+line 10 10 -10 -10
+c #fff
+cont 10 -10
+```
 
-- **dot x y**:
-  - Draws a single dot at the specified `(x, y)` position.
+This draws two connected lines with a darker colour and a lighter colour
 
-- **cutcircle x y size angle filled**:
+![Screenshot 2024-07-04 at 19 49 22](https://github.com/Mistium/Origin-OS/assets/92952823/60fa54a5-2e1d-429e-bafe-360a9ad540ee)
 
-  `cutcircle x y size angle(0 to 36) filled(0 to 360)`
+## Drawing Shapes:
 
-  - This command creates a circle at the `(x, y)` position.
-  - It sets the radius of the circle to "size."
-  - It rotates the circle to the specified "angle" in degrees.
-  - It fills the outline of the circle with "filled" degrees of the line.
-  
-  Examples:
-  - `cutcircle 0 0 10 0 180` creates an outline of a full circle.
-  - `cutcircle 0 0 10 0 90` creates an outline of a half circle facing upwards.
-  - `cutcircle 0 0 10 9 90` creates an outline of a half circle facing right.
-  - `cutcircle 0 0 10 18 90` creates an outline of a half circle facing downwards.
+### Square
 
-[This block](https://github.com/Mistium/Origin-OS/blob/main/VersionsSource/Systems/standalone_icn_renderer.sprite3) allows you to render .icn files easily, just pass the code and the size
+Draws an outline of a square at the specified `(x, y)` position with the given `width` and `height`.
 
-Icn does not support indentation
-Icn does not support comments
+```js
+square x y width height
+```
 
-These commands allow you to define and render various shapes and vectors in .Icn files, specifying their positions, colors, sizes, and orientations to create graphical elements for the GUI system.
+Example:
+```js
+square 10 10 20 20
+```
+
+This command draws a square with the center of the square at `(10, 10)` and a width and height of `20`.
+
+### Dot
+
+Draws a single dot at the specified `(x, y)` position.
+
+```js
+dot x y
+```
+
+Example:
+```js
+dot 15 15
+```
+
+This command draws a dot at position `(15, 15)`.
+
+### Cutcircle
+
+Creates a circle at the specified `(x, y)` position, sets the radius of the circle to "size," rotates the circle to the specified "angle" in degrees, and fills the outline of the circle with "filled" degrees of the line.
+
+```js
+cutcircle x y size angle filled
+```
+
+Parameters:
+- `x`: The x-coordinate of the circle's center.
+- `y`: The y-coordinate of the circle's center.
+- `size`: The radius of the circle.
+- `angle`: The rotation angle of the circle (0 to 36).
+- `filled`: The degree of the outline to be filled (0 to 360).
+
+Examples:
+```js
+cutcircle 0 0 10 0 180
+```
+Creates an outline of a full circle with a radius of 10 at position `(0, 0)`.
+
+![Screenshot 2024-07-04 at 19 51 46](https://github.com/Mistium/Origin-OS/assets/92952823/d79761e5-c71e-4292-ba85-38ca1f5815da)
+
+```js
+cutcircle 0 0 10 0 90
+```
+Creates an outline of a half circle with a radius of 10 at position `(0, 0)`, facing upwards.
+
+![Screenshot 2024-07-04 at 19 52 21](https://github.com/Mistium/Origin-OS/assets/92952823/a6d5dd75-1b85-481f-8bdc-28011447ad62)
+
+```js
+cutcircle 0 0 10 9 90
+```
+Creates an outline of a half circle with a radius of 10 at position `(0, 0)`, facing right.
+
+![Screenshot 2024-07-04 at 19 52 37](https://github.com/Mistium/Origin-OS/assets/92952823/8e950c2e-ed8a-4b1c-9b42-7a20704dd1f1)
+
+```js
+cutcircle 0 0 10 18 90
+```
+Creates an outline of a half circle with a radius of 10 at position `(0, 0)`, facing downwards.
+
+![Screenshot 2024-07-04 at 19 52 50](https://github.com/Mistium/Origin-OS/assets/92952823/9219d3e2-c459-489d-8222-c83be173063b)
+
+```js
+cutcircle 0 0 5 4.5 90
+```
+Creates a half circle facing north east with a radius of 5.
+
+![Screenshot 2024-07-04 at 19 53 58](https://github.com/Mistium/Origin-OS/assets/92952823/95b9f874-9d3e-4acd-a740-97b5fad9bc1c)
+
+## Setting Line Weight
+
+Sets the weight of the lines in subsequent objects to the specified number value.
+
+```js
+w int
+```
+
+Example:
+```js
+w 5
+```
+Sets the weight of the subsequent lines to 5.
