@@ -158,3 +158,24 @@ window.height
 // returns the height of the window
 // This is settable
 ```
+
+## Accent Colour
+
+You can set the outline of your window using the window_accent variable
+
+```js
+window_accent = #fff
+// this sets the accent of the window
+```
+
+![Screenshot 2024-07-04 at 18 41 04](https://github.com/Mistium/Origin-OS/assets/92952823/b6759e77-d5e8-47f4-bd84-51170a0954f6)
+
+## Minimised Text
+
+You can change the text it shows when a window is minimised using the minimised_text variable
+
+```js
+minimised_text = "shown"
+// this has a maximum length of 6
+```
+![Screenshot 2024-07-04 at 18 42 27](https://github.com/Mistium/Origin-OS/assets/92952823/435128f0-71fd-4b5c-a725-0ae50fab96f9)
