@@ -28,33 +28,50 @@ array.[itemid] = "data"
 
 ## Setting json keys
 ```js
+// main recommended methods
 object.key = "data"
+object["key"] = "data"
+// [] may be slower
+
+// other methods
 object."key" = "data"
 object.["key"] = "data"
+object.key("key") = "data"
+object.item("key") = "data"
 ```
 ## Examples
 ```js
 array = ["data",["data2","data3"]]
 
-temp = array.[2]
-temp.[2] = "data4"
-array.[2] = temp
+temp = array[2]
+temp[2] = "data4"
+array[2] = temp
 ```
 If you run the above code, array is now equal to ["data",["data2","data4"]]
 
 # ARRAY INDEXES START AT 1!!
 ```js
-item_of_array = array.[index]
-// Newer replacement command ^
+// newest syntax
+item_of_array = array[index]
 
+// legacy supported syntax
+item_of_array = array.[index]
+
+// oldest syntax
 item_of_array = array.item(index)
-// Old Command (Not in wide use anymore) ^
 ```
 ## Getting from an object
 ```js
-key_of_object = object.["key"]
-key_of_object = object."key"
+// suggested:
+key_of_object = object["key"]
+
+// fastest
 key of object = object.key
+
+// legacy
+key_of_object = object."key"
+key_of_object = object.key("key")
+
 ```
 
 ## Finding index in array
