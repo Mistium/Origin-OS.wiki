@@ -8,7 +8,7 @@ if you have questions on how to program specific things, join my discord server 
 
 [VS Code OSL Extension](https://github.com/Mistium/Origin-OS/blob/main/osl.zip)
 ### Other Docs
-[BETTER DOCS](https://origin.mistium.com/osl)
+[origin.mistium](https://origin.mistium.com/osl)
 
 [Methods, Vars and Modifiers](https://osl.mistium.com)
 
