@@ -54,14 +54,16 @@ myArray = ["test", "data"]
      ```
      Results in `["goodbye"]`.
 
-- `.item(int)` or `.[int]`:
+- `.item(int)` or `.[int]` or `[int]`:
    - Retrieves the item at a specific index in the array.
    - **Example:**
      ```lua
      myArray = ["hi", "goodbye"]
      item = myArray.item(1)
 
-     item = myArray.[int]
+     item = myArray.[1]
+
+     item = myArray[1]
      ```
      `item` now contains `"hi"`.
 
