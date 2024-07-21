@@ -34,6 +34,9 @@ if you have questions on how to program specific things, join my discord server 
 [Vectors and Mini 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
 
 [Full 3d](https://github.com/Mistium/Origin-OS/wiki/OSL----3dr-System)
+## Program Flow
+
+[If Statements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-If-Statements)
 
 ## Ui Components
 
