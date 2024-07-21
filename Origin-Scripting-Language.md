@@ -35,6 +35,11 @@ if you have questions on how to program specific things, join my discord server 
 
 [Full 3d](https://github.com/Mistium/Origin-OS/wiki/OSL----3dr-System)
 
+## Ui Components
+
+[Dropdowns](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Dropdowns)
+
+
 ## Variables
 
 [All Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-System-Variables)
