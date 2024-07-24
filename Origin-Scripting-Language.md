@@ -17,15 +17,17 @@ if you have questions on how to program specific things, join my discord server 
 ## Important
 [Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
+[Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
+
+[Subroutines](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines) (custom commands and events)
+
+## Rendering
+
 [UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
 [Pen](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Pen) (draw lines and transparency)
 
 [Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
-
-[Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
-
-[Subroutines](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines) (custom commands and events)
 
 [Modifiers](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modifiers) (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
 
