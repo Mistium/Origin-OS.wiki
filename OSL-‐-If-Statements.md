@@ -33,6 +33,8 @@ if condition (
 )
 ```
 
+# Else if is not currently in osl, use switch case instead
+
 ### else-if Statements
 
 `else-if` statements allow for multiple conditions to be checked sequentially. If one condition is true, the corresponding block of code is executed.
