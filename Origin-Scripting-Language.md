@@ -17,8 +17,6 @@ if you have questions on how to program specific things, join my discord server 
 ## Important
 [Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
-[Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables) (Set values)
-
 [UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
 [Pen](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Pen) (draw lines and transparency)
@@ -36,6 +34,8 @@ if you have questions on how to program specific things, join my discord server 
 [Dropdowns](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Dropdowns)
 
 ## Variables
+
+[About](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables)
 
 [All Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-System-Variables)
 
