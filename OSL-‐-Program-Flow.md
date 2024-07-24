@@ -1,110 +1,28 @@
-Here's the updated documentation for conditional statements, looping constructs, including external files, and running commands in a JSON array:
-
 # Mainloop Label:
 
-- `mainloop:`:
-  - This label serves as the entry point for an application's script after the first run cycle. It's where the program starts running after the initial setup.
+`mainloop:`
 
-# Conditional Statements (if):
+This label serves as the entry point for an application's script after the first run cycle. It's where the program starts running after the initial setup.
 
-## if condition (commands):
-  - The `if` statement tests a condition. If true, the code within the block (enclosed in parentheses) is executed.
+# Conditional Statements:
 
-Example:
-```lua
-if condition (
-   command
-   command
-)
-```
+[If Statements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-If-Statements)
 
-## if condition (commands) else (commands):
-  - The `if-else` statement allows for an alternative code block to be executed if the condition is false.
+[Switch Case](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Switch-Case)
 
-Example:
-```lua
-if condition (
-   command
-   command
-) else (
-   command
-   command
-)
-```
+# Looping Constructs:
 
-## if condition (commands) else if condition (commands) else (commands):
-  - The `else-if` statement allows for an alternative code block to be executed if the condition is false and another condition is true.
+[Loops, for, each](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Looping)
 
+## while and until:
 
-You cannot use else on the end of an else if statement
+[While and Until](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-While)
 
-Example:
-```lua
-if condition (
-   command
-   command
-) else if condition (
-   command
-   command
-) else if condition (
-   command
-   command
-)
-```
+# Import and Modules
 
-## Short Forms:
-Short forms of if-else statements:
-```lua
-if condition "command"
-```
-```lua
-if condition "command" else "command2"
-```
+[Modules](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modules)
 
-# Looping Constructs (loop):
-
-## loop number-of-times (commands):
-  - The `loop` statement repeats a block of code a specified number of times.
-
-Example:
-```lua
-loop 5 (
-   command
-   command
-)
-```
-
-## while condition (commands):
-  - The `while` statement repeats a block of code while a condition is true.
-
-Example:
-```lua
-while boolean (
-   command
-   command
-)
-```
-
-## until condition (commands):
-  - The `until` statement repeats a block of code until a condition is true.
-
-Example:
-```lua
-until boolean (
-   command
-   command
-)
-```
-
-# Including External Files:
-
-- `import "file_path"` or `import "file_name" "file_type"`:
-  - The `import` command runs another OSL file's data, specifying the file by path or name and type.
-
-Example:
-```python
-import "path/to/file.osl"
-```
+[Import](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Import)
 
 # Running Commands in a JSON Array:
 
