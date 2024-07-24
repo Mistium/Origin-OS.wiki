@@ -2,7 +2,7 @@
 
 ### What is a module?
 
-[Modules]()
+[Modules](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modules)
 
 ### How to use and import modules
 
