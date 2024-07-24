@@ -117,8 +117,10 @@ if you have questions on how to program specific things, join my discord server 
 
 [OSL Gpt](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-GPT)
 
-## Other
+## Advanced
 
 [Fatal Error Codes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Fatal-Errors)
+
+[External Languages](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-External-Languages)
 
 [Raw Kernel Access](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Raw-Kernel-Access)
