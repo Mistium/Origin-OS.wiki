@@ -14,7 +14,7 @@ This label serves as the entry point for an application's script after the first
 
 [Loops, for, each](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Looping)
 
-## while and until:
+# While and Until:
 
 [While and Until](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-While)
 
