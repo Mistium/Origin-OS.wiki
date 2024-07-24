@@ -46,10 +46,10 @@ Place this code in the setup part of your code before the mainloop label.
 These cannot be run from inside of imported files
 
 ```js
-method "input.method(input2)"
+def "input.method(input2)"
   // run your method code
   return "data"
-endmethod
+endef
 
 log "hi".method()
 // this passes "hi" and null to the method and then logs "data"
@@ -58,7 +58,7 @@ log "hi".method()
 ### Making a simple text splitter
 
 ```js
-method "text_data.makeLetters()"
+def "text_data.makeLetters()"
   data = []
   // new array
   i = 0
@@ -66,7 +66,7 @@ method "text_data.makeLetters()"
     i ++
     // increment counter
 
-    letter = text_data.[i]
+    letter = text_data[i]
     // get letter of string
 
     data = data.append(letter)
@@ -74,7 +74,7 @@ method "text_data.makeLetters()"
   )
   return data
   // return the array
-endmethod
+endef
 
 log "hello".makeLetters()
 // logs ["h","e","l","l","o"]
