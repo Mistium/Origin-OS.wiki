@@ -130,19 +130,3 @@ if grade >= 90 (
 )
 ```
 In this example, the `else-if` statement checks multiple conditions to determine the letter grade based on the `grade` variable. If the grade is greater than or equal to 90, it outputs "You got an A." If the grade is between 80 and 89, it outputs "You got a B." If the grade is between 70 and 79, it outputs "You got a C." Otherwise, it outputs "You need to improve your grade."
-
-#### Short Forms:
-
-```js
-// Short forms of if and if-else statements
-// These provide a concise way to write simple conditional statements
-// Short form of if statement
-x = 8
-say x > 5
-
-// Short form of if-else statement
-y = 3
-say y > 5
-```
-
-In these examples, the short forms of `if` and `if-else` statements are shown. These are useful for writing simple conditional statements in a concise manner. The condition is directly followed by the command to execute if the condition is true. If an `else` block is required, it's written after `else`, followed by the command to execute if the condition is false.
