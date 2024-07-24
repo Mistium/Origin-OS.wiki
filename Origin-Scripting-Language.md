@@ -31,17 +31,9 @@ if you have questions on how to program specific things, join my discord server 
 
 [Modifiers](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modifiers) (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
 
-[Vectors and Mini 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
-
-[Full 3d](https://github.com/Mistium/Origin-OS/wiki/OSL----3dr-System)
-## Program Flow
-
-[If Statements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-If-Statements)
-
 ## Ui Components
 
 [Dropdowns](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Dropdowns)
-
 
 ## Variables
 
@@ -84,6 +76,10 @@ if you have questions on how to program specific things, join my discord server 
 [Unicode](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Unicode)
 
 [Canvas](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Canvas-System)
+
+[Vectors and Mini 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
+
+[Full 3d](https://github.com/Mistium/Origin-OS/wiki/OSL----3dr-System)
 
 ## Inputs
 
