@@ -1,5 +1,5 @@
 ## Archive opening
-```js
+```c
 zip "new" "name"
 // create an empty archive
 
@@ -7,7 +7,7 @@ zip "open" "URL/base64/hex/binary/string" "data" "name"
 // open an existing archive
 ```
 ## Archive management
-```js
+```c
 zip "switch" "name"
 // move to another archive
 
@@ -15,7 +15,7 @@ zip "remove"
 // deletes the currently open archive
 ```
 ## After opening an archive
-```js
+```c
 zip "write" "filename.type" "data"
 // write to a file in the current directory
 
