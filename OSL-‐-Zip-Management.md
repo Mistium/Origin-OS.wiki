@@ -23,6 +23,13 @@ zip "read" "filename.type"
 log data
 // read a file in the current directory
 
+zip "list" "directory"
+log data
+// lists the current files in the directory as an array in the data variable
+
+zip "rename" "filename.type" "new filename.type"
+// rename a file in the current directory
+
 zip "copy" "filename.type" "new filename.type"
 // basically just duplicate file
 
@@ -31,4 +38,10 @@ zip "delete" "filename.type"
 
 zip "new_directory" "name"
 // create a directory
+```
+## Exporting an archive
+```c
+zip "export"
+log data
+// returns the zip data as a data:// uri into the `data` variable
 ```
