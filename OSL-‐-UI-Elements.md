@@ -17,10 +17,7 @@ Icons are sourced from files using either the file name or raw icon data.
    c #3498db
    ```
 
-## Main UI Elements
-
-Thank you for the clarification. Here's an updated version of the documentation for the `square` command:
-
+## Main UI
 ---
 
 # Square
