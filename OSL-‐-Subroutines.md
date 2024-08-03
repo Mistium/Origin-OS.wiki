@@ -6,7 +6,8 @@ These can be run from inside of imported files
 
 
 ```js
-def "name" "input1" "input2"
+def "name" "this.input1,this.input2"
+  // ensure the inputs are local to the function using this.var
   // code goes in here
 
   variable = "data"
