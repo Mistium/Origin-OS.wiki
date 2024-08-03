@@ -14,7 +14,7 @@ For example, in the settings.osl script, the goto command is used to set the loc
 ```
 goto -150 -70
 ```
-In this line, -150 is the x-coordinate and -70 is the y-coordinate. This moves the drawing cursor to the left and up from the center of the screen.
+In this line, -150 is the x-coordinate and -70 is the y-coordinate. This moves the drawing cursor to the left and down from the center of the screen.
 
 The goto command is often used before drawing commands like square, circle, text, etc. to specify where these elements should be drawn on the screen. For example:
 
