@@ -208,9 +208,8 @@ In this example, an image from the specified URL is rendered with a width of 120
    - Function: Draws a toggle switch.
 
    Example:
-   ```js
+   ```
    toggle myToggle 15
-   // to get the value of a toggle, use "toggle_id" or in this case toggle_myToggle
    ```
 
 ### All of the above set the `clicked`, `touching_mouse`, and `onclick` variables
