@@ -43,12 +43,15 @@ if you have questions on how to program specific things, join my discord server 
 
 [Local scoped vars](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-this-and-local-data)
 
-## Methods and Functions
+## Methods
 
+Functions take parameters but no inputs like: `"hello world".method("wow")`<br>
 [All Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-All-Methods)
 
 [Custom methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines#custom-methods)
 
+## Functions
+Functions take parameters but no inputs like: `func("hello world","wow")`<br>
 [Functions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Functions)
 
 ## Environment
