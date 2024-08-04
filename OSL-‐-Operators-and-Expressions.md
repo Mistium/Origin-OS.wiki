@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # Mathematical Equations in OSL
 
 In originOS scripting, mathematical equations play a crucial role in creating dynamic systems and performing calculations. These equations involve operators and comparisons that allow you to manipulate data and make decisions based on conditions. Here's a comprehensive guide to mathematical equations in OSL:

@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## loop
   - The `loop` statement repeats a block of code a specified number of times.
 

@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # Modifiers in originOS Scripting
 
 Modifiers in OriginOS scripting allow for dynamic adjustments to various properties of UI elements, such as color, position, and size. They provide a flexible way to customize the appearance and behavior of UI elements based on different conditions. Below is a guide to common modifiers and how to use them effectively:

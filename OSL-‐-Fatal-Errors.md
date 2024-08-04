@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # SV (Set Value)
 
 [SVMA] - A multiline array was not closed properly or is invalid json

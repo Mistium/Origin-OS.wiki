@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## Basics
 
 - **Rendering Frequency:** UI is rendered once every frame; this is non-negotiable within the system.
@@ -26,7 +28,7 @@ The `square` command draws a centered rectangle with specified dimensions and bo
 
 ## Syntax:
 
-```
+```icn
 square px-width px-height border_weight 0/1 invisible?
 ```
 
@@ -40,7 +42,7 @@ square px-width px-height border_weight 0/1 invisible?
 
 ## Example:
 
-```
+```icn
 square 100 50 5 0 1
 ```
 
@@ -59,7 +61,7 @@ In this example:
 
 # Icon
 
-The icon command renders a single ".icn" file that can be created locally on your account or pulled from the system.
+The icon command renders a single ".[[ICN-‐-Language||ICN]]" file that can be created locally on your account or pulled from the system.
 
 ### Functionality
 

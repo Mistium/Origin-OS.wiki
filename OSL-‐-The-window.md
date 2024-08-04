@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## Important
 
 OSL applications are all run as windows, even scripts, everything is a window.
@@ -69,7 +71,7 @@ exit "exit code"
 
 If your window is hidden and you are rendering things, they may leave a trail behind, so when you move the thing you are rendering and need to clear the screen use 
 
-```js
+```osl
 window "redraw_bg"
 // this redraws the background behind your app
 ```

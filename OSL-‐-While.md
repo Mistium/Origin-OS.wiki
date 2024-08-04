@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## while condition (commands):
   - The `while` statement repeats a block of code while a condition is true.
 

@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## Archive opening
 ```c
 zip "new" "name"

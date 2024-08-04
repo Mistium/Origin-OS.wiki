@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 In osl notifications can only be sent at runtime using a running script. You cannot send notifications while no code is running.
 
 To send a notification you need the "notifications" permission, to get this permission you must ask the user for it using the code below:

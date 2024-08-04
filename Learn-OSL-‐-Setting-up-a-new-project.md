@@ -1,6 +1,6 @@
 # For v4.6.1
 
-1. You are on your desktop, look for this application:<br>
+1. You are on your desktop, look for studio, which has this Icon:<br>
 <img src=https://github.com/Mistium/Origin-OS/assets/92952823/925ec507-c1df-4251-a176-27e103accaa4 width=100></img><br>
 <img src=https://github.com/Mistium/Origin-OS/assets/92952823/1091f93f-30dd-49c6-b0a5-70c527f946ff width=600></img>
 

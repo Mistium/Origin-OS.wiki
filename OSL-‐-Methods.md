@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # About OSL Methods
 
 OSL methods are pieces of code that you append onto data or other methods to modify their output.

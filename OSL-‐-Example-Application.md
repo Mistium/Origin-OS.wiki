@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ```
 window "show"
 // this command makes the background of the window visible to the user and makes it draggable

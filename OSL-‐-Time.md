@@ -1,3 +1,4 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
 
 ## Timestamp Commands:
 

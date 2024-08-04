@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # This is very dangerous and can completely destroy origin if you use it incorrectly
 
 You can edit variables in origin using these commands

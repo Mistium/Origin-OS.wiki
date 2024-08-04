@@ -1,8 +1,8 @@
 ## About
 
-Icn files (icons) are a fundamental part of originOS and allow for simple vector images that can be used to convey things.
+[[ICN-‐-Language||ICN]] files (icons) are a fundamental part of originOS and allow for simple vector images that can be used to convey things.
 
-The icn language is simple and intuitive
+The [[ICN-‐-Language||ICN]] language is simple and intuitive
 
 ## Drawing Lines
 

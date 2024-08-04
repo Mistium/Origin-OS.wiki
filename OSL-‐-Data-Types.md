@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 OSL supports the following data types:
 
 1. **String**:

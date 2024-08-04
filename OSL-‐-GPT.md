@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # New docs (using method syntax)
 
 ## Creating a new chat

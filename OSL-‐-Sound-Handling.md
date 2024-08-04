@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # Important
 
 SOUND HANDLING REQUIRES ORIGINOS VERSION 4.6.4 OR LATER

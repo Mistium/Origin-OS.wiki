@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 This is how you use an enum
 
 an enum is literally exactly the same as an array, its stored the exact same. The first two examples are just different ways of writing the exact same thing

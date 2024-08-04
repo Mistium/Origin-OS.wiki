@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # Getting Files That have been drag and dropped onto your application
 
 The file_dropped variable is a file uuid

@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ### About Arrays in OSL
 
 Arrays in OSL are defined by `[]` and can contain elements of any length and any data type, allowing for flexibility in data structure.

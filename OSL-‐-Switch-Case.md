@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 ## Switch Case
 
 Switch case is incredibly useful in osl due to its sheer speed when compared with an if else tree, along with its improved readability

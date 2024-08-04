@@ -1,8 +1,8 @@
-# v8 interpreter
+# [[OASM-‐-Origin-Assembly|OASM]] v8 interpreter
 
-This version is exclusive to originOS and the OASM extension (found [here](https://extensions.mistium.com/)), and allows all variables to be replaced with named variables
+This version is exclusive to originOS and the [[OASM-‐-Origin-Assembly|OASM]] extension (found [here](https://extensions.mistium.com/)), and allows all variables to be replaced with named variables
 
-## variables
+## Variables
 
 ```setv var1 data``` - set the variable at the var `int`
 
@@ -26,7 +26,7 @@ This version is exclusive to originOS and the OASM extension (found [here](https
 
 ```tanv var``` - set var to the tangent of itself
 
-### copy
+### Copy
 
 ```copy var1 var2``` - copies the data in a varname inside var2, into var1
 
@@ -40,7 +40,7 @@ prnt new_var
 
 This prints "hi" because it looks inside var1 to find "my_var" and then looks inside "my_var" to find "hi"
 
-## strings
+## Strings
 
 ```leng var1 var2``` - finds the length of the data in var1 and sets var2 to the result
 
@@ -58,7 +58,7 @@ The above code would return "e"
 
 ```join var1 var2 out_var``` - joins var1 and var2 and sets out_var to the result
 
-## jumps
+## Jumps
 
 ```labl name``` - creates a label that can be jumped to
 
@@ -74,7 +74,7 @@ The above code would return "e"
 
 ```nlth var1 var2 line/label_name``` if the data in the var at var1 is not less than the data in the var at var2, jump to line (equivalent to greater than or equal)
 
-## rendering
+## Rendering
 
 ```pend``` - places the pen on the canvas
 
@@ -92,7 +92,7 @@ The above code would return "e"
 
 ```setp var1 var2``` - set position (makes the pen go to a x,y position)
 
-## input
+## Input
 
 ```getd mousepos var1 var2``` - puts the mousex and mousey into var1 and var2 respectively
 
@@ -107,6 +107,6 @@ The above code would return "e"
 ```getd key_a var1``` - puts whether the a key is pressed into var1 (value of 1 if key pressed, value of 0 if key not pressed)<br>
 ^^ this works with any key
 
-## output
+## Output
 
 ```prnt var``` - print the data in a variable to console

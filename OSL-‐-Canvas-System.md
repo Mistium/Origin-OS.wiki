@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 # What is a canvas
 
 An osl canvas is an image held in memory that can be modified quickly and easily by osl.

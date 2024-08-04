@@ -1,12 +1,12 @@
 # v7 interpreter (12kb, 276 blocks)
 
-THis version has a noticeable performance jump
+This version of [[OASM-‐-Origin-Assembly|OASM]] has a noticeable performance jump
 
-[download v7](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv7.sb3)
+[Download v7](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv7.sb3)
 
 ```totv int``` - define the number of variables to be used in the script (run first)
 
-## variables
+## Variables
 
 ```setv index1 data``` - set the variable at the index `int`
 
@@ -32,7 +32,7 @@ THis version has a noticeable performance jump
 
 ```tanv index1``` - set index1 to the tangent of itself
 
-## jumps
+## Jumps
 
 ```labl name``` - creates a label that can be jumped to
 
@@ -48,7 +48,7 @@ THis version has a noticeable performance jump
 
 ```nlth index1 index2 line/label_name``` if the data in the var at index1 is not less than the data in the var at index2, jump to line (equivalent to greater than or equal)
 
-## rendering
+## Rendering
 
 ```pend``` - places the pen on the canvas
 
@@ -66,7 +66,7 @@ THis version has a noticeable performance jump
 
 ```setp index1 index2``` - set position (makes the pen go to a x,y position)
 
-## input
+## Input
 
 ```getd mousepos index1 index2``` - puts the mousex and mousey into index1 and index2 respectively
 
@@ -75,6 +75,6 @@ THis version has a noticeable performance jump
 ```getd key_a index1``` - puts whether the a key is pressed into index1 (value of 1 if key pressed, value of 0 if key not pressed)<br>
 ^^ this works with any key
 
-## output
+## Output
 
 ```prnt index``` - print the data in a variable to console

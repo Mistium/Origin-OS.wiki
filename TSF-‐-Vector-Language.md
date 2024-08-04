@@ -1,4 +1,4 @@
-# THIS DOESN'T WORK IN ORIGIN ANYMORE
+# TSF is Discontinued and No Longer Functions on originOS, Sorry
 
 docs are just here so i can recreate this system in future if i want to
 

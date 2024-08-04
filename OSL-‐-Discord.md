@@ -1,3 +1,5 @@
+Part of the Series on [[Origin-Scripting-Language|OSL]]
+
 A discord bot written entirely in osl, requires originOS v5.0.0
 
 ```js
