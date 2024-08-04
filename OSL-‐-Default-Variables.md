@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # What are these?
 
 Default OSL variables are variables specific to an OSL_window/OSL_process

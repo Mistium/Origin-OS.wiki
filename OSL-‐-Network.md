@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # Info
 
 Network commands let you interact with the internet, and the origin account server, the accounts system requires the `"account"` permission.

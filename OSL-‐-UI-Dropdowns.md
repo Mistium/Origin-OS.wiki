@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # Info
 
 Dropdowns are a useful component for osl, allowing you to get the user to select from a set of options

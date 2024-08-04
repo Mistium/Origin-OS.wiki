@@ -8,7 +8,7 @@ Those entries consist of:
 
 
 1. **type**:
-   - Represents the file type, indicated by its file extension (e.g., .OSL, .ICN, .txt).
+   - Represents the file type, indicated by its file extension (e.g., .osl, .icn, .txt).
 
 2. **name**:
    - A string representing the name of the file.

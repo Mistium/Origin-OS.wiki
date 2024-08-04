@@ -1,6 +1,6 @@
 # v5 interpreter (6.7kb, 251 blocks)
 
-[Download OASM v5](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv5.sb3)
+[download v5](https://github.com/Mistium/Origin-OS/raw/main/VersionsSource/Systems/OASM%20Interpreterv5.sb3)
 
 ```totv int``` - define the number of variables to be used in the script (run first)
 
@@ -18,7 +18,7 @@
 
 ```divv index1 index2``` - set index1 to index1 / index2
 
-## Jumps
+## jumps
 
 ```labl name``` - creates a label that can be jumped to
 
@@ -34,7 +34,7 @@
 
 ```nlth index1 index2 line/label_name``` if the data in the var at index1 is not less than the data in the var at index2, jump to line (equivalent to greater than or equal)
 
-## Rendering
+## rendering
 
 ```pend``` - places the pen on the canvas
 
@@ -52,7 +52,7 @@
 
 ```setp index1 index2``` - set position (makes the pen go to a x,y position)
 
-## Input
+## input
 
 ```getd mousepos index1 index2``` - puts the mousex and mousey into index1 and index2 respectively
 
@@ -61,6 +61,6 @@
 ```getd key_a index1``` - puts whether the a key is pressed into index1 (value of 1 if key pressed, value of 0 if key not pressed)<br>
 ^^ this works with any key
 
-## Output
+## output
 
 ```prnt index``` - print the data in a variable to console

@@ -4,4 +4,4 @@ Wiki Views:
 
 ---
 
-#  [[Origin-Scripting-Language||OSL]] | [[OASM-‐-Origin-Transpiled-Assembly|OTS]]| [[ICN-‐-Language|ICN]] | [[OASM-‐-Origin-Assembly|OASM]]
+# [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language) | [OTS](https://github.com/Mistium/Origin-OS/wiki/Terminal) | [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language) | [OASM](https://github.com/Mistium/Origin-OS/wiki/OASM-%E2%80%90-Origin-Assembly)

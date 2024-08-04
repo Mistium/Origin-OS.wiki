@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## Def Command
 
 Place this code in the setup part of your code before the mainloop label.

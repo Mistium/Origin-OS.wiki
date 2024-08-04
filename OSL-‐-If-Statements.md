@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ### if Statements
 
 In the OSL language, `if` statements are pivotal for controlling the flow of a program based on certain conditions. Below is a breakdown of how `if` statements work:

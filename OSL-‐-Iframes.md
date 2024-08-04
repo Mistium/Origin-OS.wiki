@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## Info
 
 Iframes allow you to quickly show websites within Origin and on top of OSL applications.

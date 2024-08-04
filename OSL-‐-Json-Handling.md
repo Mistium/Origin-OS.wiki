@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # About
 
 Json is a major part of large data storage in osl. It allows for much more complex data structures over basic variables

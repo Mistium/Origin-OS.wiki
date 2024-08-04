@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # You can now use websockets in osl! :O
 
 Websockets are super useful ways to send data.

@@ -2,122 +2,125 @@
 
 Origin Scripting Language (OSL) is the primary system scripting language for originOS, a user interface platform or operating system. It is designed to facilitate various tasks, such as data management, GUI (Graphical User Interface) creation, and application development within the originOS environment.
 
-if you have questions on how to program specific things, join my discord server below and [DM me your questions](https://discord.com/channels/@mistium), i don't mind<br>
+if you have questions on how to program specific things, join my discord server below and dm me your questions, i don't mind<br>
 <a href="https://discord.gg/HNycesXRy5"><img src="https://discordapp.com/api/guilds/1147362734300725298/widget.png?style=banner3"></a>
+</p>
 
 [VS Code OSL Extension](https://github.com/Mistium/Origin-OS/blob/main/osl.zip)
 ### Other Docs
-[Mistium.com Docs](https://origin.mistium.com/osl)
+[origin.mistium](https://origin.mistium.com/osl)
 
 [Methods, Vars and Modifiers](https://osl.mistium.com)
 
 # Documentation:
 
 ## Important
-[[OSL-‐-Program-Flow]] (if statements, loops, those things)
+[Program Flow](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Program-Flow) (if statements, loops, those things)
 
-[[OSL-‐-Operators-and-Expressions]] (+-/*) and or nor xor
+[Operators and expressions](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions) (+-/*) and or nor xor
 
-[[OSL-‐-Subroutines]] (custom commands and events)
+[Subroutines](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines) (custom commands and events)
 
 ## Rendering
 
-[[OSL-‐-UI-Elements]] - Render Things in your Application
+[UI Elements](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements) (Actually render stuff to your application!)
 
-[[OSL-‐-Pen]] - Draw on the Canvas with Pen
+[Pen](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Pen) (draw lines and transparency)
 
-[[OSL-‐-Drawing-Cursor]] - Change where your UI elements are positioned
+[Positioning UI](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Drawing-Cursor) (Move where you render stuff)
 
-[[OSL-‐-Modifiers]] (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
+[Modifiers](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modifiers) (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
 
 ## Ui Components
 
-[[OSL-‐-UI-Dropdowns]] - Add Dropdown Menus to Your app
+[Dropdowns](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Dropdowns)
 
 ## Variables
 
-[[OSL-‐-Variables]]
+[About](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables)
 
-[[OSL-‐-System-Variables]]
+[All Variables](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-System-Variables)
 
-[[OSL-‐-this-and-local-data]]
+[Local scoped vars](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-this-and-local-data)
 
 ## Methods
 
-[[OSL All Methods]]
+[All Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-All-Methods)
 
 ## Environment
 
-[[OSL-‐-The-window]]
+[The Window System](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-The-window)
 
-[[OSL---Mouse-Cursor]]
+[Mouse Cursor](https://github.com/Mistium/Origin-OS/wiki/Mouse-Cursor)
 
 [Window Data](https://osl.mistium.com/#V_Window)
 
-[[OSL-‐-Notifications]]
+[Notifications](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Notifications)
 
-[[OSL-‐-Transmit]]
+[Transmit](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Transmit)
 
-[[OSL-‐-Rightclick]]
+[Right Click](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Rightclick)
 
 ## Data
 
-[[OSL-‐-Arrays]]
+[Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
 
-[[OSL-‐-Json-Handling]]
+[Using Json](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Json-Handling)
 
-[[OSL-‐-Data-Types]]
+[Data Types](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Data-Types)
 
-[[OSL-‐-Time]]
+[Time and Timestamps](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Time)
 
-[[OSL-‐-URI-Editing]] (data urls can be edited using these commands)
+[Edit a data:url](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-URI-Editing) (data urls can be edited using these commands)
 
-[[OSL-‐-Enums]]
+[Enums](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Enums)
 
-[[OSL-‐-Unicode]]
+[Unicode](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Unicode)
 
-[[OSL-‐-Canvas-System]]
+[Canvas](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Canvas-System)
 
-[[OSL---Mini-3D]] - do some cool stuff with vectors
+[Vectors and Mini 3d](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-3d)(do some cool stuff with vectors)
 
-[[OSL---3DR-System]]
+[Full 3d](https://github.com/Mistium/Origin-OS/wiki/OSL----3dr-System)
 
 ## Inputs
 
-[Text Input](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#:~:text=input%20px%2Dwidth%20px%2Dheight%20%22input_id%22%20%22default_text%22%20bor[]
+[Text Input](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Elements#:~:text=input%20px%2Dwidth%20px%2Dheight%20%22input_id%22%20%22default_text%22%20border_weight%20text_colour)
 
-[[OSL-‐-Colour-Picker]]
+[Colour Picker](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Colour-Picker)
 
-[[OSL---Input-Simulation]]
+[Simulating inputs](https://github.com/Mistium/Origin-OS/wiki/Simulate-an-input)
 
-[[OSL-‐-Camera]]
+[Camera](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Camera)
 
 ## Files
 
-[[OSL-‐-File-Handling]]
+[File Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-File-Handling)
 
-[[OSL-‐-Permissions-And-Configurations]]
+[Reading and writing save data](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Saving-Data-Locally)
+
+[Permissions and Configuration](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Permissions-And-Configurations)
 
 ## External
 
-[[OSL-‐-Iframes]]
+[Iframes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Iframes)
 
-[[OSL-‐-Http]]
+[Http](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Http)
 
-[[OSL-‐-Network]]
+[Network](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Network)
 
-[[OSL-‐-Websockets]]
+[Websockets](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Websockets)
 
-[[OSL-‐-Video-Player]]
+[Video Player](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Video-Player)
 
-[[OSL-‐-Sound-Handling]]
+[Sound Handling](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Sound-Handling)
 
-[[OSL-‐-GPT]] - Access chatGPT in your apps
+[OSL Gpt](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-GPT)
 
 ## Advanced
 
-[[OSL-‐-Fatal-Errors]] 
+[Fatal Error Codes](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Fatal-Errors)
 
-[[OSL-‐-External-Languages]] - Run Other Languages other than OSL in Origin
+[External Languages](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-External-Languages)
 
-[[OSL-‐-Raw-Kernel-Access]] - Get Access to Kernel Details and System Variables
+[Raw Kernel Access](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Raw-Kernel-Access)

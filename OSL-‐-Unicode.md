@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 Unicode is pretty easy to handle in osl, just use these two super cool methods to convert to and from unicode locations :D 
 
 

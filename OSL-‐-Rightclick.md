@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## Info
 
 In osl, the right click menu can be incredibly powerful in your guis and apps

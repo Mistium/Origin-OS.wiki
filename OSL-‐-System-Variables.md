@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 System Variables are bits of data that any application can access, you cannot set the value of any of this data but its very useful!
 
 [Time](https://osl.mistium.com/#V_Time)

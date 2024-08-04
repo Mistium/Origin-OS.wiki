@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## Gaining permissions
 
 In order to run other languages, you must first have permission from the user to do so.
@@ -67,6 +65,3 @@ After the permission has been authorised you can run javascript using the comman
 eval "console.log(\"hello world\")"
 // runs javascript, this outputs to the browser console
 ```
-
-# Other Supported Languages
-- [[OSL-‐-XML]]

@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # About
 
 The cursor in this context, refers to the position where the next graphics command will draw a ui element

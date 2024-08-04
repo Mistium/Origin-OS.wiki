@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 You can use the camera in osl, and access it using data uris or using the built in system provided.
 
 

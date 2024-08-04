@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 # HTTP Request Commands
 
 New methods documentation:

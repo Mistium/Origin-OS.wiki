@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## About Variables
 
 In osl all variables are global scope and to use locally scoped variables you must use the keyword `this`

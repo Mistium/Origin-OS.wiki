@@ -1,6 +1,6 @@
 # Wallpaper Collection
 
-Here are some stunning wallpapers to personalize your originOS experience:
+Here are some stunning wallpapers to personalize your Origin OS experience:
 
 | ![Nature Wallpaper 1](https://images.unsplash.com/photo-1696193846016-f0a30c035e70) | ![Nature Wallpaper 2](https://images.unsplash.com/photo-1697048851717-81d7cbee7ed2) |
 | --- | --- |

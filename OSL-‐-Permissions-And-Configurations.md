@@ -1,5 +1,3 @@
-Part of the Series on [[Origin-Scripting-Language|OSL]]
-
 ## Permissions List:
 
 ### IMPORTANT! PERMISSIONS ARE CASE SENSITIVE

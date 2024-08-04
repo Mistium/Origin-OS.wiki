@@ -1,8 +1,9 @@
-In while the system boots, you can press specific keys to change settings
+In origin while the system boots, you can press specific keys to change settings
 
-## Key Pressed
+## A
 
-- # A Key
-	- Enable and disable advanced boot mode.
-- # O Key
-	- Use offline mode, load an OFSF14 file from your drive and use that instead of logging in.
+Enable and disable advanced boot mode
+
+## O
+
+Use offline mode, load an ofsf14 file from your drive and use that instead of logging in
