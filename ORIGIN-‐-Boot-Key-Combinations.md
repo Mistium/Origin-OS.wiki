@@ -4,6 +4,6 @@ In origin while the system boots, you can press specific keys to change settings
 
 Enable and disable advanced boot mode
 
-## O
+## C
 
-Use offline mode, load an ofsf14 file from your drive and use that instead of logging in
+Clears your local system application cache, if you are having issues with apps its a good idea to try this first
