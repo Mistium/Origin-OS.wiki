@@ -44,8 +44,6 @@ log this.test_val
 
 Place this code in the setup part of your code before the mainloop label.
 
-These cannot be run from inside of imported files
-
 ```js
 def "input.method(input2)"
   // run your method code
@@ -80,6 +78,99 @@ endef
 log "hello".makeLetters()
 // logs ["h","e","l","l","o"]
 ```
+
+## Custom Functions
+
+In OSL, you can define custom functions to modularize and reuse your code. Functions can take multiple parameters, perform operations, and return results. These functions can be invoked with specific arguments and used throughout your script.
+
+### Defining a Custom Function
+
+To define a custom function, use the `def` keyword followed by the function name and parameters. Inside the function, use `this` to ensure variables are local to the function context.
+
+### Example: Basic Arithmetic Function
+
+Here’s how you can create a function that performs basic arithmetic operations and returns a result:
+
+```js
+def "calculate(this.num1, this.num2, this.operation)"
+  if this.operation == "add" (
+    result = this.num1 + this.num2
+  )
+  if this.operation == "subtract" (
+    result = this.num1 - this.num2
+  )
+  if this.operation == "multiply" (
+    result = this.num1 * this.num2
+  )
+  if this.operation == "divide" (
+    result = this.num1 / this.num2
+  )
+  return result
+endef
+
+say calculate(10, 5, "add")       // Outputs: 15
+say calculate(10, 5, "subtract")  // Outputs: 5
+say calculate(10, 5, "multiply")  // Outputs: 50
+say calculate(10, 5, "divide")    // Outputs: 2
+```
+
+### Example: String Manipulation Function
+
+You can also define functions to perform operations on strings. Here’s an example of a function that reverses a string:
+
+```js
+def "reverseString(this.text)"
+  reversed = ""
+  i = this.text.len
+  loop this.text.len (
+    reversed = reversed + this.text[i]
+    i --
+  )
+  return reversed
+endef
+
+log reverseString("hello")  // Outputs: "olleh"
+```
+
+### Example: Combining Functions and Events
+
+You can define a function and then trigger it based on an event. Here’s an example where a function is called when a specific key is pressed:
+
+```js
+def "greet(this.name)"
+  message = "Hello, " + this.name + "!"
+  return message
+endef
+
+event "keyPressed" "==" "G"
+  log greet("Alice")  // Outputs: "Hello, Alice!"
+endev
+```
+
+### Example: Complex Data Processing
+
+Custom functions can also handle complex data processing, such as filtering an array:
+
+```js
+def "filterEvenNumbers(this.numbers)"
+  evenNumbers = []
+  i = 0
+  loop this.numbers.len (
+    if this.numbers[i] % 2 == 0 (
+      evenNumbers = evenNumbers.append(this.numbers[i])
+    )
+    i ++
+  )
+  return evenNumbers
+endef
+
+data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+log filterEvenNumbers(data)  // Outputs: [2, 4, 6, 8, 10]
+```
+
+### Summary
+
+Custom functions in OSL allow you to encapsulate logic, improve code readability, and reuse code efficiently. You can define functions to perform a wide range of operations, from simple arithmetic to complex data manipulations, and trigger them based on events or direct calls.
 
 ## Event Command
 
