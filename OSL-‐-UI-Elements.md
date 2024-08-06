@@ -27,13 +27,13 @@ The `square` command draws a centered rectangle with specified dimensions and bo
 ## Syntax:
 
 ```
-square px-width px-height border_weight 0/1 invisible?
+square px_width px_height border_weight 0/1 invisible?
 ```
 
 ## Parameters:
 
-- `px-width`: The width of the square in pixels.
-- `px-height`: The height of the square in pixels.
+- `px_width`: The width of the square in pixels.
+- `px_height`: The height of the square in pixels.
 - `border_weight`: The thickness of the square's border.
 - `0` (required): If you want to set a square to be invisible and to use it as a hitbox, you need this item in the command
 - `invisible?` (optional): Specifies whether the square is invisible. If omitted, defaults to 1 (visible).
