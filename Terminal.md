@@ -92,14 +92,9 @@ Returns the data you give it back to you
 ## Upload
 Allows you to upload files from your computer into originOS
 
-## WhoAmI
-Returns data about your user (and all ip addresses that have ever logged into your account)
+## Messaging
 
-![Screenshot 2024-02-13 at 13 10 33](https://github.com/Mistium/Origin-OS/assets/92952823/52a5077b-98be-44b1-8d48-2a2923739d8f)
-
-# Messaging
-
-## `msg - [username]` and `msg [message]`
+### `msg - [username]` and `msg [message]`
 
 These commands are used to send messages to other users in the system.
 
@@ -252,26 +247,17 @@ Returns a list of window names, ids, frame times and errors (in that order)
 ```
 terminal "-get.windows"
 
-log windows-names
-// A variable called windows-names is logged
+log windows_names
+// A variable called windows_names is logged
 
 log windows-ids
-// A variable called windows-ids is logged
+// A variable called windows_ids is logged
 
-log windows-drawtimes
-// A variable called windows-drawtimes is logged
-
-log windows-errors
-// A variable called windows-errors is logged
+log windows_drawtimes
+// A variable called windows_drawtimes is logged
 ```
 
 ![Screenshot 2024-02-13 at 12 58 32](https://github.com/Mistium/Origin-OS/assets/92952823/f8d9ea4c-36d4-454b-b604-9b0fc07b5c44)
-
-## System Wipefiles
-
-Allows you to delete all of your network files and then logs you out
-
-![Screenshot 2024-02-13 at 13 14 45](https://github.com/Mistium/Origin-OS/assets/92952823/d3f4fb95-549b-42f4-977c-b9f8727eafa4)
 
 ## System wallpapermode
 
