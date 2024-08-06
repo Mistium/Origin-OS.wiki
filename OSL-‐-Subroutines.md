@@ -94,24 +94,28 @@ Here’s how you can create a function that performs basic arithmetic operations
 ```js
 def "calculate(this.num1, this.num2, this.operation)"
   if this.operation == "add" (
-    result = this.num1 + this.num2
+    this.result = this.num1 + this.num2
   )
   if this.operation == "subtract" (
-    result = this.num1 - this.num2
+    this.result = this.num1 - this.num2
   )
   if this.operation == "multiply" (
-    result = this.num1 * this.num2
+    this.result = this.num1 * this.num2
   )
   if this.operation == "divide" (
-    result = this.num1 / this.num2
+    this.result = this.num1 / this.num2
   )
-  return result
+  return this.result
 endef
 
-log calculate(10, 5, "add")       // Outputs: 15
-log calculate(10, 5, "subtract")  // Outputs: 5
-log calculate(10, 5, "multiply")  // Outputs: 50
-log calculate(10, 5, "divide")    // Outputs: 2
+log calculate(10, 5, "add")
+// Outputs: 15
+log calculate(10, 5, "subtract")
+// Outputs: 5
+log calculate(10, 5, "multiply")
+// Outputs: 50
+log calculate(10, 5, "divide")
+// Outputs: 2
 ```
 
 ### Example: String Manipulation Function
@@ -120,13 +124,13 @@ You can also define functions to perform operations on strings. Here’s an exam
 
 ```js
 def "reverseString(this.text)"
-  reversed = ""
+  this.reversed = ""
   i = this.text.len
   loop this.text.len (
-    reversed = reversed + this.text[i]
+    this.reversed += this.text[i]
     i --
   )
-  return reversed
+  return this.reversed
 endef
 
 log reverseString("hello")  // Outputs: "olleh"
@@ -138,8 +142,8 @@ You can define a function and then trigger it based on an event. Here’s an exa
 
 ```js
 def "greet(this.name)"
-  message = "Hello," + this.name ++ "!"
-  return message
+  this.message = "Hello," + this.name ++ "!"
+  return this.message
 endef
 
 if "G".onpress (
@@ -153,13 +157,13 @@ Custom functions can also handle complex data processing, such as filtering an a
 
 ```js
 def "filterEvenNumbers(this.numbers)"
-  evenNumbers = []
+  this.evenNumbers = []
   for i this.numbers.len (
     if this.numbers[i] % 2 == 0 (
-      evenNumbers = evenNumbers.append(this.numbers[i])
+      this.evenNumbers = this.evenNumbers.append(this.numbers[i])
     )
   )
-  return evenNumbers
+  return this.evenNumbers
 endef
 
 data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
