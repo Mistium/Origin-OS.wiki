@@ -108,10 +108,10 @@ def "calculate(this.num1, this.num2, this.operation)"
   return result
 endef
 
-say calculate(10, 5, "add")       // Outputs: 15
-say calculate(10, 5, "subtract")  // Outputs: 5
-say calculate(10, 5, "multiply")  // Outputs: 50
-say calculate(10, 5, "divide")    // Outputs: 2
+log calculate(10, 5, "add")       // Outputs: 15
+log calculate(10, 5, "subtract")  // Outputs: 5
+log calculate(10, 5, "multiply")  // Outputs: 50
+log calculate(10, 5, "divide")    // Outputs: 2
 ```
 
 ### Example: String Manipulation Function
@@ -138,13 +138,13 @@ You can define a function and then trigger it based on an event. Here’s an exa
 
 ```js
 def "greet(this.name)"
-  message = "Hello, " + this.name + "!"
+  message = "Hello," + this.name ++ "!"
   return message
 endef
 
-event "keyPressed" "==" "G"
-  log greet("Alice")  // Outputs: "Hello, Alice!"
-endev
+if "G".onpress (
+  say greet("Alice")  // Outputs: "Hello, Alice!"
+)
 ```
 
 ### Example: Complex Data Processing
@@ -154,12 +154,10 @@ Custom functions can also handle complex data processing, such as filtering an a
 ```js
 def "filterEvenNumbers(this.numbers)"
   evenNumbers = []
-  i = 0
-  loop this.numbers.len (
+  for i this.numbers.len (
     if this.numbers[i] % 2 == 0 (
       evenNumbers = evenNumbers.append(this.numbers[i])
     )
-    i ++
   )
   return evenNumbers
 endef
