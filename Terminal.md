@@ -1,6 +1,8 @@
 ## OTS variables
 
-[How to use variables in ots]()
+[How to use variables in ots](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Variables)
+
+## File Management
 
 You can use quotation marks to allow for inputs that have spaces in them
 
@@ -10,10 +12,6 @@ By default you are in your user folder
 ```js
 // origin/(C) Users/[Username]
 ```
-
-# Files
-
-Sure, here's the revised version:
 
 ## `ls /path`
 This command lists the files in the specified directory in the terminal.
