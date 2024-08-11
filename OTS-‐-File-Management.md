@@ -1,58 +1,131 @@
-You can use quotation marks to allow for inputs that have spaces in them
+## Terminal Commands Documentation
 
-Relative directories are where you can type the name of a folder that is inside the directory that you are inside. For example if you are inside of your user folder, you can type `cd Downloads` to go into the downloads folder
+### Navigating the Terminal
 
-By default you are in your user folder
-```js
-// origin/(C) Users/[Username]
+By default, you are in your user folder:
+
+```plaintext
+origin/(C) Users/[Username]
 ```
 
-## `ls /path`
-This command lists the files in the specified directory in the terminal.
+### `ls /path`
+This command lists the files in the specified directory in the terminal. You can use `ls` without any arguments to list all files in the current working directory. Alternatively, you can specify a path to list files in a different directory. For example:
 
-Example:<br>
-![Screenshot 2024-08-11 at 15 48 15](https://github.com/user-attachments/assets/917094f3-360d-4986-bb7d-b771990edd1d)
+```bash
+ls /Downloads
+```
+This command will list all files in the "Downloads" directory.
 
-You can use `ls` without any arguments to list all files in the current working directory. Alternatively, you can specify a path to list files in a different directory. For example:
+#### Example:
+```bash
+ls
+# Lists all files in the current working directory
+ls /Documents
+# Lists all files in the "Documents" directory
+```
+
+### `la`
+`la` is similar to `ls` but it lists every file in your system, which can be very useful for finding files that have become inaccessible to the user.
+
+#### Example:
+```bash
+la
+# Lists all files in the system
+```
+
+### `cd /path`
+Sets the working directory of the terminal system.
+
+#### Example:
+```bash
+cd "/(A) System"
+# Goes to a specific path
+
+cd "My Folder"
+# Goes into a folder called "My Folder"
+
+cd Downloads
+# Goes to a relative directory
+```
+
+### `pwd`
+Returns the working directory of the terminal system.
+
+#### Example:
+```bash
+pwd
+# Returns the current directory
+```
+
+### `cat`
+Concatenates a specified file to the terminal.
+
+#### Example:
+```bash
+cat filename.txt
+# Displays the contents of filename.txt
+
+cat "My Document.docx"
+# Displays the contents of "My Document.docx"
+```
+
+### `rm`
+Deletes a specified file immediately.
+
+#### Example:
+```bash
+rm filename.txt
+# Deletes filename.txt
+
+rm 1234
+# Deletes the file with the ID 1234
+```
+
+### Practical Examples
+
+#### Listing Files
+To list all files in the "Downloads" directory:
 
 ```bash
 ls /Downloads
 ```
 
-This command will list all files in the "Downloads" directory.
-## la
+#### Changing Directories
+To navigate to the "Documents" directory from your user folder:
 
-La is like ls except it lists every file in your system, this can be very useful for finding files that have become inaccessable to the user.
-
-## cd /path
-Sets the working directory of the terminal system
-
-Here I set the path to the system drive
-```
-cd "/(A) System"
+```bash
+cd Documents
 ```
 
-Examples:
-```
-cd "/(A) System"
-// Goes to a specific path
+To navigate to a directory named "Projects" within "Documents":
 
-cd "My Folder"
-// going into a folder called "My Folder"
-
-cd Downloads
-// goes to a relative directory
+```bash
+cd Documents/Projects
 ```
 
-## pwd
-Returns the working directory of the terminal system
+#### Viewing the Current Directory
+To see your current working directory:
+
+```bash
+pwd
 ```
-The system returns the current directory
+
+#### Viewing File Contents
+To display the contents of a text file named "notes.txt":
+
+```bash
+cat notes.txt
 ```
-![Screenshot 2024-08-11 at 15 48 43](https://github.com/user-attachments/assets/7638582b-6c1f-4403-84b0-c72412ebc065)
 
-## cat
+#### Deleting Files
+To delete a file named "old_file.txt":
 
-Concatenates a specified file to the terminal
+```bash
+rm old_file.txt
+```
 
-![Screenshot 2024-08-11 at 15 47 41](https://github.com/user-attachments/assets/afe271f6-fd7f-4147-aece-4b6849e0d9dc)
+To delete a file using its ID, for instance, ID 5678:
+
+```bash
+rm 5678
+```
