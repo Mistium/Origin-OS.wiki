@@ -11,7 +11,7 @@ By default you are in your user folder
 This command lists the files in the specified directory in the terminal.
 
 Example:<br>
-![Screenshot 2024-02-13 at 12 54 56](https://github.com/Mistium/Origin-OS/assets/92952823/a209adea-462b-4108-9099-666bf9795ffd)
+![Screenshot 2024-08-11 at 15 48 15](https://github.com/user-attachments/assets/917094f3-360d-4986-bb7d-b771990edd1d)
 
 You can use `ls` without any arguments to list all files in the current working directory. Alternatively, you can specify a path to list files in a different directory. For example:
 
@@ -49,4 +49,10 @@ Returns the working directory of the terminal system
 ```
 The system returns the current directory
 ```
-![Screenshot 2024-02-13 at 12 56 51](https://github.com/Mistium/Origin-OS/assets/92952823/4b776a68-f803-4598-bea5-69d2402e1593)
+![Screenshot 2024-08-11 at 15 48 43](https://github.com/user-attachments/assets/7638582b-6c1f-4403-84b0-c72412ebc065)
+
+## cat
+
+Concatenates a specified file to the terminal
+
+![Screenshot 2024-08-11 at 15 47 41](https://github.com/user-attachments/assets/afe271f6-fd7f-4147-aece-4b6849e0d9dc)
