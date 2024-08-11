@@ -1,4 +1,4 @@
-## OTS
+# OTS
 
 [How to use variables in ots](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Variables)
 
@@ -9,6 +9,10 @@
 [Wget](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Wget)
 
 [User Messaging](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Msg)
+
+[Echo](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Echo)
+
+# Other
 
 ## htop
 Returns a list of processes and how long they take to render in milliseconds
@@ -253,33 +257,3 @@ system windows close app_name
 system windows add app_name
 // opens an app
 ```
-
-# Font
-
-## font viewall
-Grabs a list of all installable fonts
-
-![Screenshot 2024-02-13 at 14 02 42](https://github.com/Mistium/Origin-OS/assets/92952823/df0492c3-a9e5-485b-a0f3-9a389dd4612d)
-
-## font install name
-Installs a specific font to your device
-
-![Screenshot 2024-02-13 at 14 03 28](https://github.com/Mistium/Origin-OS/assets/92952823/10dfb820-9350-4ab1-9770-28db0d64e77a)
-
-## font cleardata
-clears your loaded character set
-
-## font use name
-Applies a specific font to your loaded character set
-
-```
-Below I typed "font use cursed"
-
-Terminal returned "Loaded Font Successfully"
-```
-![Screenshot 2024-02-13 at 14 05 01](https://github.com/Mistium/Origin-OS/assets/92952823/eef9fbb4-a941-475e-bf53-80ee2b7664ac)
-
-## font viewinstalled
-Returns a list of all the fonts you have installed
-
-![Screenshot 2024-02-13 at 14 06 23](https://github.com/Mistium/Origin-OS/assets/92952823/747f8141-4d92-4002-9e8f-0d1641048965)
