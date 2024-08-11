@@ -2,6 +2,8 @@
 
 [How to use variables in ots](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Variables)
 
+[Jumping, loops, and conditions](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Jumps)
+
 [Managing and viewing files with OTS](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-File-Management)
 
 [App Manager](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Installing-apps)
