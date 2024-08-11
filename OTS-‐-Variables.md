@@ -8,13 +8,13 @@ OTS is now a full-fledged language that allows for scripts to be run through the
 
 You can define a new variable in OTS using the `=` symbol. The syntax is as follows:
 
-```ots
+```bash
 varname = value
 ```
 
 #### Example:
 
-```ots
+```bash
 greeting = hello world
 ```
 
@@ -26,7 +26,7 @@ You can redirect the output of any terminal command into a variable using the `>
 
 #### Example:
 
-```ots
+```bash
 ls >> home
 ```
 
@@ -38,7 +38,7 @@ You can call a variable in OTS using the `$` symbol. This allows you to use the 
 
 #### Example:
 
-```ots
+```bash
 ls >> home
 echo $home
 ```
@@ -49,7 +49,7 @@ In this example, the output of the `ls` command is stored in the `home` variable
 
 #### Example 1: Combining Commands and Variables
 
-```ots
+```bash
 # Define a variable with a simple string
 message = Hello, OTS!
 
@@ -64,7 +64,7 @@ Hello, OTS!
 
 #### Example 2: Storing and Using Command Output
 
-```ots
+```bash
 # Capture the output of the 'pwd' command (prints the current directory) into a variable
 pwd >> current_dir
 
@@ -79,7 +79,7 @@ Origin/(C) Users/Username
 
 #### Example 3: Using Variables in File Operations
 
-```ots
+```bash
 # List all files in the current directory and store in a variable
 ls >> files
 
@@ -97,7 +97,7 @@ directory2
 
 #### Example 4: Combining Variables
 
-```ots
+```bash
 # Define two variables
 first_name = John
 last_name = Doe
