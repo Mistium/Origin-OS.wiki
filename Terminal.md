@@ -1,32 +1,14 @@
-## OTS variables
+## OTS
 
 [How to use variables in ots](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Variables)
 
-## File Management
-
 [Managing and viewing files with OTS](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-File-Management)
 
-# App System
+[App Manager](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Installing-apps)
 
-```txt
-app install [name]
-// instals an app from https://github.com/Mistium/apps
+[Wget](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Wget)
 
-
-app uninstall [name]
-// deletes an app from your applications folder
-```
-
-# Data
-
-## wget name.extension url
-Installs a file from the internet
-
-Installing 2048 looks like this
-```txt
-wget 2048.osl https://raw.githubusercontent.com/Mistium/Origin-OS/main/OSL%20Programs/apps/games/2048.osl
-```
-![Screenshot 2024-02-13 at 14 08 31](https://github.com/Mistium/Origin-OS/assets/92952823/91c86796-8e64-4efe-8b54-cbf837292886)
+[User Messaging](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Msg)
 
 ## htop
 Returns a list of processes and how long they take to render in milliseconds
@@ -35,44 +17,9 @@ The system returns an app list
 ```
 ![Screenshot 2024-02-13 at 12 57 54](https://github.com/Mistium/Origin-OS/assets/92952823/0f69c510-2466-4c08-a80e-9c5a0e163e2c)
 
-## echo
-Returns the data you give it back to you
-
-![Screenshot 2024-02-13 at 13 05 09](https://github.com/Mistium/Origin-OS/assets/92952823/b1c8d98f-8384-43ef-ac5e-17053b3ae026)
-
 ## Upload
 Allows you to upload files from your computer into originOS
 
-## Messaging
-
-### `msg - [username]` and `msg [message]`
-
-These commands are used to send messages to other users in the system.
-
-### `msg - [username]`
-
-This command is used to select a user to send a message to. Replace `[username]` with the username of the recipient. The script checks if the username exists and is not "origin.System". If the username is valid, it prepares to send a message to the selected users. If the username is "origin.System", it returns an error message "Cannot send to origin.System".
-
-Example:
-
-```bash
-msg - Mist
-msg - ["Mist","Mist2"]
-```
-
-This command prepares to send a message to the user "Mist".
-
-### `msg [user,user]`
-
-This command is used to send a message to the user(s) selected with the `msg - [username]` command. Replace `[message]` with the message you want to send. The script loops through the list of selected users and sends the message to each of them. If no users have been selected, it returns an error message "Run 'msg - ['username']' first".
-
-Example:
-
-```bash
-msg "Hello, how are you?"
-```
-
-This command sends the message "Hello, how are you?" to the previously selected user(s).
 
 # Get
 
