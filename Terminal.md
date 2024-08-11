@@ -12,6 +12,8 @@
 
 [Echo](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Echo)
 
+[Fonts](https://github.com/Mistium/Origin-OS/wiki/OTS-%E2%80%90-Fonts)
+
 # Other
 
 ## htop
@@ -187,10 +189,6 @@ system scrollspeed 1
 // Inverted scroll direction
 system scrollspeed -1
 ```
-
-## System uploadfiles
-
-Uploads your files to the origin server
 
 ## System sound
 
