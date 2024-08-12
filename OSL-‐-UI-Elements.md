@@ -1,3 +1,7 @@
+## In depth docs:
+
+[Drawing Text](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Text)
+
 ## Basics
 
 - **Rendering Frequency:** UI is rendered once every frame; this is non-negotiable within the system.
