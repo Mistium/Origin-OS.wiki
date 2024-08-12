@@ -31,10 +31,6 @@ if you have questions on how to program specific things, join my discord server 
 
 [Modifiers](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Modifiers) (stuff that lets you modify a single command in one line: c#fff chx#30 hover_c#444)
 
-## Ui Components
-
-[Dropdowns](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-UI-Dropdowns)
-
 ## Variables
 
 [About](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Variables)
