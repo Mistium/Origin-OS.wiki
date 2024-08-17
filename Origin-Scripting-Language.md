@@ -41,7 +41,7 @@ if you have questions on how to program specific things, join my discord server 
 
 ## Methods
 
-Functions take parameters but no inputs like: `"hello world".method("wow")`<br>
+Methods take parameters but no inputs like: `"hello world".method("wow")`<br>
 [All Methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-All-Methods)
 
 [Custom methods](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Subroutines#custom-methods)
