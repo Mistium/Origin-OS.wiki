@@ -54,5 +54,14 @@ log join(delimeter,string,string)
 log sum(10,15,3)
 log sum(10,15,3,5,1,2)
 // finds the total of all the numbers inputted
+```
 
+Define a custom function using this syntax
+
+```js
+def "func(this.input)"
+  return "function got: " ++ this.input
+endef
+
+say func("hello world")
 ```
