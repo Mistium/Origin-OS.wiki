@@ -22,7 +22,7 @@ calc 10 > 5 >> result
 
 #### All Maths
 
-Anything possible on the page below is able to be run using the calc command in ots:<br>
+Any operator/expression on the page below is able to be run using the calc command in ots:<br>
 https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions
 
 #### All conditions
