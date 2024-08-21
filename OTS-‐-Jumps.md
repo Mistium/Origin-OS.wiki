@@ -20,6 +20,27 @@ calc 10 > 5 >> result
 # Compares 10 and 5, stores the result (true or 1) in the variable `result`
 ```
 
+#### All Maths
+
+Anything possible on the page below is able to be run using the calc command in ots:<br>
+https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions
+
+#### All conditions
+```
+* ==      case insensitive equality
+* !=      case insensitive inequality
+* >       greater than
+* <       less than
+* >=      greater than or equal to
+* <=      less than or equal to
+* !>      not greater than
+* !<      not less than
+* in      string in string
+* notin   string not in string
+* ===     case sensitive equality
+* !==     case sensitive inequality
+```
+
 ### `if $var :label_name`
 The `if` command checks the value of a variable and jumps to a label if the condition is true. Replace `$var` with the variable you want to check and `:label_name` with the label you want to jump to if the condition is met.
 
@@ -110,23 +131,3 @@ echo "Printed!"
     :end
     echo "Loop ended."
     ```
-### All Maths
-
-Anything possible on the page below is able to be run using the calc command in ots:<br>
-https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions
-
-### All conditions
-```
-* ==      case insensitive equality
-* !=      case insensitive inequality
-* >       greater than
-* <       less than
-* >=      greater than or equal to
-* <=      less than or equal to
-* !>      not greater than
-* !<      not less than
-* in      string in string
-* notin   string not in string
-* ===     case sensitive equality
-* !==     case sensitive inequality
-```
