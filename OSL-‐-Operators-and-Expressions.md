@@ -113,8 +113,9 @@ result = 10 % 3    // result is 1
 
 **Example:**
 
-```lua
-result = 2 ^ 3    // result is 8
+```js
+result = 2 ^ 3
+// result is 8
 ```
 
 ### 8. `//`
@@ -123,17 +124,14 @@ result = 2 ^ 3    // result is 8
 
 **Example:**
 
-```lua
-
+```js
 (floor divide):
 result = 10 // 3    
-
-^ result is 3
+// result is 3
 
 (normal divide):
 result = 10 / 3    
-
-^ result is 3.3333333
+// result is 3.3333333
 ```
 
 ## Comparisons
@@ -144,7 +142,7 @@ result = 10 / 3
 
 **Example:**
 
-```lua
+```js
 if "apple" == "Apple" (
    // This block will be executed because the comparison is not case-sensitive.
 )
@@ -156,7 +154,7 @@ if "apple" == "Apple" (
 
 **Example:**
 
-```lua
+```js
 if "apple" != "orange" (
    // This block will be executed because the strings are not the same.
 )
@@ -168,7 +166,7 @@ if "apple" != "orange" (
 
 **Example:**
 
-```lua
+```js
 if "apple" === "apple" (
    // This block will be executed because the strings are the same in a case-sensitive manner.
 )
@@ -180,7 +178,7 @@ if "apple" === "apple" (
 
 **Example:**
 
-```lua
+```js
 if 10 > 5 (
    // This block will be executed because 10 is greater than 5.
 )
@@ -192,7 +190,7 @@ if 10 > 5 (
 
 **Example:**
 
-```lua
+```js
 if 5 < 10 (
    // This block will be executed because 5 is less than 10.
 )
@@ -204,7 +202,7 @@ if 5 < 10 (
 
 **Example:**
 
-```lua
+```js
 if 10 >= 10 (
    // This block will be executed because 10 is equal to 10.
 )
@@ -218,7 +216,7 @@ if 10 >= 10 (
 
 **Example:**
 
-```lua
+```js
 if 5 <= 10 (
    // This block will be executed because 5 is less that 10.
 )
@@ -230,7 +228,7 @@ if 5 <= 10 (
 
 **Example:**
 
-```lua
+```js
 if "apple" !== "apple" (
    // This block will not be executed because the strings are the same in a case-sensitive manner.
 )
@@ -242,7 +240,7 @@ if "apple" !== "apple" (
 
 **Example:**
 
-```lua
+```js
 if "apple" in "apples are great" (
     // This block will be executed because the string "apple" is in the string "apples are great"
 )
@@ -256,7 +254,7 @@ if "apple" in "apples are great" (
 
 **Example:**
 
-```lua
+```js
 if true and false (
    // This block won't be executed because the condition is false.
 )
@@ -268,7 +266,7 @@ if true and false (
 
 **Example:**
 
-```lua
+```js
 if true or false (
    // This block will be executed because the condition is true.
 )
