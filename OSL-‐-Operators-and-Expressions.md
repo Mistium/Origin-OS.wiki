@@ -6,7 +6,7 @@ In originOS scripting, mathematical equations play a crucial role in creating dy
 
 Mathematical expressions are evaluated based on the given operators and data. For example:
 
-```lua
+```js
 if true and false (
 
 )
@@ -14,7 +14,7 @@ if true and false (
 
 When parsed, it becomes:
 
-```lua
+```js
 if false (
 
 )
@@ -26,13 +26,13 @@ The `and` statement replaces `true and false` with `false`, demonstrating how ex
 
 The general syntax for mathematical equations in OSL is:
 
-```osl
-data (operator) data2
+```txt
+data1 (operator) data2
 ```
 
 ## Operators
 
-### 1. `+`
+### Addition
 
 - (If both data are integers) Adds the number on the right and left together.
 - (If either data is not an integer) Joins the right and left with a space in-between.
@@ -41,75 +41,99 @@ data (operator) data2
 
 **Example:**
 
-```lua
-result = 5 + 3    // result is 8
-text_result = "hello" + "world"    // text_result is "hello world"
-array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
-array_result = "orange" + ["apple"] // array_result is ["orange","apple"]
+```js
+result = 5 + 3
+// result is 8
+
+text_result = "hello" + "world"
+// text_result is "hello world"
+
+array_result = ["apple"] + "orange"
+// array_result is ["apple", "orange"]
+
+array_result = "orange" + ["apple"]
+// array_result is ["orange","apple"]
 ```
 
 
-### 2. `++`
+### Concatenate
 
 - (If both data are arrays) Concatenates the two arrays together.
 - (Else) Joins the two sides together with no spaces.
 
 **Example:**
 
-```lua
-array_result = ["hello"] ++ ["world"]    // array_result is ["hello", "world"]
-text_result = "hello" ++ "world"    // text_result is "helloworld"
+```js
+array_result = ["hello"] ++ ["world"]
+// array_result is ["hello", "world"]
+
+text_result = "hello" ++ "world"
+// text_result is "helloworld"
 ```
 
-### 3. `-`
+### Minus
 
 - Takes the number on the right away from the number on the left.
-- (If the data on the left is an array) Removes all instances of the specified string from the array.
+- (If the data on the left is an array and the right is a string) Removes all instances of the specified string from the array.
+- (If the data on the left is an array and the right is a number) Removes the data at the specified index of the array.
+- (If both sides are strings) Replaces all instances of the right string in the left string with ""
 
 **Example:**
 
-```lua
-result = 8 - 3    // result is 5
-array_result1 = ["hello"] - "hello"    // array_result1 is []
-array_result2 = ["hello"] - 1    // array_result2 is []
-text_result = "hello" - "llo"    // text_result is "he"
+```js
+result = 8 - 3
+// result is 5
+
+array_result1 = ["hello"] - "hello"
+// array_result1 is []
+
+array_result2 = ["hello"] - 1
+// array_result2 is []
+
+text_result = "hello" - "llo"
+// text_result is "he"
 ```
 
-### 4. `/`
+### Divide
 
 - Divides the number on the left by the number on the right.
 
 **Example:**
 
-```lua
-result = 10 / 2    // result is 5
+```js
+result = 10 / 2
+// result is 5
 ```
 
-### 5. `*`
+### Multiply
 
 - (If the data on the left is a number) Multiplies the number on the left and right together.
 - (If the data on the left is text) Repeats the text by the number on the right.
 
 **Example:**
 
-```lua
-result = 5 * 3    // result is 15
-text_result = "hello" * 3    // text_result is "hellohellohello"
+```js
+result = 5 * 3
+// result is 15
+
+text_result = "hello" * 3
+// text_result is "hellohellohello"
 ```
 
-### 6. `%`
+### Modulo
 
 - Runs modulus on the left number using the right number.
 
 **Example:**
 
-```lua
-result = 10 % 3    // result is 1
+```js
+result = 10 % 3
+// result is 1
 ```
 
-### 7. `^`
+### Exponential
 
-- Runs an exponential on the left number.
+- Runs an exponential operation on the left number.
 
 **Example:**
 
@@ -118,7 +142,7 @@ result = 2 ^ 3
 // result is 8
 ```
 
-### 8. `//`
+### Floor Divide
 
 - Divides the number on the left by the number on the right and then rounds it down to the biggest whole number.
 
@@ -136,7 +160,7 @@ result = 10 / 3
 
 ## Comparisons
 
-### 1. `==`
+### Equals (Case Insensitive)
 
 - True if both sides are the same (non-case-sensitive).
 
@@ -148,7 +172,7 @@ if "apple" == "Apple" (
 )
 ```
 
-### 2. `!=`
+### Not Equals (Case Insensitive)
 
 - True if both sides aren't the same (non-case-sensitive).
 
@@ -160,7 +184,7 @@ if "apple" != "orange" (
 )
 ```
 
-### 3. `===`
+### Equals (Case Sensitive)
 
 - True if both sides are the same (case-sensitive).
 
@@ -172,7 +196,19 @@ if "apple" === "apple" (
 )
 ```
 
-### 4. `>`
+### Not Equal (Case Sensitive)
+
+- True if both sides aren't the same (case-sensitive).
+
+**Example:**
+
+```js
+if "apple" !== "apple" (
+   // This block will not be executed because the strings are the same in a case-sensitive manner.
+)
+```
+
+### Greater Than
 
 - True if the number on the left is bigger than the one on the right.
 
@@ -184,7 +220,7 @@ if 10 > 5 (
 )
 ```
 
-### 5. `<`
+### Less Than
 
 - True if the number on the right is bigger than the one on the left.
 
@@ -196,7 +232,31 @@ if 5 < 10 (
 )
 ```
 
-### 6. `>=`
+### Not Greater Than
+
+- True if the number on the left is not bigger than the one on the left.
+
+**Example:**
+
+```js
+if 5 !> 10 (
+   // This block will be executed because 5 is not greater than 10.
+)
+```
+
+### Not Less Than
+
+- True if the number on the left is not less than the number on the right.
+
+**Example:**
+
+```js
+if 5 !< 10 (
+   // This block will not be executed because 5 is less than 10.
+)
+```
+
+### Greater Than Or Equal
 
 - True if the number on the left is bigger than or equal to the one on the right.
 
@@ -208,7 +268,7 @@ if 10 >= 10 (
 )
 ```
 
-### 7. `<=`
+### Less Than Or Equal
 
 - True
 
@@ -222,19 +282,7 @@ if 5 <= 10 (
 )
 ```
 
-### 8. `!==`
-
-- True if both sides aren't the same (case-sensitive).
-
-**Example:**
-
-```js
-if "apple" !== "apple" (
-   // This block will not be executed because the strings are the same in a case-sensitive manner.
-)
-```
-
-### 9. `in`
+### In
 
 - True if the right data contains the left data
 
@@ -248,7 +296,7 @@ if "apple" in "apples are great" (
 
 ## Boolean Expressions
 
-### 1. `and`
+### And
 
 - True if both sides are true.
 
@@ -260,7 +308,7 @@ if true and false (
 )
 ```
 
-### 2. `or`
+### Or
 
 - True if at least one side is true.
 
@@ -272,7 +320,7 @@ if true or false (
 )
 ```
 
-### 3. `xor`
+### Xor
 
 - True if exactly one side is true.
 
@@ -284,7 +332,7 @@ if true xor false (
 )
 ```
 
-### 4. `nor`
+### Nor
 
 - True if both sides are false.
 
@@ -296,7 +344,7 @@ if false nor false (
 )
 ```
 
-### 5. `nand`
+### Nand
 
 - True if both sides aren't true.
 
@@ -311,41 +359,45 @@ if false nand false (
 
 ## Advanced
 
-### 1. `?`
+### Terniary
 
 - If the boolean before the ? is true it returns the first string on the right else it returns the second string
 
 **Example:**
 
-```lua
+```js
 say false ? "hello" "world"
-
-^ this will output "world"
+// this will output "world"
 
 say true ? "hello" "world"
-
-^ this will output "hello"
+// this will output "hello"
 ```
 
 ## Example Use Cases
 
 ### Use Case 1: Mathematical Operation.
 
-```lua
-number_result = 5 + 3    // number_result is 8
-text_result = "hello" * 3    // text_result is "hellohellohello"
+```js
+number_result = 5 + 3
+// number_result is 8
+
+text_result = "hello" * 3
+// text_result is "hellohellohello"
 ```
 
 ### Use Case 2: Data Manipulation
 
-```lua
-array_result = ["apple"] + "orange"    // array_result is ["apple", "orange"]
-text_result = "hello" - "llo"    // text_result is "he"
+```js
+array_result = ["apple"] + "orange"
+// array_result is ["apple", "orange"]
+
+text_result = "hello" - "llo"
+// text_result is "he"
 ```
 
 ### Use Case 3: String Comparison
 
-```lua
+```js
 if "apple" == "Apple" (
    // This block will be executed because the comparison is not case-sensitive.
 )
@@ -353,7 +405,7 @@ if "apple" == "Apple" (
 
 ### Use Case 4: Boolean Expressions
 
-```lua
+```js
 if true and false (
    // This block won't be executed because the condition is false.
 )
