@@ -110,3 +110,23 @@ echo "Printed!"
     :end
     echo "Loop ended."
     ```
+### All Maths
+
+Anything possible on the page below is able to be run using the calc command in ots:<br>
+https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Operators-and-Expressions
+
+### All conditions
+```
+* ==      case insensitive equality
+* !=      case insensitive inequality
+* >       greater than
+* <       less than
+* >=      greater than or equal to
+* <=      less than or equal to
+* !>      not greater than
+* !<      not less than
+* in      string in string
+* notin   string not in string
+* ===     case sensitive equality
+* !==     case sensitive inequality
+```
