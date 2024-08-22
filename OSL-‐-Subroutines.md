@@ -79,6 +79,14 @@ log "hello".makeLetters()
 // logs ["h","e","l","l","o"]
 ```
 
+## Accessing Commands, Functions and Methods
+
+You can view an object of all the commands, functions and methods.
+
+This function can be very useful for viewing functions defined programmatically, or by imported scripts.
+
+[Globals()](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Globals())
+
 ## Custom Functions
 
 In OSL, you can define custom functions to modularize and reuse your code. Functions can take multiple parameters, perform operations, and return results. These functions can be invoked with specific arguments and used throughout your script.
