@@ -90,6 +90,16 @@ log window_width
 // window_width is a legacy variable
 
 log window.height
+// the window's height in pixels
+
+window.renderexec
+// a boolean that enables or disables the window osl script running when hovered over with the mouse and not focused
+// this is settable
+
+window.framerate
+// the fps that the window wants to be run at
+// clamped between 10 and 250
+// this is settable
 ```
 
 ### All endpoints on the window variable
@@ -112,6 +122,7 @@ window.children
 // returns an array of the ids of windows that this window has created
 // this key is not a direct reference to the window children and changing it will only affect your program
 ```
+
 #### File and code data
 ```js
 window.code
