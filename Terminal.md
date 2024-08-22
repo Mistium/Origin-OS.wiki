@@ -139,7 +139,7 @@ Sets the osl variable "terminal" to `[]`
 ## Info
 Gives the user data about their current origin version and runtime
 
-![Screenshot 2024-02-13 at 13 03 17](https://github.com/Mistium/Origin-OS/assets/92952823/7f8d61bc-0f27-448c-9ff0-d8bbfe34f672)
+<img width="625" alt="Screenshot 2024-08-22 at 10 45 47" src="https://github.com/user-attachments/assets/abae0637-710d-4365-b230-1ee26168c72b">
 
 ## Shutdown
 Reboots the OS and uploads your files
