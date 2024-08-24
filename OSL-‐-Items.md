@@ -12,6 +12,9 @@ This function triggers a popup that allows the user to purchase an item. The ite
 
 ```js
 items "owns" "id"
+
+data = itemOwns("id")
+
 // Sets the data variable to true or false, based on whether the user owns the item specified by its "id".
 ```
 This function checks if the user already owns a specific item. The item is identified by its unique "id". If the user owns the item, it sets the `data` variable to `true`; otherwise, it sets `data` to `false`.
@@ -22,6 +25,9 @@ This function checks if the user already owns a specific item. The item is ident
 
 ```js
 items "created" "id"
+
+data = itemCreated("id")
+
 // Sets the data variable to true or false, based on whether the user created the item specified by its "id".
 ```
 This function checks if the user is the creator of a specific item. The item is identified by its unique "id". If the user created the item, it sets the `data` variable to `true`; otherwise, it sets `data` to `false`.
