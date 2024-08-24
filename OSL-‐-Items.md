@@ -3,6 +3,7 @@
 ```js
 items "purchase" "id"
 // Opens a popup that prompts the user to purchase the item specified by its unique "id".
+// this will not return any value. You should check every frame to see if the user has gained the item.
 ```
 This function triggers a popup that allows the user to purchase an item. The item is identified by its unique "id". When called, it prompts the user with the option to confirm the purchase.
 
