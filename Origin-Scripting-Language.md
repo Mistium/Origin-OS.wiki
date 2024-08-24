@@ -64,6 +64,10 @@ Functions take parameters but no inputs like: `func("hello world","wow")`<br>
 
 [Right Click](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Rightclick)
 
+## Rotur
+
+[Items](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Items)
+
 ## Data
 
 [Arrays](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Arrays)
