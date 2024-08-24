@@ -18,11 +18,24 @@ if save_data == "success" (
 )
 if save_data == "Failed (Permissions)" (
   // was unable to choose this directory due to a lack of permissions
+  // this will add a popup for the user to allow the app to access that save data
 )
 if save_data == "Failed (Invalid)" (
   // was unable to choose this directory because it has a "/" in it
 )
 // a basic app data directory to use for your applications
+
+mainloop:
+// enter the mainloop
+
+if save_directory == "" (
+  loc 2 2 10 -20
+  text "Waiting for save directory to be allowed" 10 : c#fff
+  // display a waiting message at the top left
+
+  exit
+  // end the program execution
+)
 ```
 
 ## Adding data to your application's local storage
