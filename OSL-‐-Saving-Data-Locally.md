@@ -34,7 +34,7 @@ if save_directory == "" (
   // display a waiting message at the top left
 
   exit
-  // end the program execution
+  // end the program execution for this frame
 )
 ```
 
