@@ -41,6 +41,9 @@ if save_directory == "" (
 import "win-buttons"
 ```
 
+This will only happen if an app asks for access to a save directory thats already been taken
+![Screenshot 2024-08-24 at 11 51 32](https://github.com/user-attachments/assets/0a526978-e414-4400-8e1b-c8fc2eb37e0f)
+
 ## Adding data to your application's local storage
 
 ```js
