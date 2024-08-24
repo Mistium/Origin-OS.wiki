@@ -33,9 +33,12 @@ if save_directory == "" (
   text "Waiting for save directory to be allowed" 10 : c#fff
   // display a waiting message at the top left
 
+  import "win-buttons"
   exit
   // end the program execution for this frame
 )
+
+import "win-buttons"
 ```
 
 ## Adding data to your application's local storage
