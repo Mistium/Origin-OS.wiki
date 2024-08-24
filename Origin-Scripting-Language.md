@@ -66,6 +66,9 @@ Functions take parameters but no inputs like: `func("hello world","wow")`<br>
 
 ## Rotur
 
+
+[Currency](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Rotur-Currency)
+
 [Items](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Items)
 
 ## Data
