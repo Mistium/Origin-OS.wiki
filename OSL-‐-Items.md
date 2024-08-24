@@ -7,6 +7,8 @@ items "purchase" "id"
 ```
 This function triggers a popup that allows the user to purchase an item. The item is identified by its unique "id". When called, it prompts the user with the option to confirm the purchase.
 
+![Screenshot 2024-08-24 at 10 54 41](https://github.com/user-attachments/assets/f70484c1-3c7d-4105-a51e-ef892e5caa14)
+
 ---
 
 ### 2. **Check if the User Owns an Item**
