@@ -4,6 +4,12 @@ Icn files (icons) are a fundamental part of originOS and allow for simple vector
 
 The icn language is simple and intuitive
 
+# Use Icn3 In your own projects
+
+
+You Can easily render icn code in your own projects using the sprite and scripts in the sb3 below
+https://github.com/Mistium/Origin-OS/blob/main/VersionsSource/Systems/ICN3%20Renderer.sb3
+
 # Basics
 
 ## Drawing Lines
