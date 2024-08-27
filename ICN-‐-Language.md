@@ -1,8 +1,10 @@
-## About
+# About
 
 Icn files (icons) are a fundamental part of originOS and allow for simple vector images that can be used to convey things.
 
 The icn language is simple and intuitive
+
+# Basics
 
 ## Drawing Lines
 
@@ -57,6 +59,20 @@ cont 10 -10
 This draws two connected lines with a darker colour and a lighter colour
 
 ![Screenshot 2024-07-04 at 19 49 22](https://github.com/Mistium/Origin-OS/assets/92952823/60fa54a5-2e1d-429e-bafe-360a9ad540ee)
+
+## Setting Line Weight
+
+Sets the weight of the lines in subsequent objects to the specified number value.
+
+```js
+w int
+```
+
+Example:
+```js
+w 5
+```
+Sets the weight of the subsequent lines to 5.
 
 ## Drawing Shapes:
 
@@ -141,16 +157,24 @@ Creates a half circle facing north east with a radius of 5.
 
 ![Screenshot 2024-07-04 at 19 53 58](https://github.com/Mistium/Origin-OS/assets/92952823/95b9f874-9d3e-4acd-a740-97b5fad9bc1c)
 
-## Setting Line Weight
+### Ellipsis
 
-Sets the weight of the lines in subsequent objects to the specified number value.
+To render an ellipsis, use the following command syntax:
 
 ```js
-w int
+ellipse x y width height_multiplier direction
 ```
 
-Example:
-```js
-w 5
-```
-Sets the weight of the subsequent lines to 5.
+Parameters:
+- `x`: The x-coordinate of the ellipse's center.
+- `y`: The y-coordinate of the ellipse's center.
+- `width`: The width in pixels of the ellipse
+- `height_multiplier`: The number that the width is multiplied by to get the height
+- `direction`: The direction that the ellipse is rotated
+
+
+
+
+# Dynamic Icons
+
+Documentation will exist (eventually)
