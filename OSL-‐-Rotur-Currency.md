@@ -24,6 +24,9 @@ All advert sizes are:
 50x300
 ```
 
+![image](https://github.com/user-attachments/assets/cd12aa06-e7e7-45e5-a943-04c8594575cd)
+
+
 ## The item system
 
 [items](https://github.com/Mistium/Origin-OS/wiki/OSL-%E2%80%90-Items)
