@@ -26,6 +26,14 @@ All advert sizes are:
 
 ![image](https://github.com/user-attachments/assets/cd12aa06-e7e7-45e5-a943-04c8594575cd)
 
+```
+mainloop:
+goto 0 0
+rotur "advert" "250x250" "mist"
+// show the advert and send profits to "mist"
+
+import "win-buttons"
+```
 
 ## The item system
 
