@@ -23,13 +23,8 @@ If a window is hidden and lacks a "mainloop:" label, it will be closed by origin
 
 You can modify the parameters of your osl window in origin such as disabling resizing, moving, and changing the dimensions of your window.
 
+#### Window Position
 ```js
-window "resizable" true/false
-// enables and disables the window from being resized by the user
-
-window "dimensions" x y
-// resize the window using code
-
 window "x" x
 window "y" y
 // set the x and y of the window
@@ -37,6 +32,15 @@ window "y" y
 window.x = x
 window.y = y
 // equivalent as cleaner syntax
+
+window "goto" x y
+// make the window goto an x y position
+```
+
+#### Window Size
+```js
+window "resizable" true/false
+// enables and disables the window from being resized by the user
 
 window "width" width
 window "height" height
@@ -48,13 +52,9 @@ window.height = height
 
 window "dimensions" width height
 // set the width and height of the window
-
-window "responsive" true/false
-// this disables origin's application sleep mode for this window, allowing you to continue running code even when the window is not in focus
-// this may affect system performance depending on what code you are running
 ```
 
-### Closing the window and stopping execution
+### Closing the window and execution control
 
 ```js
 window "stop"
@@ -64,10 +64,14 @@ exit "exit code"
 // Ends the current cycle with a chosen exit code, if the program is hidden and 
 // doesn't have a mainloop: it will be closed, otherwise it will jump to the end 
 // of the script and start from the beginning next frame
+
+window "responsive" true/false
+// this disables origin's application sleep mode for this window, allowing you to continue running code even when the window is not in focus
+// this may affect system performance depending on what code you are running
 ```
 ### Extra
 
-If your window is hidden and you are rendering things, they may leave a trail behind, so when you move the thing you are rendering and need to clear the screen use 
+If your window is hidden and you are rendering things, they may leave a trail behind, so when you move the thing you are rendering and need to clear the screen, use 
 
 ```js
 window "redraw_bg"
