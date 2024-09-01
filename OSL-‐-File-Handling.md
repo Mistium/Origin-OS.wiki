@@ -30,6 +30,16 @@ log listFiles()
 
 // will throw an error if you don't have the correct perms
 ```
+```js
+file "goto_dir" "Downloads"
+// equivalent of `cd Downloads`
+
+file "set_file" "new.txt" "hello world"
+// makes a new file at the current directory
+
+file "goto_dir" ""
+// equivalent of `cd` to return to home directory
+```
 
 # Example program to list files in your downloads
 
