@@ -37,8 +37,13 @@ file "goto_dir" "Downloads"
 file "set_file" "new.txt" "hello world"
 // makes a new file at the current directory
 
+file "get_file" "new.txt"
+log data
+// reads new.txt and logs "hello world" from the data variable
+
 file "goto_dir" ""
 // equivalent of `cd` to return to home directory
+
 ```
 
 # Example program to list files in your downloads
