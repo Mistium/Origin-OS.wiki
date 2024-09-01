@@ -95,15 +95,6 @@ log window_width
 
 log window.height
 // the window's height in pixels
-
-window.renderexec
-// a boolean that enables or disables the window osl script running when hovered over with the mouse and not focused
-// this is settable
-
-window.framerate
-// the fps that the window wants to be run at
-// clamped between 10 and 250
-// this is settable
 ```
 
 ### All endpoints on the window variable
@@ -172,6 +163,18 @@ window.width
 window.height
 // returns the height of the window
 // This is settable
+```
+
+#### Window Execution
+```js
+window.renderexec
+// a boolean that enables or disables the window osl script running when hovered over with the mouse and not focused
+// this is settable
+
+window.framerate
+// the fps that the window wants to be run at
+// clamped between 10 and 250
+// this is settable
 ```
 
 ## Accent Colour
