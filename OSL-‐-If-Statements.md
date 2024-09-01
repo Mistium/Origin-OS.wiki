@@ -61,18 +61,19 @@ Short forms of `if` and `if-else` statements can be used for concise syntax.
 #### Short Form of if Statement:
 
 ```js
-if condition "command1"
+if condition (;command1;)
 ```
 
 ```js
 test_var = "hi"
-if 10 > 3 "say test_var"
+if 10 > 3 (;say test_var;)
+// you can use ; <== to insert a newline into the script after compilation
 ```
 
 #### Short Form of if-else Statement:
 
 ```js
-if condition "command1" else "command2"
+if condition (;command1;) else (;command2;)
 ```
 
 ### Additional Information on Conditional Statements (if):
