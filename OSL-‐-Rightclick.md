@@ -85,8 +85,8 @@ my_menu = [
   ]
 ]
 
-def "my_command" "data"
-  log "data"
+def "my_command" "dat"
+  log dat
 endef
 // define the command to be run
 
