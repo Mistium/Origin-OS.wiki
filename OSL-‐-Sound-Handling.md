@@ -13,47 +13,47 @@ sound ["sound1","sound2"] "pause"
 
 ## Commands
 
-- sound "url" "load"
+- sound "url" "load" "name"
   - loads a sound into ram from url or data uri
 
-- sound "url" "play"
+- sound "url"/"name" "play"
   - plays a sound from the beginning
 
-- sound "url" "pause"
+- sound "url"/"name" "pause"
   - pauses a sound
 
-- sound "url" "unpause"
+- sound "url"/"name" "unpause"
   - unpauses a sound
 
-- sound "url" "start" time
+- sound "url"/"name" "start" time
   - starts playing a sound at a specific time
   
-- sound "url" "clear"
+- sound "url"/"name" "clear"
   - deletes a sound
 
-- sound "url" "volume" int
+- sound "url"/"name" "volume" int
   - changes the volume of a specific sound
 
-- sound "url" "speed" int
+- sound "url"/"name" "speed" int
   - changes the speed of the sound (default 1)
 
 ## Methods
-- "sound url".soundinfo("loaded")
+- "sound url"/"name".soundinfo("loaded")
   - boolean of if the sound is loaded into the system or not
 
-- "sound url".soundinfo("duration")
+- "sound url"/"name".soundinfo("duration")
   - integer of the length of the sound in seconds
 
-- "sound url".soundinfo("current_time")
+- "sound url"/"name".soundinfo("current_time")
   - integer of how far through the sound you are
 
-- "sound url".soundinfo("volume")
+- "sound url"/"name".soundinfo("volume")
   - integer of the sound's volume
 
-- "sound url".soundinfo("pitch")
+- "sound url"/"name".soundinfo("pitch")
   - integer of the sound's pitch
 
-- "sound url".soundinfo("playing")
+- "sound url"/"name".soundinfo("playing")
   - true or false of if the sound is playing or not
 
 ---
@@ -63,11 +63,11 @@ sound ["sound1","sound2"] "pause"
 ```js
 sound_beep = "example.com/beep.wav"
 
-sound sound_beep "load"
+sound sound_beep "load" "beep"
 
 mainloop:
-if sound_beep.soundinfo("loaded") and sound_beep.soundinfo("playing").not (
-  sound sound_beep "play"
+if "beep".soundinfo("loaded") and "beep".soundinfo("playing").not (
+  sound "beep" "play"
 )
 // this script would load a sound and then start playing it only on the frames where the sound isnt playing and the sound is loaded
 ```
