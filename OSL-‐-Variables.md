@@ -44,7 +44,9 @@
     
     var1,var2 = array
     ```
+
     This sets var1 to "item1" and var2 to "item2"
+
     ```lua
     array = [
       "item1",
