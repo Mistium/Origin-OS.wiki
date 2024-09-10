@@ -33,6 +33,44 @@
     ```
     This sets the variable `array` to the value `["hello", "world"]`.
 
+- **variable,variable = array**:
+  - **Description:** Sets a group of variables to an array's contents.
+  - **Example:**
+    ```lua
+    array = [
+      "item1",
+      "item2"
+    ]
+    
+    var1,var2 = array
+    ```
+    This sets var1 to "item1" and var2 to "item2"
+    ```lua
+    array = [
+      "item1",
+      "item2",
+      "item3"
+    ]
+    
+    var1,var2 = array
+    ```
+    This will also work, aswell as any other variable assigment.
+  - **Example (Embedded assigment):**
+    ```lua
+    array = [
+      "item1",
+      "item2",
+      "item3"
+    ]
+    
+    array2 = [
+      "otheritem1",
+      "otheritem2"
+    ]
+    
+    array2[1],array2[2],var = array
+    ```
+    This both sets array2's first and second item while setting `var` to "item3"
 
 ## List Item Assignment:
 
@@ -40,7 +78,15 @@
   - **Description:** Sets the selected item of a list (specified by `[itemnumber]`) to the inputted data ("assign-data").
   - **Example:**
     ```lua
-    mylist.[2] = "new_value"
+    mylist.[3] = "new_value"
+    ```
+    This sets the third item in the list `mylist` to the value `"new_value"`.
+
+- **list[itemnumber] = "assign-data"**:
+  - **Description:** Same functionality as list.[itemnumber].
+  - **Example:**
+    ```lua
+    mylist[3] = "new_value"
     ```
     This sets the third item in the list `mylist` to the value `"new_value"`.
 
@@ -67,6 +113,14 @@
   - **Example:**
     ```lua
     myobject.["name"] = "John"
+    ```
+    This sets the value associated with the key `"name"` in the JSON object `myobject` to `"John"`.
+
+- **object["key"] = "assign-data"**:
+  - **Description:** Sets the selected key of a JSON object (specified by `"key"`) to the inputted data ("assign-data").
+  - **Example:**
+    ```lua
+    myobject["name"] = "John"
     ```
     This sets the value associated with the key `"name"` in the JSON object `myobject` to `"John"`.
 
