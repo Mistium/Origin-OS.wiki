@@ -183,4 +183,141 @@ Parameters:
 
 # Dynamic Icons
 
-Documentation will exist (eventually)
+Dynamic icons are powerful ways to make simple displays or just more dynamic interfaces for users to interact with.
+
+First off, you need to make the first token of the icn file "@dynamic" to tell the icn renderer that the icon its about to render should be compiled through the dynamic icn system.
+
+## Conditional rendering
+
+The first and arguably most important feature of icn3 is conditionals.
+
+```js
+if value ( tokens )
+```
+Value must be true for the tokens inside the statement to run
+
+## Operation List
+
+```js
+val == val
+// double equals does a simple comparison for values
+
+val ! val
+// this is the equivalent of != in a lot of languages
+
+val < val
+// does a less than operation
+
+val > val
+// does a greater than operation
+
+val + val
+// does an addition
+
+val - val
+// does a subtraction
+
+val / val
+// does a division
+
+val * val
+// does a multiplication
+
+val % val
+// does a modulo calculation
+
+val ^ val
+// does val to the power of val
+```
+
+## Understanding order of evaluation
+
+Evaluation in icn is done from left to right, same as osl.
+
+```js
+10 + 10 < 20 - 20
+```
+
+This will compile to -20. Lets understand why
+
+```
+1:
+10 + 10 < 20 - 20
+
+2:
+20 < 20 - 20
+
+3:
+false - 20
+
+4:
+-20
+```
+
+All evaluation is run from left to right.
+
+## Using functions
+
+Functions in icn are simple and built in, they can affect two inputs or one input
+
+```js
+val sin
+// finds the sin of a value using degrees
+
+val cos
+// finds the cos of a value using degrees
+
+val tan
+// finds the tan of a value using degrees
+
+val sqrt
+// computes the square root of a value
+
+val abs
+// if a value is negative it will convert it to positive, otherwise do nothing
+
+val floor
+// rounds the number down
+
+val ceil
+// rounds the number up
+
+val round
+// rounds the value to the nearest whole number
+
+val log
+// Math.log(val)
+
+val exp
+// Math.exp(val)
+```
+
+
+## Use variables
+
+Icn cannot set variables, but it can use the variables of the environment it is running in if the developer has set them up correctly
+
+Get the data of a variable using the syntax:
+
+```js
+$varname
+```
+
+## Example clock icon
+
+This runs in originOS and shows a simple clock with seconds, minutes and hours
+```js
+@dynamic
+c #fff
+w 20
+dot 0 0
+
+w 2 c #000
+line 0 0 $minute * 6 sin * 6 $minute * 6 cos * 6
+line 0 0 $hour * 4 sin * 4 $hour * 4 cos * 4
+
+w 1.5 c #555
+line 0 0 $second * 6 sin * 8 $second * 6 cos * 8
+```
+
+![Screenshot 2024-09-14 at 22 23 56](https://github.com/user-attachments/assets/8e904006-faf2-4819-952f-297e2533d14d)
