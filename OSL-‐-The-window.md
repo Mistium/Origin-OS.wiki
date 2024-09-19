@@ -136,6 +136,10 @@ window.file.uuid
 window.file.code
 // this data is an array
 // returns the current uncompiled code that is running
+
+window.drop_location
+// this data is settable
+// allows you to set the folder that a file will be moved to when it is dropped onto this window
 ```
 
 #### Window Location
