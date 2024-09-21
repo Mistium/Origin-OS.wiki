@@ -192,7 +192,7 @@ First off, you need to make the first token of the icn file "@dynamic" to tell t
 The first and arguably most important feature of icn3 is conditionals.
 
 ```js
-if value ( tokens )
+value ( tokens )
 ```
 Value must be true for the tokens inside the statement to run
 
