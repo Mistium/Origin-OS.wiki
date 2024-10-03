@@ -10,7 +10,8 @@ if you have questions on how to program specific things, join my discord server 
 ### Other Docs
 [origin.mistium](https://origin.mistium.com/osl)
 
-[Methods, Vars and Modifiers](https://osl.mistium.com)
+
+# Incomplete, but much improved docs https://osl.mistium.com
 
 # Documentation:
 
