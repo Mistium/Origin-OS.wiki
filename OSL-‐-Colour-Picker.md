@@ -20,8 +20,12 @@ The color picker is a set of OSL commands that utilize the HTML system color pic
 ### Example Usage
 
 ```js
-colourpicker "show" // Shows the color picker interface
-colourpicker "setpos" 100 100 // Sets the position of the color picker to (100, 100)
-colourpicker "setcol" #FF0000 // Sets the color picker's current color to red
-colourpicker "getcol" // Retrieves the current color from the color picker and stores it in the variable picker_colour
+colourpicker "show"
+// Shows the color picker interface
+colourpicker "setpos" 100 100
+// Sets the position of the color picker to (100, 100)
+colourpicker "setcol" #FF0000
+// Sets the color picker's current color to red
+colourpicker "getcol"
+// Retrieves the current color from the color picker and stores it in the variable picker_colour
 ```
