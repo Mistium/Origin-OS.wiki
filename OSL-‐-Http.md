@@ -1,9 +1,9 @@
 # HTTP Request Commands
 
-New methods documentation:
-https://osl.mistium.com/#M_Web
+# New methods documentation:
+https://osl.mistium.com/methods/networking
 
-The new methods aren't as powerful as the main http system but are much easier and simpler
+DO NOT USE THE OLD COMMANDS SYNTAX, everything that these commands used to do can now be done simpler and easier with methods
 
 ## Example:
 
