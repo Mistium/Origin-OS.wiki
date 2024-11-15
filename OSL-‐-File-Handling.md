@@ -14,7 +14,7 @@ if file_dropped != 0 (
 
 # if you are modifying files you will NEED to read the page linked below
 
-[Info About files structure here](https://github.com/Mistium/Origin-OS/wiki/SYSTEM-%E2%80%90-originOS-Files)
+[Info About files structure here](https://osl.mistium.com/files/what-is-a-file-in-ofsf)
 
 # New File Commands:
 
