@@ -5,7 +5,7 @@
 ```
 string = "data1"
 number = 1
-object = {"key1":"value1"}x
+object = {"key1":"value1"}
 array = ["data1","data2","data3"]
 ```
 
