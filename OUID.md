@@ -1,6 +1,6 @@
 # Origin Unique ID
 
-OUID is a simple to use and easy to implement custom block that returns a almost true random id value.
+OUID is a simple to use and easy to implement custom block that returns an almost true random id value.
 
 [Download v1](https://github.com/Mistium/Origin-OS/blob/main/VersionsSource/Systems/OUID%20v1.sprite3)
 
