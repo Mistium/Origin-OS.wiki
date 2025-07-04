@@ -1,6 +1,6 @@
 # v8 interpreter
 
-This version is exclusive to originOS and the OASM extension (found [here](https://extensions.mistium.com/)), and allows all variables to be replaced with named variables
+This version is exclusive to the OASM extension (found [here](https://extensions.mistium.com/)), and allows all variables to be replaced with named variables
 
 ## variables
 
