@@ -10,8 +10,8 @@ OSL documentation will be one of the main focuses of this wiki but I will also a
 [OSL](https://github.com/Mistium/Origin-OS/wiki/Origin-Scripting-Language)<br>
 Origin Scripting Language is the main scripting language for originOS, used for applications
 
-[OTS](https://github.com/Mistium/Origin-OS/wiki/Terminal)<br>
-Origin Terminal Syntax is used to allow for system manipulation through text
+[RSH](https://github.com/RoturTW/.rsh)<br>
+Rush is a terminal command specification for rotur-based operating systems
 
 [ICN](https://github.com/Mistium/Origin-OS/wiki/ICN-%E2%80%90-Language)<br>
 Icon Construct Notation is the language in originOS used to render icons
